@@ -126,7 +126,7 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
         </nav>
         <p className="mt-4 text-xs leading-6">
           {en
-            ? `Reference monthly prices exclude 10% VAT, Windows licensing and additional services. ICS snapshot: ${oraclePricingDate}. Confirm specifications, region, availability and total cost with ICS. Burstable 50% applies to standard VPS, not automatically to GPU products.`
+            ? `USD prices use US$1 = 25,000 VND and are rounded to two decimal places. Reference monthly prices exclude 10% VAT, Windows licensing and additional services. ICS snapshot: ${oraclePricingDate}. Confirm specifications, region, availability and total cost with ICS. Burstable 50% applies to standard VPS, not automatically to GPU products.`
             : `Giá tham khảo theo tháng, chưa gồm VAT 10%, bản quyền Windows và dịch vụ bổ sung. Nguồn ICS cập nhật ${oraclePricingDate}; cấu hình, khu vực và tổng chi phí phải được ICS xác nhận. CPU Burstable 50% áp dụng VPS tiêu chuẩn, không áp mặc định cho GPU.`}
         </p>
         {groups.map((g) => (
@@ -178,7 +178,7 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
                         )}
                       </td>
                       <td className="font-semibold text-white">
-                        {formatOraclePrice(p.monthlyVnd)}
+                        {formatOraclePrice(p.monthlyVnd, locale)}
                         <span className="mt-1 block text-xs font-normal text-sky-200">
                           {en ? "excl. 10% VAT" : "chưa VAT 10%"}
                         </span>
@@ -207,7 +207,7 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
                   </div>
                   <div className="service-card-body">
                     <p className="plan-price text-2xl">
-                      {formatOraclePrice(p.monthlyVnd)}
+                      {formatOraclePrice(p.monthlyVnd, locale)}
                     </p>
                     <p className="mt-1 text-xs">
                       {en

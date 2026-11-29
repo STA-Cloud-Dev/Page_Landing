@@ -1,3 +1,5 @@
+import { formatUsd } from '@/lib/credit-rate';
+import type { Locale } from '@/lib/i18n/config';
 // Price snapshot from the public ICS pricing API, checked 2026-11-14.
 // Monthly Linux/base prices exclude 10% VAT, Windows licenses and optional extras.
 export const oraclePricingSource = 'https://oci.ics.vn/cloud/pricing';
@@ -138,7 +140,8 @@ export const oracleVpsPackages = [
     "monthlyVnd": 13202989.44
   }
 ];
-export function formatOraclePrice(value: number) {
+export function formatOraclePrice(value: number, locale: Locale = 'vi') {
+  if (locale === 'en') return formatUsd(value);
   return `${Math.round(value).toLocaleString('vi-VN')} VNĐ`;
 }
 export const oracleGpuPackages = [
@@ -311,6 +314,7 @@ export const oracleServicePlans = [...oracleVpsPackages.map(plan => ({ ...plan, 
   name: `ICS Oracle ${plan.name}`,
   badge: plan.gpu ? 'ICS • Oracle GPU' : 'ICS • Oracle VPS',
   status: 'consult',
+  priceVnd: plan.monthlyVnd,
   price: formatOraclePrice(plan.monthlyVnd),
   period: 'Tháng • chưa VAT 10%',
   description: 'Sản phẩm Oracle Cloud do ICS cung cấp, được STA Cloud giới thiệu. Liên hệ ICS để mua trực tiếp hoặc STA Cloud để được tư vấn.',

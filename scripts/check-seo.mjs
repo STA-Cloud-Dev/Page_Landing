@@ -266,7 +266,7 @@ for (const fact of [
   "2048 MB RAM",
   "1024 MB RAM",
   "Resources may change",
-  "0 Credit",
+  "$0.00",
 ])
   assert.ok(enFree.includes(fact), `Missing English FREE fact: ${fact}`);
 console.log(
@@ -291,3 +291,21 @@ assert.deepEqual(minimalUrls, urls, 'Minimal XML must use the same canonical inv
 assert.ok(!minimalSitemap.includes('xhtml:link'), 'Keep fallback XML minimal');
 assert.ok(read('robots.txt').includes(`${origin}/sitemap-pages.xml`), 'Discover minimal sitemap through robots');
 console.log('Minimal sitemap checks passed: canonical inventory matches multilingual XML.');
+
+// Verify exported prices, including server-rendered mobile cards and desktop tables.
+for (const page of ['', 'pricing/', 'free/', 'about/']) {
+  const html = read(`en/${page}index.html`);
+  assert.ok(html.includes('US$1 = 25,000 VND = 25,000 Credit'), `Missing USD conversion: en/${page}`);
+  for (const price of html.matchAll(/<p class="plan-price[^"]*">([^<]+)<\/p>/g)) {
+    assert.match(price[1], /^\$[\d,]+\.\d{2}$/, `Non-USD English price: ${price[1]}`);
+  }
+}
+const englishPricing = read('en/pricing/index.html');
+for (const price of ['$0.28', '$0.80', '$2.76']) assert.ok(englishPricing.includes(price), `Wrong hosting USD conversion: ${price}`);
+const englishOracle = read('en/vps/index.html');
+for (const price of ['$14.21', '$1,044.11']) assert.ok(englishOracle.includes(price), `Wrong VPS/GPU USD conversion: ${price}`);
+assert.ok(!/\b[\d.,]+ VNĐ/.test(englishOracle), 'English Oracle catalog must not show VND prices');
+assert.ok(read('vps/index.html').includes('355.132 VNĐ'), 'Vietnamese VPS pricing changed');
+assert.ok(read('pricing/index.html').includes('69.000 Credit'), 'Vietnamese hosting pricing changed');
+assert.ok(read('en/index.html').includes('"priceCurrency":"USD"'), 'English offer schema must use USD');
+console.log('Currency checks passed: English USD at 25,000 VND, hosting/VPS/GPU prices, and Vietnamese prices preserved.');

@@ -132,7 +132,7 @@
         "id": "billing",
         "title": "Billing Policy — Payments, pricing and Portal Credit",
         "paragraphs": [
-          "Check the Portal plan, resources, region, price, cycle and promotion conditions before confirming a purchase. STA Cloud conversion: 1 Credit = 1 VND; the English site publishes US$1 = 25,000 Credit. Credit is a service balance governed by Portal policies.",
+          "Check the Portal plan, resources, region, price, cycle and promotion conditions before confirming a purchase. STA Cloud conversion: 1 Credit = 1 VND; English prices are displayed in USD at US$1 = 25,000 VND = 25,000 Credit, rounded to two decimal places. Portal billing uses Credit. Credit is a service balance governed by Portal policies.",
           "Use official payment channels and retain the transaction reference and paying account. Report incorrect transfer references, missing Credit, duplicate or unrecorded transactions through a ticket with sanitized reconciliation details. Check payment status before paying again because a balance has not yet appeared.",
           "Updated prices, discounts, taxes and additional fees follow the confirmed transaction terms. Do not assume discounts stack or historic prices remain fixed forever. The 3-hour Credit refund window and refund conditions appear in this same document. ICS Oracle products have separate ICS prices, VAT and payment arrangements."
         ]

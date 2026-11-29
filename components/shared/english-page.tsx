@@ -1,3 +1,5 @@
+import { formatUsd } from '@/lib/credit-rate';
+import { CreditRateNotice } from './credit-rate-notice';
 import supplements from '@/lib/i18n/dictionaries/policy-supplements.json';
 import { PolicyCenter } from '@/components/legal/policy-center';
 import { SiteShell } from "./site-shell";
@@ -62,7 +64,7 @@ function EnglishHome() {
                   offers: {
                     "@type": "Offer",
                     price: "0",
-                    priceCurrency: "VND",
+                    priceCurrency: "USD",
                     url: `${siteUrl}/en/free/`,
                   },
                 })),
@@ -111,6 +113,7 @@ function EnglishHome() {
         </section>
         <section id="plans" className="scroll-mt-28 py-8">
           <h2 className="section-heading">Three ways to get started.</h2>
+          <CreditRateNotice locale="en" compact />
           <div className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {plans.map((p) => (
               <article className="service-card p-5" key={p.id}>
@@ -184,7 +187,7 @@ function EnglishHome() {
             {[
               [
                 "Is Free Forever really free?",
-                "Free DEV and Free Gamming + AI cost 0 Credit with free renewals. The 5-day cycle is for management and renewal, not a paid trial. Verified accounts and available slots are required. Resources may change.",
+                "Free DEV and Free Gamming + AI cost $0.00 with free renewals. The 5-day cycle is for management and renewal, not a paid trial. Verified accounts and available slots are required. Resources may change.",
               ],
               [
                 "Is a Linux Egg a VPS?",
@@ -279,7 +282,7 @@ function EnglishAbout() {
         <section className="py-8">
           <h2 className="section-heading">Free Forever plans</h2>
           <p className="mt-4 text-sm leading-7">
-            No charges, 0 Credit and free renewals. The management cycle is 5
+            No charges, $0.00 and free renewals. The management cycle is 5
             days. Resources may change in the future. Verified accounts are
             required; no backups or data recovery are included.
           </p>
@@ -300,11 +303,12 @@ function EnglishAbout() {
         </section>
         <section className="py-8">
           <h2 className="section-heading">Dev hosting resources</h2>
+          <CreditRateNotice locale="en" compact />
           <div className="table-scroll mt-5">
             <table className="comparison-table">
               <thead>
                 <tr>
-                  {["Plan", "CPU", "RAM", "Disk", "Credit / 28 days"].map(
+                  {["Plan", "CPU", "RAM", "Disk", "USD / 28 days"].map(
                     (s) => (
                       <th key={s} scope="col">
                         {s}
@@ -322,7 +326,7 @@ function EnglishAbout() {
                       <td>{p.cpu}%</td>
                       <td>{p.ram} MB</td>
                       <td>{p.disk} MB</td>
-                      <td>{p.credit.toLocaleString("en-US")}</td>
+                      <td>{formatUsd(p.credit)}</td>
                     </tr>
                   ))}
               </tbody>

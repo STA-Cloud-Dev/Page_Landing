@@ -1,3 +1,4 @@
+import { formatUsd } from '@/lib/credit-rate';
 import { allServicePlans } from "@/components/home/content";
 import type { Locale } from "./config";
 const phrases: [string, string][] = [
@@ -38,9 +39,9 @@ export function hostingPlans(locale: Locale) {
       const description = free
         ? "Verified accounts. Free Forever, no charges or renewal fees. Resources may change in the future."
         : plan.id === "donater"
-          ? "For users who donated over 200,000 VND. Free renewals under the Donater conditions."
+          ? "For users who donated over $8.00. Free renewals under the Donater conditions."
           : plan.id === "booster-discord"
-            ? "Boost the Discord server, then open a ticket to receive 50,000 Credit to create a server."
+            ? "Boost the Discord server, then open a ticket to receive $2.00 in Portal Credit to create a server."
             : plan.id === "linux-free"
               ? "Verified accounts. This community plan has its own Credit price and renewal limits."
               : plan.id === "openclaw"
@@ -61,7 +62,8 @@ export function hostingPlans(locale: Locale) {
             : "Confirm availability on the Portal. Infrastructure backups apply only where explicitly included; keep independent copies of important data.";
       return {
         ...plan,
-        name: plan.id === "donater" ? "STA Cloud Donater (200k+)" : plan.name,
+        price: formatUsd(plan.priceVnd),
+        name: plan.id === "donater" ? "STA Cloud Donater ($8+)" : plan.name,
         badge: englishSpec(plan.badge),
         period: englishSpec(plan.period),
         description,

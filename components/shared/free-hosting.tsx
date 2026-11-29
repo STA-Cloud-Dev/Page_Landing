@@ -18,7 +18,7 @@ export function FreeHosting({ locale = "vi" }: { locale?: Locale }) {
         </h1>
         <p>
           {en
-            ? "Free DEV and Free Gamming + AI are Free Forever: no charges, 0 Credit and free renewals. The 5-day management cycle is not a paid trial. Resources may change in the future. Verified accounts and available capacity are required."
+            ? "Free DEV and Free Gamming + AI are Free Forever: no charges, $0.00 and free renewals. The 5-day management cycle is not a paid trial. Resources may change in the future. Verified accounts and available capacity are required."
             : "Free DEV và Free Gamming + AI đều Free Forever: không thu phí, 0 Credit và gia hạn 0đ. Chu kỳ quản lý 5 ngày không phải dùng thử có phí. Cấu hình có thể điều chỉnh trong tương lai; dành cho tài khoản đã xác minh và tùy slot."}
         </p>
         <CreditRateNotice locale={locale} compact />
@@ -42,7 +42,7 @@ export function FreeHosting({ locale = "vi" }: { locale?: Locale }) {
                   </h3>
                 </div>
                 <div className="service-card-body">
-                  <p className="plan-price">0 Credit</p>
+                  <p className="plan-price">{en ? "$0.00" : "0 Credit"}</p>
                   <p className="mt-1 text-sm">
                     {en
                       ? `Management cycle: ${p.days} days`
