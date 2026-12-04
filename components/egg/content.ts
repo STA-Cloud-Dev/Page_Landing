@@ -35,7 +35,7 @@ const linuxFamilies: EggItem[] = [
   },
   {
     name: 'Debian',
-    variants: ['Debian 11 Bullseye', 'Debian 12 Bookworm', 'Debian 13 Trixie', 'Debian Forky'],
+    variants: ['Debian 12 Bookworm', 'Debian 13 Trixie', 'Debian Forky'],
   },
   {
     name: 'Security / Rolling',
