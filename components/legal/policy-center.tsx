@@ -44,9 +44,9 @@ const documents = [
     vi: "Hoàn Credit",
     en: "Credit refunds",
     viDescription:
-      "Thanh toán và quy đổi Credit; refund trong 3 giờ đầu sau khi mua nếu chọn sai gói hoặc không phù hợp nhu cầu.",
+      "Thanh toán, quy đổi Credit và hoàn gói mua trong 3 giờ đầu; nhóm FREE áp dụng điều kiện xóa/hoàn riêng.",
     enDescription:
-      "Payments and Credit conversion; 3-hour requests for mistaken or unsuitable server-plan purchases.",
+      "Payments, Credit conversion and 3-hour paid-plan refunds; FREE servers have separate deletion/refund conditions.",
     topics: [["billing", "Billing Policy"]],
   },
   {

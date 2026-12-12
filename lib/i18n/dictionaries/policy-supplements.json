@@ -43,9 +43,7 @@
         "title": "Server FREE — Activity và xóa server",
         "bullets": [
           "Server nhóm FREE có thể bị xóa nếu sau 1 giờ kể từ khi tạo không có log khởi chạy hoặc sử dụng trong Activity.",
-          "FREE bị xóa vì không có Activity sau 1 giờ hoặc không gia hạn sau 3 ngày hết hạn: hoàn 100% Credit thực trả cho lần mua/gia hạn của chu kỳ bị xóa, không cộng dồn các chu kỳ trước. Gói giá 0 Credit có khoản hoàn bằng 0.",
-          "Khách chủ động yêu cầu xóa server FREE không được hoàn Credit, kể cả trong 3 giờ đầu; ngoại lệ là sự cố thuộc trách nhiệm STA Cloud hoặc điều kiện hoàn riêng đã công bố, sau xác minh.",
-          "Hoàn Credit không bao gồm khôi phục dữ liệu. Không cam kết có bản sao hoặc khôi phục dữ liệu đã xóa; khách hàng cần tự giữ bản sao độc lập."
+          "Điều kiện hoàn Credit khi bị xóa hoặc khách chủ động yêu cầu xóa xem /refund/; chính sách dữ liệu xem /security/."
         ]
       }
     ],
@@ -93,7 +91,7 @@
         "title": "Data Retention Policy — Lưu trữ và xóa dữ liệu",
         "paragraphs": [
           "Server không gia hạn trong vòng 3 ngày kể từ thời điểm hết hạn sẽ bị xóa theo chính sách gia hạn của STA Cloud. Sau khi xóa, không còn cam kết truy cập hoặc khôi phục dữ liệu trên server. FREE Forever vẫn cần tuân thủ chu kỳ quản lý/gia hạn đã công bố.",
-          "Server nhóm FREE có thể bị xóa nếu sau 1 giờ kể từ khi tạo không có log hoạt động khởi chạy hoặc sử dụng trong Activity. Trường hợp bị xóa vì không có Activity sau 1 giờ hoặc không gia hạn sau 3 ngày hết hạn: hoàn 100% Credit thực trả cho lần mua/gia hạn của chu kỳ vừa bị xóa, không cộng dồn chu kỳ trước. Gói giá 0 Credit có khoản hoàn bằng 0. Khách chủ động yêu cầu xóa server FREE không được hoàn Credit, kể cả trong 3 giờ đầu; ngoại lệ là sự cố thuộc trách nhiệm STA Cloud hoặc điều kiện hoàn riêng đã công bố, sau xác minh. Hoàn Credit không bao gồm khôi phục dữ liệu.",
+          "Riêng nhóm FREE có thể bị xóa nếu sau 1 giờ kể từ lúc tạo không có log khởi chạy hoặc sử dụng trong Activity, theo /terms/. Việc xóa server không đồng nghĩa xóa ngay tài khoản, hồ sơ thanh toán hoặc ticket.",
           "Backup nếu còn được lưu theo chu kỳ và cấu hình sao lưu áp dụng cho dịch vụ; có thể được thay thế hoặc xóa độc lập với server. Không cam kết một số ngày lưu backup cố định cho mọi gói. Khách cần xác nhận thời hạn của gói trước khi dựa vào bản sao hạ tầng.",
           "Dữ liệu tài khoản, giao dịch, ticket và log kỹ thuật được giữ trong khoảng thời gian cần thiết để cung cấp dịch vụ, đối soát, xử lý an ninh, tranh chấp hoặc nghĩa vụ pháp luật. Các nhóm dữ liệu này không mặc nhiên bị xóa cùng server và không có chung mốc 3 ngày. STA Cloud không công bố một thời hạn số ngày chung khi chưa có lịch lưu giữ áp dụng được xác nhận.",
           "Chủ tài khoản có thể yêu cầu truy cập, chỉnh sửa hoặc xóa dữ liệu cá nhân qua ticket/email; yêu cầu được xác minh danh tính và xem xét theo nghĩa vụ pháp lý, bảo mật và vận hành. Khi còn căn cứ phải lưu, STA Cloud thông báo phạm vi có thể xử lý thay vì cam kết xóa ngay mọi bản ghi. Không gửi giấy tờ hoặc bí mật vào nhóm công khai."
@@ -145,9 +143,7 @@
         "title": "FREE servers — Activity and deletion",
         "bullets": [
           "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation.",
-          "Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A $0.00 plan has a refund of 0 Credit.",
-          "Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions.",
-          "A Credit refund does not include data recovery. Backup availability and deleted-data recovery are not promised; keep independent copies."
+          "Refund eligibility for inactivity/expiry deletion or customer-requested deletion is defined at /en/refund/; backup/data conditions are defined at /en/security/."
         ]
       }
     ],
@@ -195,7 +191,7 @@
         "title": "Data Retention Policy — Storage and deletion",
         "paragraphs": [
           "A server not renewed within 3 days after expiry is deleted under STA Cloud’s renewal policy. Access or restoration of server data is not guaranteed afterwards. Free Forever services must still follow their published management/renewal cycle.",
-          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation. Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A 0-Credit plan has a refund of 0. Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions. A Credit refund does not include data recovery.",
+          "FREE-group servers may also be deleted if Activity contains no startup or usage logs 1 hour after creation, under /en/terms/. Server deletion does not automatically erase the account, payment records or support tickets.",
           "Any remaining backups follow the service’s configured retention cycle and may be replaced or deleted independently of the server. No universal fixed number of backup-retention days is promised. Confirm plan-specific retention before relying on infrastructure copies.",
           "Account, payment, ticket and technical-log records are retained as needed for service delivery, reconciliation, security, disputes or legal obligations. They are not automatically deleted with the server and do not share its 3-day deadline. No single day count is published without a confirmed applicable retention schedule.",
           "Account owners may request access, correction or deletion of personal data through a ticket/email. Identity, legal, security and operational requirements are checked. Where records must be retained, STA Cloud explains the scope it can process rather than promising immediate deletion of every record. Do not send identity documents or secrets in public groups."

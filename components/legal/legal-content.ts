@@ -1,6 +1,5 @@
 import supplements from '@/lib/i18n/dictionaries/policy-supplements.json';
 import expiryPolicy from '@/lib/i18n/dictionaries/server-expiry.json';
-import { freePolicyBullets } from '@/components/shared/free-plans';
 
 export type LegalSubsection = {
   title: string;
@@ -22,7 +21,7 @@ export const slaLastUpdated = '24/11/2026';
 export const partnerLastUpdated = '12/12/2026';
 
 export const termsSections: LegalSection[] = [
-  { title: 'Chính sách nhóm FREE trên Portal', bullets: freePolicyBullets },
+  { title: 'Phạm vi dịch vụ nhóm FREE', bullets: ["Free DEV và Free Gamming + AI dành cho tài khoản đã xác minh, Free Forever, giá 0 Credit / chu kỳ quản lý 5 ngày và gia hạn 0đ. Cấu hình có thể thay đổi trong tương lai.", "Quy định Activity, xóa server không hoạt động và gia hạn/hết hạn được nêu trong các mục tương ứng của Điều khoản này.", "Điều kiện và số Credit được hoàn của nhóm FREE xem Chính sách hoàn Credit tại /refund/. Quyền lợi sao lưu, bảo toàn dữ liệu và phí lấy bản sao còn tồn tại xem Bảo mật máy chủ tại /security/."] },
   {
     title: '1. Thanh toán',
     bullets: [
@@ -34,7 +33,7 @@ export const termsSections: LegalSection[] = [
   {
     title: '2. Chấm dứt dịch vụ',
     bullets: [
-      'Chúng tôi có thể tạm ngưng hoặc chấm dứt tài khoản của bạn khi cần, theo quyền quyết định của chúng tôi.',
+      'STA Cloud có thể tạm ngưng hoặc chấm dứt tài khoản theo quy định vi phạm, an ninh và quy trình khóa dịch vụ/khiếu nại đã công bố trong Điều khoản này.',
       'Nếu tài khoản của bạn bị chấm dứt, bạn sẽ mất quyền truy cập và dữ liệu của bạn có thể bị xóa.',
     ],
   },
@@ -42,7 +41,7 @@ export const termsSections: LegalSection[] = [
     title: '3. Trách nhiệm pháp lý và bảo đảm',
     bullets: [
       'Dịch vụ được cung cấp theo hiện trạng và theo khả năng sẵn có. Chúng tôi không thể bảo đảm dịch vụ sẽ luôn hoàn hảo hoặc không bị gián đoạn.',
-      'Chúng tôi không chịu trách nhiệm đối với bất kỳ mất mát, thiệt hại hoặc sự cố dữ liệu nào.',
+      'Trách nhiệm dữ liệu và giới hạn hỗ trợ thực hiện theo Bảo mật máy chủ tại /security/. Quy định này không loại bỏ quyền hoàn Credit hoặc bồi hoàn SLA đủ điều kiện đã công bố tại /refund/ và /sla/.',
     ],
   },
   {
@@ -142,7 +141,7 @@ export const termsSections: LegalSection[] = [
     bullets: [
       'Free Forever mô tả chính sách giá 0 Credit của hosting FREE tại thời điểm công bố, không phải cam kết tài nguyên vô hạn hoặc không bao giờ thay đổi cấu hình.',
       'STACloud có thể giới hạn số lượng plan, thời gian cấp phát hoặc tạm dừng đăng ký mới khi hạ tầng không còn đủ tài nguyên.',
-      'Dịch vụ miễn phí không thuộc phạm vi bồi hoàn SLA, không hỗ trợ backup và được cung cấp theo khả năng hiện có.',
+      'Dịch vụ miễn phí không thuộc phạm vi bồi hoàn SLA và được cung cấp theo khả năng hiện có. Điều kiện bản sao dữ liệu còn tồn tại được quy định riêng tại /security/.',
     ],
   },
   {
@@ -166,7 +165,7 @@ export const termsSections: LegalSection[] = [
   },
 ];
 
-termsSections.push({ id: 'renewal-expiration', title: expiryPolicy.vi.title, paragraphs: [expiryPolicy.vi.text, expiryPolicy.vi.activity, expiryPolicy.vi.backup] });
+termsSections.push({ id: 'renewal-expiration', title: 'Gia hạn, hết hạn và xóa server', bullets: [expiryPolicy.vi.text, 'Quy tắc không có Activity sau 1 giờ chỉ áp dụng nhóm FREE, theo mục Server FREE — Activity và xóa server bên dưới.', 'Điều kiện hoàn Credit khi xóa server xem /refund/; quyền lợi sao lưu và yêu cầu lấy dữ liệu xem /security/.'] });
 
 export const privacySections: LegalSection[] = [
   {

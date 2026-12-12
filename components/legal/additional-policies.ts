@@ -1,5 +1,4 @@
 import supplements from '@/lib/i18n/dictionaries/policy-supplements.json';
-import expiryPolicy from '@/lib/i18n/dictionaries/server-expiry.json';
 import { freePolicyBullets } from '@/components/shared/free-plans';
 import type { LegalSection } from './legal-content';
 
@@ -8,7 +7,7 @@ export const securityUpdated = '12/12/2026';
 export const refundUpdated = '12/12/2026';
 
 export const refundSections: LegalSection[] = [
-  { title: 'Chính sách riêng cho nhóm FREE', bullets: freePolicyBullets },
+  { title: 'Chính sách riêng cho nhóm FREE', bullets: [...freePolicyBullets.slice(0, 4), 'Hoàn Credit không bao gồm khôi phục dữ liệu. Quyền lợi backup và phí lấy bản sao FREE còn tồn tại xem /security/.', freePolicyBullets[6]] },
   { title: '1. Nguyên tắc hoàn vào số dư Credit', bullets: [
     'Theo chính sách dịch vụ của STACloud, giao dịch đã hoàn tất không được hoàn bằng tiền mặt, chuyển khoản ngân hàng, ví điện tử hoặc cổng thanh toán bên ngoài. Ngoại lệ bắt buộc theo pháp luật áp dụng vẫn được thực hiện.',
     'Khoản hoàn trả hoặc bồi hoàn được chấp thuận được cộng vào số dư Credit của chính tài khoản Portal đã thanh toán tại portal.stacloud.eu.cc.',
@@ -71,7 +70,7 @@ export const securitySections: LegalSection[] = [
   ] },
 ];
 
-securitySections.push({ id: 'renewal-expiration', title: expiryPolicy.vi.title, paragraphs: [expiryPolicy.vi.text, expiryPolicy.vi.activity, expiryPolicy.vi.backup] });
+
 
 export const cookieSections: LegalSection[] = [
   { title: '1. Phạm vi và khái niệm', paragraphs: [

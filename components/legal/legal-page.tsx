@@ -67,26 +67,20 @@ export function LegalPage({
               >
                 {s.id && <span id={s.id} className="policy-anchor" aria-hidden="true" />}
                 <h2>{s.title}</h2>
-                {s.paragraphs?.map((p, j) => (
-                  <p key={j}>{p}</p>
-                ))}
-                {s.bullets && (
-                  <ul>
-                    {s.bullets.map((b, j) => (
-                      <li key={j}>{b}</li>
+                {((s.paragraphs?.length ?? 0) + (s.bullets?.length ?? 0) > 0) && (
+                  <ul role="list">
+                    {[...(s.paragraphs ?? []), ...(s.bullets ?? [])].map((item, j) => (
+                      <li key={j}>{item}</li>
                     ))}
                   </ul>
                 )}
                 {s.subsections?.map((sub) => (
                   <section key={sub.title}>
                     <h3>{sub.title}</h3>
-                    {sub.paragraphs?.map((p, j) => (
-                      <p key={j}>{p}</p>
-                    ))}
-                    {sub.bullets && (
-                      <ul>
-                        {sub.bullets.map((b, j) => (
-                          <li key={j}>{b}</li>
+                    {((sub.paragraphs?.length ?? 0) + (sub.bullets?.length ?? 0) > 0) && (
+                      <ul role="list">
+                        {[...(sub.paragraphs ?? []), ...(sub.bullets ?? [])].map((item, j) => (
+                          <li key={j}>{item}</li>
                         ))}
                       </ul>
                     )}

@@ -323,3 +323,25 @@ for (const prefix of ['', 'en/']) {
   }
 }
 console.log('Deletion/refund/backup checks passed in both languages.');
+
+for (const prefix of ['', 'en/']) {
+  for (const page of ['terms', 'privacy', 'sla', 'refund', 'security', 'cookies', 'partner']) {
+    const html = read(`${prefix}${page}/index.html`);
+    const articles = [...html.matchAll(/<article class="legal-article"[^>]*>(.*?)<\/article>/gs)];
+    assert.ok(articles.length > 0, `Missing policy sections: ${prefix}${page}`);
+    for (const [, content] of articles) {
+      assert.ok(content.includes('<ul role="list">') && content.includes('<li>'), `Missing policy bullets: ${prefix}${page}`);
+      assert.ok(!content.includes('<p>'), `Unformatted policy paragraph: ${prefix}${page}`);
+    }
+    const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
+    assert.equal(new Set(ids).size, ids.length, `Duplicate policy anchors: ${prefix}${page}`);
+  }
+  const privacy = read(`${prefix}privacy/index.html`);
+  assert.ok(![...privacy.matchAll(/<article class="legal-article"[^>]*>(.*?)<\/article>/gs)].some(m => m[1].includes('100%')), 'Privacy must not contain refund amounts');
+  const security = read(`${prefix}security/index.html`);
+  assert.ok(!security.includes('id="renewal-expiration"'), 'Security must not duplicate expiry/refund rules');
+  const refund = read(`${prefix}refund/index.html`);
+  const free = refund.match(/<article class="legal-article"[^>]*>(.*?)<\/article>/s)?.[1];
+  assert.ok(free && !free.includes('Tuesday') && !free.includes('Thứ 3'), 'FREE refund section must not include paid backup schedule');
+}
+console.log('All 14 legal pages passed list formatting, scope and unique-anchor checks.');
