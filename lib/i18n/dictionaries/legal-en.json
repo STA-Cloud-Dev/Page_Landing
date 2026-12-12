@@ -5,8 +5,14 @@
     "sections": [
       {
         "title": "FREE plans",
-        "paragraphs": [
-          "Free DEV and Free Gamming + AI are Free Forever: 0 Credit, free renewals and a 5-day management cycle. Verified accounts are required. Resources may change in the future. Neither plan includes backups or data recovery. FREE-group refunds follow the Activity, expiry and customer-requested deletion conditions at /en/refund/. This specific policy takes precedence over general free-service wording."
+        "bullets": [
+          "Verified accounts are required. Free DEV and Free Gamming + AI are Free Forever: $0.00 per 5-day management cycle, with free renewals. Resources may change.",
+          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation.",
+          "Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A $0.00 plan has a refund of 0 Credit.",
+          "Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions.",
+          "FREE does not include backups or guaranteed data preservation. If a usable copy remains, supplying backup data costs $0.20/GB (5,000 Credit/GB). Size and total cost are confirmed through a ticket before proceeding.",
+          "A Credit refund does not include data recovery. Backup availability and deleted-data recovery are not promised; keep independent copies.",
+          "This FREE-group policy takes precedence over the general paid-server 3-hour cancellation policy. No double refund applies to the same payment; abuse does not create refund eligibility."
         ]
       },
       {
@@ -247,9 +253,14 @@
     "sections": [
       {
         "title": "1. Scope",
-        "paragraphs": [
-          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation. Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A 0-Credit plan has a refund of 0. Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions. A Credit refund does not include data recovery.",
-          "This FREE-group policy takes precedence over the general paid-server 3-hour cancellation policy. Refunds return to the paying Portal account as Credit, not cash. Abuse does not create refund eligibility."
+        "bullets": [
+          "Verified accounts are required. Free DEV and Free Gamming + AI are Free Forever: $0.00 per 5-day management cycle, with free renewals. Resources may change.",
+          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation.",
+          "Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A $0.00 plan has a refund of 0 Credit.",
+          "Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions.",
+          "FREE does not include backups or guaranteed data preservation. If a usable copy remains, supplying backup data costs $0.20/GB (5,000 Credit/GB). Size and total cost are confirmed through a ticket before proceeding.",
+          "A Credit refund does not include data recovery. Backup availability and deleted-data recovery are not promised; keep independent copies.",
+          "This FREE-group policy takes precedence over the general paid-server 3-hour cancellation policy. No double refund applies to the same payment; abuse does not create refund eligibility."
         ]
       },
       {
@@ -305,8 +316,11 @@
       },
       {
         "title": "4. Backups and recovery",
-        "paragraphs": [
-          "Paid servers supplied directly by STA Cloud, outside the FREE group, include infrastructure backups, usually on Tuesday, Friday and Sunday. The account owner may request a backup copy and free download through a ticket after ownership verification. FREE-group servers do not include backups or guaranteed data preservation. If a usable copy remains, supplying FREE backup data costs $0.20/GB at US$1 = 25,000 VND (5,000 Credit/GB). Size and total cost are confirmed in the ticket before proceeding. No fee or recovery promise applies to a nonexistent copy. Keep independent backups.",
+        "bullets": [
+          "Paid servers supplied directly by STA Cloud, outside the FREE group, include infrastructure backups, usually on Tuesday, Friday and Sunday.",
+          "The account owner may request a backup copy and free download through a ticket after ownership verification.",
+          "FREE does not include backups or guaranteed data preservation. If a usable copy remains, supplying backup data costs $0.20/GB (5,000 Credit/GB). Size and total cost are confirmed through a ticket before proceeding.",
+          "A Credit refund does not include data recovery. Backup availability and deleted-data recovery are not promised; keep independent copies.",
           "Infrastructure copies do not replace independent backups. Retention, completeness and successful restoration are not guaranteed; confirm the requested recovery point through a ticket."
         ]
       },

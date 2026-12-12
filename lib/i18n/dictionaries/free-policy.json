@@ -1,0 +1,20 @@
+{
+  "vi": [
+    "Dành cho tài khoản đã xác minh. Free DEV và Free Gamming + AI đều Free Forever, giá 0 Credit / chu kỳ quản lý 5 ngày, gia hạn 0đ; cấu hình có thể được điều chỉnh trong tương lai.",
+    "Server nhóm FREE có thể bị xóa nếu sau 1 giờ kể từ khi tạo không có log khởi chạy hoặc sử dụng trong Activity.",
+    "FREE bị xóa vì không có Activity sau 1 giờ hoặc không gia hạn sau 3 ngày hết hạn: hoàn 100% Credit thực trả cho lần mua/gia hạn của chu kỳ bị xóa, không cộng dồn các chu kỳ trước. Gói giá 0 Credit có khoản hoàn bằng 0.",
+    "Khách chủ động yêu cầu xóa server FREE không được hoàn Credit, kể cả trong 3 giờ đầu; ngoại lệ là sự cố thuộc trách nhiệm STA Cloud hoặc điều kiện hoàn riêng đã công bố, sau xác minh.",
+    "FREE không bao gồm backup hoặc cam kết bảo toàn dữ liệu. Nếu còn bản sao có thể cung cấp, phí lấy dữ liệu backup là 5.000 Credit/GB; dung lượng và tổng phí được xác nhận qua ticket trước khi thực hiện.",
+    "Hoàn Credit không bao gồm khôi phục dữ liệu. Không cam kết có bản sao hoặc khôi phục dữ liệu đã xóa; khách hàng cần tự giữ bản sao độc lập.",
+    "Chính sách FREE được ưu tiên so với quy định hủy gói trả phí và mốc 3 giờ. Không hoàn hai lần cho cùng khoản thanh toán; hành vi vi phạm không tạo quyền hưởng hoàn Credit."
+  ],
+  "en": [
+    "Verified accounts are required. Free DEV and Free Gamming + AI are Free Forever: $0.00 per 5-day management cycle, with free renewals. Resources may change.",
+    "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation.",
+    "Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A $0.00 plan has a refund of 0 Credit.",
+    "Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions.",
+    "FREE does not include backups or guaranteed data preservation. If a usable copy remains, supplying backup data costs $0.20/GB (5,000 Credit/GB). Size and total cost are confirmed through a ticket before proceeding.",
+    "A Credit refund does not include data recovery. Backup availability and deleted-data recovery are not promised; keep independent copies.",
+    "This FREE-group policy takes precedence over the general paid-server 3-hour cancellation policy. No double refund applies to the same payment; abuse does not create refund eligibility."
+  ]
+}

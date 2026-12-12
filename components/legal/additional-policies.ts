@@ -1,6 +1,6 @@
 import supplements from '@/lib/i18n/dictionaries/policy-supplements.json';
 import expiryPolicy from '@/lib/i18n/dictionaries/server-expiry.json';
-import { freePolicy } from '@/components/shared/free-plans';
+import { freePolicyBullets } from '@/components/shared/free-plans';
 import type { LegalSection } from './legal-content';
 
 export const policyUpdated = '17/11/2026';
@@ -8,7 +8,7 @@ export const securityUpdated = '12/12/2026';
 export const refundUpdated = '12/12/2026';
 
 export const refundSections: LegalSection[] = [
-  { title: 'Chính sách riêng cho nhóm FREE', paragraphs: [freePolicy, 'Chính sách nhóm FREE ở trên được ưu tiên so với quy định hủy gói trả phí và mốc 3 giờ bên dưới. Không hoàn hai lần cho cùng khoản thanh toán; các hành vi vi phạm quy định không tạo quyền hưởng hoàn Credit.'] },
+  { title: 'Chính sách riêng cho nhóm FREE', bullets: freePolicyBullets },
   { title: '1. Nguyên tắc hoàn vào số dư Credit', bullets: [
     'Theo chính sách dịch vụ của STACloud, giao dịch đã hoàn tất không được hoàn bằng tiền mặt, chuyển khoản ngân hàng, ví điện tử hoặc cổng thanh toán bên ngoài. Ngoại lệ bắt buộc theo pháp luật áp dụng vẫn được thực hiện.',
     'Khoản hoàn trả hoặc bồi hoàn được chấp thuận được cộng vào số dư Credit của chính tài khoản Portal đã thanh toán tại portal.stacloud.eu.cc.',
@@ -58,10 +58,12 @@ export const securitySections: LegalSection[] = [
     'Cập nhật hệ điều hành, thư viện, plugin; bảo vệ token bot, khóa API, tệp .env và thông tin thanh toán. Không gửi bí mật vào nhóm chat công khai.',
     'Khách hàng chịu trách nhiệm với người được mình chia sẻ quyền. Báo ngay khi phát hiện truy cập lạ để phối hợp khóa phiên, cô lập và khôi phục.',
   ] },
-  { title: '4. Backup và khôi phục', paragraphs: [
-    'Nhóm FREE và OpenClaw Beta không được cam kết backup tự động. Người dùng phải chủ động giữ bản sao bên ngoài hệ thống.',
-    expiryPolicy.vi.backup,
-    'Backup hạ tầng không thay thế bản sao độc lập của khách hàng; khả năng khôi phục phụ thuộc bản sao còn hợp lệ. Nêu rõ mốc dữ liệu cần khôi phục khi tạo ticket.',
+  { title: '4. Backup và khôi phục', bullets: [
+    'Server trả phí do STA Cloud trực tiếp cung cấp, ngoài nhóm FREE, được sao lưu dự phòng; lịch thường vào Thứ 3, Thứ 6 và Chủ nhật.',
+    'Chủ tài khoản tạo ticket để yêu cầu bản sao và tải backup miễn phí sau xác minh quyền sở hữu.',
+    freePolicyBullets[4],
+    freePolicyBullets[5],
+    'Bản sao hạ tầng không thay thế backup độc lập của khách hàng. Thời gian lưu, tính đầy đủ và khả năng khôi phục phụ thuộc bản sao còn hợp lệ; xác nhận mốc dữ liệu cần lấy qua ticket.',
   ] },
   { title: '5. Báo cáo lỗ hổng và ứng phó sự cố', paragraphs: [
     'Báo cáo riêng qua stacloud.dev@gmail.com hoặc Ticket Discord. Cung cấp phạm vi, cách tái hiện và tác động; không tải dữ liệu khách hàng, phá hoại, gây gián đoạn hoặc công khai chi tiết khai thác khi chưa phối hợp xử lý.',

@@ -1,6 +1,6 @@
 import supplements from '@/lib/i18n/dictionaries/policy-supplements.json';
 import expiryPolicy from '@/lib/i18n/dictionaries/server-expiry.json';
-import { freePolicy } from '@/components/shared/free-plans';
+import { freePolicyBullets } from '@/components/shared/free-plans';
 
 export type LegalSubsection = {
   title: string;
@@ -22,7 +22,7 @@ export const slaLastUpdated = '24/11/2026';
 export const partnerLastUpdated = '12/12/2026';
 
 export const termsSections: LegalSection[] = [
-  { title: 'Chính sách nhóm FREE trên Portal', paragraphs: [freePolicy, 'Free DEV và Free Gamming + AI có giá 0 Credit / 5 ngày, gia hạn 0đ; cả hai đều Free Forever, cấu hình có thể điều chỉnh trong tương lai. Chỉ các gói FREE khác có thanh toán Credit mới áp dụng chính sách hoàn riêng. Chính sách này được ưu tiên khi có sự khác biệt với quy định chung về dịch vụ miễn phí; không cam kết khôi phục dữ liệu.'] },
+  { title: 'Chính sách nhóm FREE trên Portal', bullets: freePolicyBullets },
   {
     title: '1. Thanh toán',
     bullets: [

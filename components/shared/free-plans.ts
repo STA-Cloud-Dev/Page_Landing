@@ -1,6 +1,7 @@
-import deletionPolicy from '@/lib/i18n/dictionaries/server-expiry.json';
+import freePolicyContent from '@/lib/i18n/dictionaries/free-policy.json';
 // FREE deletion, refund and backup rules approved by the owner on 12/12/2026.
-export const freePolicy = 'Dành cho tài khoản đã xác minh. Free DEV và Free Gamming + AI đều Free Forever, không thu phí, 0 Credit / chu kỳ quản lý 5 ngày, gia hạn 0đ; cấu hình tài nguyên có thể được điều chỉnh trong tương lai; không có khoản thanh toán để hoàn; không bao gồm backup hoặc cam kết bảo toàn dữ liệu. ' + deletionPolicy.vi.activity + ' ' + deletionPolicy.vi.backup;
+export const freePolicyBullets = freePolicyContent.vi;
+export const freePolicy = freePolicyBullets[0] + ' FREE không bao gồm backup hoặc bảo đảm dữ liệu; điều kiện xóa và hoàn Credit xem tại /refund/.';
 
 export const freePlans = [
   { id: 'free-gaming-ai', name: 'STA Cloud Free Gamming + AI', cpu: 75, ram: 2048, disk: 3072, credit: 0, days: 5, renewalDays: 4, ports: 1, backups: 0, slots: 1, requirement: 'Tài khoản đã xác minh' },

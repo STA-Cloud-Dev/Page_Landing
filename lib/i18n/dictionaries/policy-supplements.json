@@ -41,8 +41,11 @@
       {
         "id": "free-inactivity",
         "title": "Server FREE — Activity và xóa server",
-        "paragraphs": [
-          "Server nhóm FREE có thể bị xóa nếu sau 1 giờ kể từ khi tạo không có log hoạt động khởi chạy hoặc sử dụng trong Activity. Trường hợp bị xóa vì không có Activity sau 1 giờ hoặc không gia hạn sau 3 ngày hết hạn: hoàn 100% Credit thực trả cho lần mua/gia hạn của chu kỳ vừa bị xóa, không cộng dồn chu kỳ trước. Gói giá 0 Credit có khoản hoàn bằng 0. Khách chủ động yêu cầu xóa server FREE không được hoàn Credit, kể cả trong 3 giờ đầu; ngoại lệ là sự cố thuộc trách nhiệm STA Cloud hoặc điều kiện hoàn riêng đã công bố, sau xác minh. Hoàn Credit không bao gồm khôi phục dữ liệu."
+        "bullets": [
+          "Server nhóm FREE có thể bị xóa nếu sau 1 giờ kể từ khi tạo không có log khởi chạy hoặc sử dụng trong Activity.",
+          "FREE bị xóa vì không có Activity sau 1 giờ hoặc không gia hạn sau 3 ngày hết hạn: hoàn 100% Credit thực trả cho lần mua/gia hạn của chu kỳ bị xóa, không cộng dồn các chu kỳ trước. Gói giá 0 Credit có khoản hoàn bằng 0.",
+          "Khách chủ động yêu cầu xóa server FREE không được hoàn Credit, kể cả trong 3 giờ đầu; ngoại lệ là sự cố thuộc trách nhiệm STA Cloud hoặc điều kiện hoàn riêng đã công bố, sau xác minh.",
+          "Hoàn Credit không bao gồm khôi phục dữ liệu. Không cam kết có bản sao hoặc khôi phục dữ liệu đã xóa; khách hàng cần tự giữ bản sao độc lập."
         ]
       }
     ],
@@ -73,8 +76,11 @@
       {
         "id": "backup-restore",
         "title": "Backup & Restore Policy — Bản sao lưu và khôi phục",
-        "paragraphs": [
-          "Server trả phí do STA Cloud trực tiếp cung cấp, ngoài nhóm FREE, được sao lưu dự phòng; lịch sao lưu thường vào Thứ 3, Thứ 6 và Chủ nhật. Chủ tài khoản tạo ticket để yêu cầu bản sao và tải backup miễn phí sau xác minh quyền sở hữu. Nhóm FREE không được bao gồm backup hoặc bảo đảm bảo toàn dữ liệu. Nếu còn bản sao có thể cung cấp, yêu cầu lấy dữ liệu backup của nhóm FREE tính phí 5.000 Credit/GB (1 Credit = 1 VNĐ); dung lượng và tổng phí được xác nhận qua ticket trước khi thực hiện. Không thu phí hoặc hứa khôi phục một bản sao không tồn tại. Khách hàng cần tự giữ bản sao độc lập.",
+        "bullets": [
+          "Server trả phí do STA Cloud trực tiếp cung cấp, ngoài nhóm FREE, được sao lưu dự phòng; lịch thường vào Thứ 3, Thứ 6 và Chủ nhật.",
+          "Chủ tài khoản tạo ticket để yêu cầu bản sao và tải backup miễn phí sau xác minh quyền sở hữu.",
+          "FREE không bao gồm backup hoặc cam kết bảo toàn dữ liệu. Nếu còn bản sao có thể cung cấp, phí lấy dữ liệu backup là 5.000 Credit/GB; dung lượng và tổng phí được xác nhận qua ticket trước khi thực hiện.",
+          "Hoàn Credit không bao gồm khôi phục dữ liệu. Không cam kết có bản sao hoặc khôi phục dữ liệu đã xóa; khách hàng cần tự giữ bản sao độc lập.",
           "Số bản giữ lại và thời gian lưu phụ thuộc cấu hình gói/node được xác nhận; không có cam kết giữ mọi phiên bản hoặc lưu vô thời hạn. Bản sao có thể bị thay thế theo chu kỳ; dữ liệu mới phát sinh sau lần sao lưu gần nhất có thể không nằm trong bản đó.",
           "Gửi ticket từ chủ tài khoản, nêu server, mốc dữ liệu mong muốn và mục đích nhận file hoặc restore. Nếu backup còn tồn tại khi yêu cầu, STA Cloud cung cấp bản sao còn có sau xác minh quyền sở hữu. Việc khôi phục vào server đang có dữ liệu cần xác nhận phạm vi ghi đè trước khi thực hiện.",
           "Không bảo đảm backup luôn tồn tại, đầy đủ, không hỏng hoặc tương thích để restore; không cam kết khôi phục dữ liệu đã xóa. Khách hàng cần giữ bản sao độc lập và kiểm tra khả năng phục hồi. Yêu cầu nhận backup không dừng quy trình xóa server hết hạn hoặc tự tạo quyền lợi backup cho gói không có."
@@ -137,8 +143,11 @@
       {
         "id": "free-inactivity",
         "title": "FREE servers — Activity and deletion",
-        "paragraphs": [
-          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation. Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A 0-Credit plan has a refund of 0. Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions. A Credit refund does not include data recovery."
+        "bullets": [
+          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation.",
+          "Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A $0.00 plan has a refund of 0 Credit.",
+          "Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions.",
+          "A Credit refund does not include data recovery. Backup availability and deleted-data recovery are not promised; keep independent copies."
         ]
       }
     ],
@@ -169,8 +178,11 @@
       {
         "id": "backup-restore",
         "title": "Backup & Restore Policy — Copies and recovery",
-        "paragraphs": [
-          "Paid servers supplied directly by STA Cloud, outside the FREE group, include infrastructure backups, usually on Tuesday, Friday and Sunday. The account owner may request a backup copy and free download through a ticket after ownership verification. FREE-group servers do not include backups or guaranteed data preservation. If a usable copy remains, supplying FREE backup data costs $0.20/GB at US$1 = 25,000 VND (5,000 Credit/GB). Size and total cost are confirmed in the ticket before proceeding. No fee or recovery promise applies to a nonexistent copy. Keep independent backups.",
+        "bullets": [
+          "Paid servers supplied directly by STA Cloud, outside the FREE group, include infrastructure backups, usually on Tuesday, Friday and Sunday.",
+          "The account owner may request a backup copy and free download through a ticket after ownership verification.",
+          "FREE does not include backups or guaranteed data preservation. If a usable copy remains, supplying backup data costs $0.20/GB (5,000 Credit/GB). Size and total cost are confirmed through a ticket before proceeding.",
+          "A Credit refund does not include data recovery. Backup availability and deleted-data recovery are not promised; keep independent copies.",
           "Retained copy counts and storage periods depend on the confirmed plan/node configuration. Not every historical version is kept, and retention is not indefinite. New data after a backup may be absent from that copy.",
           "The account owner must open a ticket identifying the server, desired recovery point and whether they need files or restoration. If a backup still exists at request time, STA Cloud supplies the remaining copy after ownership verification. Restoration over existing server data requires confirmation of the overwrite scope first.",
           "Backup availability, completeness, integrity and restore compatibility are not guaranteed. Deleted-data recovery is not promised. Keep independent copies and test recovery. A backup request does not stop expiry deletion or create backup benefits for an ineligible plan."
