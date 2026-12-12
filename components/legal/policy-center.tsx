@@ -67,7 +67,11 @@ const documents = [
       "Cookie phiên đăng nhập, xác minh an ninh, bộ nhớ giao diện và cách kiểm soát dữ liệu trình duyệt.",
     enDescription:
       "Session cookies, security verification, interface preferences and browser storage controls.",
-    topics: [],
+    topics: [
+      ["muc-2", "Cookie thiết yếu và an ninh", "Essential & security cookies"],
+      ["muc-3", "Tùy chọn giao diện và phân tích", "Preferences & analytics"],
+      ["muc-4", "Kiểm soát và xóa dữ liệu trình duyệt", "Browser data controls"],
+    ],
   },
   {
     path: "partner",
@@ -77,7 +81,11 @@ const documents = [
       "Điều kiện hợp tác, giảm 20% cho dịch vụ đủ điều kiện và mục tiêu phản hồi ban đầu.",
     enDescription:
       "Cooperation conditions, 20% off eligible services and initial response targets.",
-    topics: [],
+    topics: [
+      ["muc-2", "Tư cách Partner", "Partner status"],
+      ["muc-3", "Ưu đãi Partner", "Partner benefits"],
+      ["muc-13", "Dữ liệu và backup", "Data & backups"],
+    ],
   },
 ];
 export function PolicyCenter({ locale = "vi" }: { locale?: Locale }) {
@@ -89,7 +97,7 @@ export function PolicyCenter({ locale = "vi" }: { locale?: Locale }) {
     name: title,
     url: `${siteUrl}${en ? "/en" : ""}/policies/`,
     inLanguage: locale,
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-12",
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: documents.length,
@@ -121,7 +129,7 @@ export function PolicyCenter({ locale = "vi" }: { locale?: Locale }) {
               : "7 văn bản tại một nơi để hiểu rõ dịch vụ, thanh toán, dữ liệu và hỗ trợ. Chọn chính sách hoặc đi thẳng đến nội dung bạn cần bên dưới."}
           </p>
           <p className="text-sm">
-            {en ? "Reviewed: 24 November 2026" : "Rà soát nội dung: 24/11/2026"}
+            {en ? "Reviewed: 12 December 2026" : "Rà soát nội dung: 12/12/2026"}
           </p>
           <ContactLinks />
         </header>
@@ -155,13 +163,13 @@ export function PolicyCenter({ locale = "vi" }: { locale?: Locale }) {
               </p>
               {doc.topics.length > 0 && (
                 <ul className="mt-auto border-t border-cyan-300/20 pt-3">
-                  {doc.topics.map(([id, label]) => (
+                  {doc.topics.map(([id, label, englishLabel]) => (
                     <li key={id}>
                       <a
                         href={`${localizedPath(doc.path, locale)}#${id}`}
                         className="inline-flex min-h-11 items-center text-xs font-semibold leading-6 text-cyan-200"
                       >
-                        {label} →
+                        {en && englishLabel ? englishLabel : label} →
                       </a>
                     </li>
                   ))}
