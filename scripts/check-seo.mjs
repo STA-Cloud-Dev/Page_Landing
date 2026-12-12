@@ -309,3 +309,17 @@ assert.ok(read('vps/index.html').includes('355.132 VNĐ'), 'Vietnamese VPS prici
 assert.ok(read('pricing/index.html').includes('69.000 Credit'), 'Vietnamese hosting pricing changed');
 assert.ok(read('en/index.html').includes('"priceCurrency":"USD"'), 'English offer schema must use USD');
 console.log('Currency checks passed: English USD at 25,000 VND, hosting/VPS/GPU prices, and Vietnamese prices preserved.');
+
+for (const prefix of ['', 'en/']) {
+  const terms = read(`${prefix}terms/index.html`);
+  const refund = read(`${prefix}refund/index.html`);
+  const security = read(`${prefix}security/index.html`);
+  assert.equal((terms.match(/id="renewal-expiration"/g) || []).length, 1, 'Unique expiry anchor');
+  for (const fact of prefix ? ['Activity', '1 hour', '100%', '3 days', 'Customer-requested deletion'] : ['Activity', '1 giờ', '100%', '3 ngày', 'chủ động yêu cầu xóa']) {
+    assert.ok(refund.includes(fact), `Missing deletion/refund condition ${prefix}: ${fact}`);
+  }
+  for (const fact of prefix ? ['$0.20/GB', 'free download', 'Tuesday, Friday and Sunday'] : ['5.000 Credit/GB', 'tải backup miễn phí', 'Thứ 3, Thứ 6 và Chủ nhật']) {
+    assert.ok(security.includes(fact), `Missing backup rule ${prefix}: ${fact}`);
+  }
+}
+console.log('Deletion/refund/backup checks passed in both languages.');

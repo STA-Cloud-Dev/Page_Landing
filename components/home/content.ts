@@ -43,7 +43,7 @@ export const allServicePlans = [
     id: plan.id,
     category: 'community',
     name: plan.name,
-    badge: plan.credit === 0 ? 'Free Forever • Gia hạn 0đ' : plan.id === 'donater' ? 'Donater • Gia hạn 0đ' : 'FREE • Hoàn 100%',
+    badge: plan.credit === 0 ? 'Free Forever • Gia hạn 0đ' : plan.id === 'donater' ? 'Donater • Gia hạn 0đ' : 'FREE • Hoàn theo điều kiện',
     status: 'check',
     priceVnd: plan.credit,
     price: `${formatCredit(plan.credit)} Credit`,

@@ -74,8 +74,8 @@ export function FreeHosting({ locale = "vi" }: { locale?: Locale }) {
                     </li>
                     <li>
                       {en
-                        ? "Keep independent backups; data recovery is not included."
-                        : "Tự lưu bản sao dữ liệu; không hỗ trợ khôi phục."}
+                        ? "Keep independent backups. If a usable copy remains, backup data costs $0.20/GB via ticket."
+                        : "Tự lưu bản sao dữ liệu. Nếu còn backup có thể cung cấp, phí lấy dữ liệu là 5.000 Credit/GB qua ticket."}
                     </li>
                     <li>
                       {en

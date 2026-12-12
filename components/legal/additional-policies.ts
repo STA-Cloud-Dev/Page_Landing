@@ -4,18 +4,19 @@ import { freePolicy } from '@/components/shared/free-plans';
 import type { LegalSection } from './legal-content';
 
 export const policyUpdated = '17/11/2026';
-export const securityUpdated = '24/11/2026';
-export const refundUpdated = '24/11/2026';
+export const securityUpdated = '12/12/2026';
+export const refundUpdated = '12/12/2026';
 
 export const refundSections: LegalSection[] = [
-  { title: 'Chính sách riêng cho nhóm FREE', paragraphs: [freePolicy, 'Chính sách FREE được ưu tiên áp dụng cho các gói trong nhóm FREE; không khấu trừ theo số ngày đã sử dụng hoặc áp dụng loại trừ sự cố, xóa máy chủ của gói trả phí bên dưới. Hoàn khoản thanh toán không bao gồm khôi phục dữ liệu.'] },
+  { title: 'Chính sách riêng cho nhóm FREE', paragraphs: [freePolicy, 'Chính sách nhóm FREE ở trên được ưu tiên so với quy định hủy gói trả phí và mốc 3 giờ bên dưới. Không hoàn hai lần cho cùng khoản thanh toán; các hành vi vi phạm quy định không tạo quyền hưởng hoàn Credit.'] },
   { title: '1. Nguyên tắc hoàn vào số dư Credit', bullets: [
     'Theo chính sách dịch vụ của STACloud, giao dịch đã hoàn tất không được hoàn bằng tiền mặt, chuyển khoản ngân hàng, ví điện tử hoặc cổng thanh toán bên ngoài. Ngoại lệ bắt buộc theo pháp luật áp dụng vẫn được thực hiện.',
     'Khoản hoàn trả hoặc bồi hoàn được chấp thuận được cộng vào số dư Credit của chính tài khoản Portal đã thanh toán tại portal.stacloud.eu.cc.',
     'Credit hoàn dùng để mua mới, nâng cấp hoặc gia hạn dịch vụ, không hết hạn; không được rút thành tiền mặt, chuyển nhượng hay chuyển sang tài khoản khác.',
   ] },
   { title: '2. Điều kiện xem xét', bullets: [
-    'Trong 3 giờ đầu kể từ thời điểm mua gói server trên Portal STA Cloud, khách hàng có thể yêu cầu hoàn Credit nếu chọn sai gói, gói không phù hợp nhu cầu hoặc mua nhầm. Khoản hoàn được cộng vào số dư Credit của chính tài khoản đã mua; không hoàn tiền mặt. Mốc 3 giờ được tính theo thời điểm gửi ticket hoặc email yêu cầu, không phải thời điểm đội ngũ phản hồi. Áp dụng cho gói server do STA Cloud trực tiếp cung cấp; sản phẩm ICS theo chính sách của ICS.',
+    'Khách chủ động yêu cầu xóa server trả phí ngoài nhóm FREE chỉ được xem xét hoàn khi yêu cầu refund hợp lệ trong 3 giờ đầu sau mua, có sự cố thuộc trách nhiệm STA Cloud hoặc điều kiện hoàn riêng đã công bố. Tự xóa server không tự động tạo yêu cầu hoàn Credit. Ngoài các điều kiện này, hủy vì không còn nhu cầu không được hoàn.',
+    'Trong 3 giờ đầu kể từ thời điểm mua gói server trên Portal STA Cloud, khách hàng có thể yêu cầu hoàn Credit nếu chọn sai gói, gói không phù hợp nhu cầu hoặc mua nhầm. Khoản hoàn được cộng vào số dư Credit của chính tài khoản đã mua; không hoàn tiền mặt. Mốc 3 giờ được tính theo thời điểm gửi ticket hoặc email yêu cầu, không phải thời điểm đội ngũ phản hồi. Áp dụng cho gói server trả phí do STA Cloud trực tiếp cung cấp ngoài nhóm FREE; nhóm FREE theo chính sách riêng ở trên, sản phẩm ICS theo chính sách của ICS.',
     'Dịch vụ trả phí không khởi tạo thành công sau 24 giờ kể từ khi xác nhận thanh toán hợp lệ, trừ gói đặt trước đã công bố thời gian cấp phát 3 ngày hoặc thỏa thuận riêng.',
     'STACloud không còn tài nguyên hoặc không thể cấp phát đúng gói và khách hàng không đồng ý phương án thay thế.',
     'Trong 48 giờ đầu sau kích hoạt dịch vụ trả phí theo tháng, khách hàng có thể yêu cầu hủy khi dịch vụ không đáp ứng thông số kỹ thuật đã công bố. Các chu kỳ khác áp dụng điều kiện cấp phát và SLA tương ứng, không mặc nhiên có thời gian dùng thử 48 giờ.',
@@ -25,7 +26,7 @@ export const refundSections: LegalSection[] = [
     'Yêu cầu chọn sai gói, mua nhầm hoặc không phù hợp nhu cầu được gửi trong 3 giờ đầu: hoàn toàn bộ Credit thực trả cho gói server đủ điều kiện, không khấu trừ theo ngày sử dụng. Các khoản phí riêng không thuộc diện hoàn và các trường hợp loại trừ tại mục 4 vẫn áp dụng. Công thức theo ngày bên dưới áp dụng cho các yêu cầu hoàn theo tỷ lệ khác.',
     'Credit hoàn = max(0, Credit thực trả − đơn giá ngày × số ngày đã sử dụng − phí thiết lập đặc biệt đã công bố và được chấp thuận trước). Đơn giá ngày = Credit thực trả / số ngày của chu kỳ gói đã mua.',
     'Thời gian sử dụng được tính từ kích hoạt đến thời điểm dừng dịch vụ được xác nhận, làm tròn lên ngày nguyên. Dịch vụ chưa kích hoạt do không thể cấp phát được hoàn toàn bộ Credit thực trả. Không khấu trừ ngày chờ cấp phát do lỗi STACloud.',
-    'Nếu đã sử dụng trên 50% chu kỳ, STACloud có thể từ chối yêu cầu hủy theo nhu cầu cá nhân; quyền yêu cầu service credit cho sự cố đủ điều kiện theo SLA vẫn được xét riêng.',
+    'Công thức theo ngày chỉ dùng cho hồ sơ đủ điều kiện hoàn theo tỷ lệ; không tạo quyền hủy hoàn theo nhu cầu cá nhân sau mốc 3 giờ. Sự cố đủ điều kiện theo SLA và điều kiện hoàn riêng vẫn được xét riêng.',
     'Không hoàn hai lần cho cùng phần phí hoặc cùng thiệt hại. Khoản service credit theo SLA được cộng vào số dư Portal sau xác minh: 10%, 25% hoặc 50% phí chu kỳ bị ảnh hưởng theo mức uptime được quy định tại /sla.',
   ] },
   { title: '4. Các trường hợp không thuộc diện hoàn', bullets: [
@@ -59,7 +60,7 @@ export const securitySections: LegalSection[] = [
   ] },
   { title: '4. Backup và khôi phục', paragraphs: [
     'Nhóm FREE và OpenClaw Beta không được cam kết backup tự động. Người dùng phải chủ động giữ bản sao bên ngoài hệ thống.',
-    'Gói trả phí có công bố Backup được sao lưu dự phòng vào Thứ 3, Thứ 6 và Chủ nhật. Chỉ áp dụng cho gói có ghi rõ quyền lợi này; không mặc nhiên áp dụng cho mọi gói Linux, Dev hoặc Game Servers.',
+    expiryPolicy.vi.backup,
     'Backup hạ tầng không thay thế bản sao độc lập của khách hàng; khả năng khôi phục phụ thuộc bản sao còn hợp lệ. Nêu rõ mốc dữ liệu cần khôi phục khi tạo ticket.',
   ] },
   { title: '5. Báo cáo lỗ hổng và ứng phó sự cố', paragraphs: [
@@ -68,7 +69,7 @@ export const securitySections: LegalSection[] = [
   ] },
 ];
 
-securitySections.push({ id: 'renewal-expiration', title: expiryPolicy.vi.title, paragraphs: [expiryPolicy.vi.text, expiryPolicy.vi.backup] });
+securitySections.push({ id: 'renewal-expiration', title: expiryPolicy.vi.title, paragraphs: [expiryPolicy.vi.text, expiryPolicy.vi.activity, expiryPolicy.vi.backup] });
 
 export const cookieSections: LegalSection[] = [
   { title: '1. Phạm vi và khái niệm', paragraphs: [

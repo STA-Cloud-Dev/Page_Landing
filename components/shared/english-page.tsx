@@ -199,7 +199,7 @@ function EnglishHome() {
               ],
               [
                 "Are backups included?",
-                "FREE hosting has no backups or data recovery. Paid services have only their explicitly published backup benefits. Always maintain independent copies.",
+                "FREE has no included backup or data-preservation guarantee. If a usable copy remains, FREE backup data costs $0.20/GB via ticket. Paid servers outside the FREE group include backups, usually Tuesday, Friday and Sunday, with free download via ticket. Keep independent copies.",
               ],
               [
                 "Where do I buy Oracle VPS/GPU?",
@@ -284,7 +284,7 @@ function EnglishAbout() {
           <p className="mt-4 text-sm leading-7">
             No charges, $0.00 and free renewals. The management cycle is 5
             days. Resources may change in the future. Verified accounts are
-            required; no backups or data recovery are included.
+            required; no backups or data recovery are included in the FREE plan.
           </p>
           <div className="mt-5 grid gap-4 md:grid-cols-2">
             {freePlans
@@ -367,7 +367,7 @@ export function EnglishPage({ page }: { page: PublicPage }) {
         eyebrow="STA Cloud policies"
         title={data.title}
         intro={data.intro}
-        lastUpdated={page === "terms" ? "26/11/2026" : ["privacy", "sla", "refund", "security"].includes(page) ? "24/11/2026" : "17/11/2026"}
+        lastUpdated={["terms", "refund", "security", "privacy", "partner"].includes(page) ? "12/12/2026" : page === "terms" ? "26/11/2026" : ["privacy", "sla", "refund", "security"].includes(page) ? "24/11/2026" : "17/11/2026"}
         sections={[...data.sections, ...(page in supplements.en ? supplements.en[page as keyof typeof supplements.en] : [])]}
       />
     );

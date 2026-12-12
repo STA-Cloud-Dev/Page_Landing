@@ -16,13 +16,13 @@ export type LegalSection = {
   subsections?: LegalSubsection[];
 };
 
-export const termsLastUpdated = '26/11/2026';
-export const legalLastUpdated = '24/11/2026';
+export const termsLastUpdated = '12/12/2026';
+export const legalLastUpdated = '12/12/2026';
 export const slaLastUpdated = '24/11/2026';
-export const partnerLastUpdated = '19/09/2026';
+export const partnerLastUpdated = '12/12/2026';
 
 export const termsSections: LegalSection[] = [
-  { title: 'Chính sách nhóm FREE trên Portal', paragraphs: [freePolicy, 'Free DEV và Free Gamming + AI có giá 0 Credit / 5 ngày, gia hạn 0đ; cả hai đều Free Forever, cấu hình có thể điều chỉnh trong tương lai. Chỉ các gói FREE khác có thanh toán Credit mới áp dụng chính sách hoàn riêng. Chính sách này được ưu tiên khi có sự khác biệt với quy định chung về dịch vụ miễn phí; không bao gồm khôi phục dữ liệu.'] },
+  { title: 'Chính sách nhóm FREE trên Portal', paragraphs: [freePolicy, 'Free DEV và Free Gamming + AI có giá 0 Credit / 5 ngày, gia hạn 0đ; cả hai đều Free Forever, cấu hình có thể điều chỉnh trong tương lai. Chỉ các gói FREE khác có thanh toán Credit mới áp dụng chính sách hoàn riêng. Chính sách này được ưu tiên khi có sự khác biệt với quy định chung về dịch vụ miễn phí; không cam kết khôi phục dữ liệu.'] },
   {
     title: '1. Thanh toán',
     bullets: [
@@ -125,7 +125,7 @@ export const termsSections: LegalSection[] = [
           'STA Cloud Free Gamming + AI: 75% CPU, 2048 MB RAM, 3072 MB ổ đĩa. STA Cloud Free DEV: 50% CPU, 1024 MB RAM, 1024 MB ổ đĩa. Cả hai đều Free Forever, không thu phí; cấu hình có thể điều chỉnh trong tương lai.',
           'Hosting FREE được cung cấp theo chính sách Free Forever và mỗi lần tạo plan có giá 0 Credit.',
           'Người dùng kiểm tra slot và đăng ký trên Portal; có thể tạo ticket Discord để được hỗ trợ.',
-          'Hosting FREE không hỗ trợ backup. Người dùng phải tự tải bản sao lưu về máy trước khi có sự cố.',
+          'Hosting FREE không bao gồm backup hoặc bảo đảm dữ liệu. Nếu còn bản sao có thể cung cấp, phí lấy backup là 5.000 Credit/GB theo ticket. Người dùng phải tự giữ bản sao độc lập.',
           'Nghiêm cấm DDoS, mining, scan port, botnet, mã độc, nội dung độc hại hoặc vi phạm pháp luật. Tài khoản có vi phạm nghiêm trọng đã được xác minh bị khóa vĩnh viễn và không hỗ trợ mở lại; chủ tài khoản có thể yêu cầu kiểm tra lại nếu cho rằng quyết định nhầm lẫn.',
         ],
       },
@@ -166,7 +166,7 @@ export const termsSections: LegalSection[] = [
   },
 ];
 
-termsSections.push({ id: 'renewal-expiration', title: expiryPolicy.vi.title, paragraphs: [expiryPolicy.vi.text, expiryPolicy.vi.backup] });
+termsSections.push({ id: 'renewal-expiration', title: expiryPolicy.vi.title, paragraphs: [expiryPolicy.vi.text, expiryPolicy.vi.activity, expiryPolicy.vi.backup] });
 
 export const privacySections: LegalSection[] = [
   {
@@ -557,7 +557,7 @@ export const partnerSections: LegalSection[] = [
     bullets: [
       'STACloud không chịu trách nhiệm cho thiệt hại gián tiếp, mất doanh thu, mất dữ liệu, mất người dùng, gián đoạn cộng đồng hoặc thiệt hại phát sinh từ việc Partner không backup, cấu hình sai, dùng phần mềm lỗi hoặc vi phạm điều khoản.',
       'Trong mọi trường hợp, mức bồi hoàn tối đa nếu có sẽ không vượt quá phí dịch vụ mà Partner đã thanh toán cho dịch vụ bị ảnh hưởng trong chu kỳ xảy ra sự cố.',
-      'Hosting FREE 0 Credit và OpenClaw Beta được cung cấp theo khả năng hiện có, không kèm cam kết uptime hoặc khôi phục dữ liệu. Nhóm FREE có thanh toán trên Portal áp dụng riêng chính sách mua hoàn 100%, kể cả khi máy chủ sập hoặc bị xóa.',
+      'Hosting FREE 0 Credit và OpenClaw Beta được cung cấp theo khả năng hiện có, không kèm cam kết uptime hoặc khôi phục dữ liệu. Nhóm FREE có thanh toán trên Portal áp dụng điều kiện hoàn riêng tại /refund: xóa vì không có Activity sau 1 giờ hoặc hết hạn 3 ngày được hoàn 100% Credit thực trả của chu kỳ bị xóa; khách chủ động xin xóa không hoàn, trừ ngoại lệ đã công bố.',
       'Service credit, nếu được áp dụng, là biện pháp khắc phục duy nhất cho sự cố downtime thuộc phạm vi SLA.',
     ],
   },

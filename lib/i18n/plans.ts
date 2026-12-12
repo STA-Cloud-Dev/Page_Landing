@@ -19,6 +19,7 @@ const phrases: [string, string][] = [
   ["Gia hạn 0đ", "Free renewals"],
   ["Host Free", "Free hosting"],
   ["Trả phí", "Paid"],
+  ["Hoàn theo điều kiện", "Conditional Credit refund"],
   ["Hoàn 100%", "100% Credit refund"],
   ["Tạm Ngưng", "Unavailable"],
   ["Miễn Phí Beta", "Free beta"],
@@ -54,12 +55,12 @@ export function hostingPlans(locale: Locale) {
                       ? "Paid game server hosting with the published resource and renewal limits."
                       : "For Discord bots, small web applications and development environments.";
       const warning = free
-        ? "5-day management cycle; renew for free within the published renewal limit. No backups or data recovery. Keep an independent copy. Slot availability must be confirmed."
+        ? "5-day management cycle; renew for free within the published renewal limit. No included backups or data-preservation guarantee; available backup data costs $0.20/GB via ticket. Keep an independent copy. Slot availability must be confirmed."
         : plan.id === "openclaw"
           ? "Hong Kong nodes are not recommended for AI workloads: some third-party APIs restrict the region."
           : plan.category === "community" && !plan.name.startsWith("Dev ")
             ? "Confirm the community eligibility and Credit refund conditions on the Portal or in a ticket. Back up important data yourself."
-            : "Confirm availability on the Portal. Infrastructure backups apply only where explicitly included; keep independent copies of important data.";
+            : "Confirm availability on the Portal. Paid servers outside the FREE group include infrastructure backups, usually Tuesday, Friday and Sunday, with free download via ticket; keep independent copies of important data.";
       return {
         ...plan,
         price: formatUsd(plan.priceVnd),

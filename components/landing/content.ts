@@ -23,7 +23,7 @@ export const heroStats = [
   { value: '19', label: 'Cấu hình VPS Oracle' },
   { value: '10', label: 'Gói Linux Egg & Dev' },
   { value: 'OCI', label: 'VPS Oracle Cloud' },
-  { value: '100%', label: 'Hoàn khoản mua gói FREE' },
+  { value: '100%', label: 'Hoàn FREE khi đủ điều kiện' },
 ] as const;
 
 export const servicePlans = [
@@ -31,7 +31,7 @@ export const servicePlans = [
     name: plan.name,
     description: plan.requirement,
     price: `${formatCredit(plan.credit)} Credit / ${plan.days} ngày`,
-    highlight: plan.credit === 0 ? 'FREE • Gia hạn 0đ' : plan.id === 'donater' ? 'Donater • Gia hạn 0đ' : 'FREE • Mua hoàn 100%',
+    highlight: plan.credit === 0 ? 'FREE • Gia hạn 0đ' : plan.id === 'donater' ? 'Donater • Gia hạn 0đ' : 'FREE • Hoàn theo điều kiện',
     specs: communitySpecs(plan),
     addOns: [`Sao lưu thủ công: ${plan.backups} vị trí. Người dùng tự quản lý bản sao; không bao gồm backup tự động.`],
     status: 'check',

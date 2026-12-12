@@ -37,6 +37,13 @@
           "Không chạy open proxy, VPN/proxy công cộng hoặc dịch vụ chuyển tiếp nếu gói và đội ngũ chưa xác nhận cho phép; các hạn chế nghiêm ngặt hơn của gói miễn phí vẫn áp dụng. Không spam, tấn công mạng, quét trái phép hoặc phát tán nội dung độc hại.",
           "Tốc độ cổng mạng, băng thông thực tế, lưu lượng, tuyến quốc tế và Anti-DDoS phụ thuộc dịch vụ, region và upstream. Ping trên sơ đồ là mô phỏng. Việc thay IP/port/location có thể cần thiết khi bảo trì hoặc xử lý sự cố; khả năng giữ địa chỉ cũ phải được xác nhận riêng. VPS/GPU của ICS theo điều kiện mạng do ICS xác nhận."
         ]
+      },
+      {
+        "id": "free-inactivity",
+        "title": "Server FREE — Activity và xóa server",
+        "paragraphs": [
+          "Server nhóm FREE có thể bị xóa nếu sau 1 giờ kể từ khi tạo không có log hoạt động khởi chạy hoặc sử dụng trong Activity. Trường hợp bị xóa vì không có Activity sau 1 giờ hoặc không gia hạn sau 3 ngày hết hạn: hoàn 100% Credit thực trả cho lần mua/gia hạn của chu kỳ vừa bị xóa, không cộng dồn chu kỳ trước. Gói giá 0 Credit có khoản hoàn bằng 0. Khách chủ động yêu cầu xóa server FREE không được hoàn Credit, kể cả trong 3 giờ đầu; ngoại lệ là sự cố thuộc trách nhiệm STA Cloud hoặc điều kiện hoàn riêng đã công bố, sau xác minh. Hoàn Credit không bao gồm khôi phục dữ liệu."
+        ]
       }
     ],
     "refund": [
@@ -67,8 +74,8 @@
         "id": "backup-restore",
         "title": "Backup & Restore Policy — Bản sao lưu và khôi phục",
         "paragraphs": [
-          "Chỉ gói ghi rõ quyền lợi Backup mới có quyền lợi tương ứng. Số vị trí sao lưu thủ công, bản sao dự phòng hạ tầng và khả năng restore là các chức năng khác nhau; không mặc nhiên suy ra quyền lợi từ một con số backup trên gói. FREE và OpenClaw Beta không có cam kết sao lưu/khôi phục.",
-          "Gói trả phí có công bố Backup dự phòng áp dụng lịch Thứ 3, Thứ 6 và Chủ nhật. Số bản giữ lại và thời gian lưu phụ thuộc cấu hình gói/node được xác nhận; không có cam kết giữ mọi phiên bản hoặc lưu vô thời hạn. Bản sao có thể bị thay thế theo chu kỳ; dữ liệu mới phát sinh sau lần sao lưu gần nhất có thể không nằm trong bản đó.",
+          "Server trả phí do STA Cloud trực tiếp cung cấp, ngoài nhóm FREE, được sao lưu dự phòng; lịch sao lưu thường vào Thứ 3, Thứ 6 và Chủ nhật. Chủ tài khoản tạo ticket để yêu cầu bản sao và tải backup miễn phí sau xác minh quyền sở hữu. Nhóm FREE không được bao gồm backup hoặc bảo đảm bảo toàn dữ liệu. Nếu còn bản sao có thể cung cấp, yêu cầu lấy dữ liệu backup của nhóm FREE tính phí 5.000 Credit/GB (1 Credit = 1 VNĐ); dung lượng và tổng phí được xác nhận qua ticket trước khi thực hiện. Không thu phí hoặc hứa khôi phục một bản sao không tồn tại. Khách hàng cần tự giữ bản sao độc lập.",
+          "Số bản giữ lại và thời gian lưu phụ thuộc cấu hình gói/node được xác nhận; không có cam kết giữ mọi phiên bản hoặc lưu vô thời hạn. Bản sao có thể bị thay thế theo chu kỳ; dữ liệu mới phát sinh sau lần sao lưu gần nhất có thể không nằm trong bản đó.",
           "Gửi ticket từ chủ tài khoản, nêu server, mốc dữ liệu mong muốn và mục đích nhận file hoặc restore. Nếu backup còn tồn tại khi yêu cầu, STA Cloud cung cấp bản sao còn có sau xác minh quyền sở hữu. Việc khôi phục vào server đang có dữ liệu cần xác nhận phạm vi ghi đè trước khi thực hiện.",
           "Không bảo đảm backup luôn tồn tại, đầy đủ, không hỏng hoặc tương thích để restore; không cam kết khôi phục dữ liệu đã xóa. Khách hàng cần giữ bản sao độc lập và kiểm tra khả năng phục hồi. Yêu cầu nhận backup không dừng quy trình xóa server hết hạn hoặc tự tạo quyền lợi backup cho gói không có."
         ]
@@ -80,6 +87,7 @@
         "title": "Data Retention Policy — Lưu trữ và xóa dữ liệu",
         "paragraphs": [
           "Server không gia hạn trong vòng 3 ngày kể từ thời điểm hết hạn sẽ bị xóa theo chính sách gia hạn của STA Cloud. Sau khi xóa, không còn cam kết truy cập hoặc khôi phục dữ liệu trên server. FREE Forever vẫn cần tuân thủ chu kỳ quản lý/gia hạn đã công bố.",
+          "Server nhóm FREE có thể bị xóa nếu sau 1 giờ kể từ khi tạo không có log hoạt động khởi chạy hoặc sử dụng trong Activity. Trường hợp bị xóa vì không có Activity sau 1 giờ hoặc không gia hạn sau 3 ngày hết hạn: hoàn 100% Credit thực trả cho lần mua/gia hạn của chu kỳ vừa bị xóa, không cộng dồn chu kỳ trước. Gói giá 0 Credit có khoản hoàn bằng 0. Khách chủ động yêu cầu xóa server FREE không được hoàn Credit, kể cả trong 3 giờ đầu; ngoại lệ là sự cố thuộc trách nhiệm STA Cloud hoặc điều kiện hoàn riêng đã công bố, sau xác minh. Hoàn Credit không bao gồm khôi phục dữ liệu.",
           "Backup nếu còn được lưu theo chu kỳ và cấu hình sao lưu áp dụng cho dịch vụ; có thể được thay thế hoặc xóa độc lập với server. Không cam kết một số ngày lưu backup cố định cho mọi gói. Khách cần xác nhận thời hạn của gói trước khi dựa vào bản sao hạ tầng.",
           "Dữ liệu tài khoản, giao dịch, ticket và log kỹ thuật được giữ trong khoảng thời gian cần thiết để cung cấp dịch vụ, đối soát, xử lý an ninh, tranh chấp hoặc nghĩa vụ pháp luật. Các nhóm dữ liệu này không mặc nhiên bị xóa cùng server và không có chung mốc 3 ngày. STA Cloud không công bố một thời hạn số ngày chung khi chưa có lịch lưu giữ áp dụng được xác nhận.",
           "Chủ tài khoản có thể yêu cầu truy cập, chỉnh sửa hoặc xóa dữ liệu cá nhân qua ticket/email; yêu cầu được xác minh danh tính và xem xét theo nghĩa vụ pháp lý, bảo mật và vận hành. Khi còn căn cứ phải lưu, STA Cloud thông báo phạm vi có thể xử lý thay vì cam kết xóa ngay mọi bản ghi. Không gửi giấy tờ hoặc bí mật vào nhóm công khai."
@@ -125,6 +133,13 @@
           "Do not run open proxies, public VPN/proxy or forwarding services without explicit plan/support approval. Stricter free-tier restrictions continue to apply. Spam, network attacks, unauthorized scanning and malicious content are prohibited.",
           "Port speed, actual bandwidth, traffic allowances, international routing and Anti-DDoS depend on the service, region and upstream. Map pings are simulated. IP/port/location changes may be needed for maintenance or incidents; retention of an old address must be confirmed separately. ICS Oracle products follow network conditions confirmed by ICS."
         ]
+      },
+      {
+        "id": "free-inactivity",
+        "title": "FREE servers — Activity and deletion",
+        "paragraphs": [
+          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation. Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A 0-Credit plan has a refund of 0. Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions. A Credit refund does not include data recovery."
+        ]
       }
     ],
     "refund": [
@@ -155,8 +170,8 @@
         "id": "backup-restore",
         "title": "Backup & Restore Policy — Copies and recovery",
         "paragraphs": [
-          "Backup benefits apply only where explicitly included. Manual backup slots, infrastructure backup copies and restore capability are distinct features; a plan’s backup count does not automatically grant every benefit. FREE and OpenClaw Beta have no backup/recovery guarantee.",
-          "Eligible paid plans explicitly listing infrastructure backups follow the Tuesday, Friday and Sunday schedule. Retained copy counts and storage periods depend on the confirmed plan/node configuration. Not every historical version is kept, and retention is not indefinite. New data after a backup may be absent from that copy.",
+          "Paid servers supplied directly by STA Cloud, outside the FREE group, include infrastructure backups, usually on Tuesday, Friday and Sunday. The account owner may request a backup copy and free download through a ticket after ownership verification. FREE-group servers do not include backups or guaranteed data preservation. If a usable copy remains, supplying FREE backup data costs $0.20/GB at US$1 = 25,000 VND (5,000 Credit/GB). Size and total cost are confirmed in the ticket before proceeding. No fee or recovery promise applies to a nonexistent copy. Keep independent backups.",
+          "Retained copy counts and storage periods depend on the confirmed plan/node configuration. Not every historical version is kept, and retention is not indefinite. New data after a backup may be absent from that copy.",
           "The account owner must open a ticket identifying the server, desired recovery point and whether they need files or restoration. If a backup still exists at request time, STA Cloud supplies the remaining copy after ownership verification. Restoration over existing server data requires confirmation of the overwrite scope first.",
           "Backup availability, completeness, integrity and restore compatibility are not guaranteed. Deleted-data recovery is not promised. Keep independent copies and test recovery. A backup request does not stop expiry deletion or create backup benefits for an ineligible plan."
         ]
@@ -168,6 +183,7 @@
         "title": "Data Retention Policy — Storage and deletion",
         "paragraphs": [
           "A server not renewed within 3 days after expiry is deleted under STA Cloud’s renewal policy. Access or restoration of server data is not guaranteed afterwards. Free Forever services must still follow their published management/renewal cycle.",
+          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation. Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A 0-Credit plan has a refund of 0. Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions. A Credit refund does not include data recovery.",
           "Any remaining backups follow the service’s configured retention cycle and may be replaced or deleted independently of the server. No universal fixed number of backup-retention days is promised. Confirm plan-specific retention before relying on infrastructure copies.",
           "Account, payment, ticket and technical-log records are retained as needed for service delivery, reconciliation, security, disputes or legal obligations. They are not automatically deleted with the server and do not share its 3-day deadline. No single day count is published without a confirmed applicable retention schedule.",
           "Account owners may request access, correction or deletion of personal data through a ticket/email. Identity, legal, security and operational requirements are checked. Where records must be retained, STA Cloud explains the scope it can process rather than promising immediate deletion of every record. Do not send identity documents or secrets in public groups."

@@ -6,7 +6,7 @@
       {
         "title": "FREE plans",
         "paragraphs": [
-          "Free DEV and Free Gamming + AI are Free Forever: 0 Credit, free renewals and a 5-day management cycle. Verified accounts are required. Resources may change in the future. Neither plan includes backups or data recovery. Paid community plans in the FREE group follow their separate 100% Credit refund conditions. This specific policy takes precedence over general free-service wording."
+          "Free DEV and Free Gamming + AI are Free Forever: 0 Credit, free renewals and a 5-day management cycle. Verified accounts are required. Resources may change in the future. Neither plan includes backups or data recovery. FREE-group refunds follow the Activity, expiry and customer-requested deletion conditions at /en/refund/. This specific policy takes precedence over general free-service wording."
         ]
       },
       {
@@ -88,12 +88,12 @@
         ]
       },
       {
+        "id": "renewal-expiration",
         "title": "Expiry, server deletion and backup requests",
         "paragraphs": [
           "For servers supplied directly by STA Cloud: if a server is not renewed within 3 days after its expiry time, the server and its data will be deleted. STA Cloud is not responsible for data loss caused by failure to renew on time. Customers must renew promptly and keep independent copies of their data.",
-          "If a backup of the server still exists in the backup system when the customer requests it, STA Cloud will provide that remaining backup after verifying ownership. Backup availability, completeness and usability are not guaranteed, and restoration of a deleted server or its data is not promised. This policy does not add backup benefits to plans that do not include backups."
-        ],
-        "id": "renewal-expiration"
+          "Paid servers supplied directly by STA Cloud, outside the FREE group, include infrastructure backups, usually on Tuesday, Friday and Sunday. The account owner may request a backup copy and free download through a ticket after ownership verification. FREE-group servers do not include backups or guaranteed data preservation. If a usable copy remains, supplying FREE backup data costs $0.20/GB at US$1 = 25,000 VND (5,000 Credit/GB). Size and total cost are confirmed in the ticket before proceeding. No fee or recovery promise applies to a nonexistent copy. Keep independent backups."
+        ]
       }
     ]
   },
@@ -248,13 +248,15 @@
       {
         "title": "1. Scope",
         "paragraphs": [
-          "No cash refund to bank accounts or e-wallets is provided unless law requires otherwise. Eligible refunds return to the paying Portal account and cannot be transferred or cashed out. Paid community products in the FREE group have a separate 100% Credit refund policy, including when a server goes down or is deleted; data recovery is not included. Zero-price Free DEV, Free Gamming + AI and OpenClaw Beta have no payment to refund."
+          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation. Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A 0-Credit plan has a refund of 0. Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions. A Credit refund does not include data recovery.",
+          "This FREE-group policy takes precedence over the general paid-server 3-hour cancellation policy. Refunds return to the paying Portal account as Credit, not cash. Abuse does not create refund eligibility."
         ]
       },
       {
         "title": "2. Eligibility",
         "paragraphs": [
-          "Within the first 3 hours after purchasing a server plan on the STA Cloud Portal, customers may request a Credit refund if they selected the wrong plan, purchased by mistake or find the plan unsuitable for their needs. Refunds return to the purchasing account’s Portal Credit balance, not cash. The 3-hour deadline is based on when the ticket or email is submitted, not when support replies. This applies to server plans supplied directly by STA Cloud; ICS products follow ICS policies.",
+          "Customer-requested deletion of paid servers outside the FREE group qualifies for refund review only under a valid first-3-hour request, a verified incident attributable to STA Cloud or separately published refund conditions. Deleting a server does not automatically submit a refund request. Personal-preference cancellation outside those conditions is not refundable.",
+          "Within the first 3 hours after purchasing a server plan on the STA Cloud Portal, customers may request a Credit refund if they selected the wrong plan, purchased by mistake or find the plan unsuitable for their needs. Refunds return to the purchasing account’s Portal Credit balance, not cash. The 3-hour deadline is based on when the ticket or email is submitted, not when support replies. This applies to paid server plans supplied directly by STA Cloud outside the FREE group; FREE servers follow the separate policy above; ICS products follow ICS policies.",
           "Requests may be considered if a paid service cannot be created within 24 hours of valid payment confirmation, except preorders with an announced 3-day provisioning period or a separate agreement; or resources cannot be supplied and the customer rejects alternatives. During the first 48 hours of a monthly paid service, cancellation may be requested if published technical specifications are not met. Other cycles do not automatically include a 48-hour trial. Covered outages follow the SLA."
         ]
       },
@@ -262,7 +264,7 @@
         "title": "3. Calculation",
         "paragraphs": [
           "Eligible wrong-plan, mistaken-purchase or unsuitable-plan requests submitted within the first 3 hours receive the full Credit actually paid for the server plan, with no daily usage deduction. Separately charged non-refundable items and the exclusions in section 4 still apply. The daily-rate formula below applies to other prorated refund requests.",
-          "Refund Credit = max(0, Credit actually paid − daily rate × days used − special setup fees disclosed and accepted in advance). Daily rate = Credit actually paid / purchased cycle days. Usage runs from activation to confirmed stop, rounded up to whole days. Unactivated services that cannot be provisioned receive all Credit actually paid; STA Cloud-caused provisioning waits are not deducted. Cancellation for personal preference may be declined after more than 50% of the cycle has been used. Separate eligible SLA claims remain reviewable. No double refund is given for the same fee or loss. SLA credits are 10%, 25% or 50% according to the uptime thresholds."
+          "Refund Credit = max(0, Credit actually paid − daily rate × days used − special setup fees disclosed and accepted in advance). Daily rate = Credit actually paid / purchased cycle days. Usage runs from activation to confirmed stop, rounded up to whole days. Unactivated services that cannot be provisioned receive all Credit actually paid; STA Cloud-caused provisioning waits are not deducted. Proration applies only to an eligible refund; it does not grant personal-preference cancellation rights after the first 3 hours. Separate eligible SLA claims remain reviewable. No double refund is given for the same fee or loss. SLA credits are 10%, 25% or 50% according to the uptime thresholds."
         ]
       },
       {
@@ -304,7 +306,8 @@
       {
         "title": "4. Backups and recovery",
         "paragraphs": [
-          "FREE and OpenClaw Beta services do not include guaranteed automated backups. Maintain an independent copy outside the service. Eligible paid services explicitly listing Backup have infrastructure backups on Tuesday, Friday and Sunday. This does not apply automatically to every Linux, Dev or Game Servers plan. Infrastructure backups do not replace your independent copies; recovery depends on a valid available backup. Specify the required recovery point in your ticket."
+          "Paid servers supplied directly by STA Cloud, outside the FREE group, include infrastructure backups, usually on Tuesday, Friday and Sunday. The account owner may request a backup copy and free download through a ticket after ownership verification. FREE-group servers do not include backups or guaranteed data preservation. If a usable copy remains, supplying FREE backup data costs $0.20/GB at US$1 = 25,000 VND (5,000 Credit/GB). Size and total cost are confirmed in the ticket before proceeding. No fee or recovery promise applies to a nonexistent copy. Keep independent backups.",
+          "Infrastructure copies do not replace independent backups. Retention, completeness and successful restoration are not guaranteed; confirm the requested recovery point through a ticket."
         ]
       },
       {
@@ -314,12 +317,12 @@
         ]
       },
       {
+        "id": "renewal-expiration",
         "title": "Expiry, server deletion and backup requests",
         "paragraphs": [
           "For servers supplied directly by STA Cloud: if a server is not renewed within 3 days after its expiry time, the server and its data will be deleted. STA Cloud is not responsible for data loss caused by failure to renew on time. Customers must renew promptly and keep independent copies of their data.",
-          "If a backup of the server still exists in the backup system when the customer requests it, STA Cloud will provide that remaining backup after verifying ownership. Backup availability, completeness and usability are not guaranteed, and restoration of a deleted server or its data is not promised. This policy does not add backup benefits to plans that do not include backups."
-        ],
-        "id": "renewal-expiration"
+          "Paid servers supplied directly by STA Cloud, outside the FREE group, include infrastructure backups, usually on Tuesday, Friday and Sunday. The account owner may request a backup copy and free download through a ticket after ownership verification. FREE-group servers do not include backups or guaranteed data preservation. If a usable copy remains, supplying FREE backup data costs $0.20/GB at US$1 = 25,000 VND (5,000 Credit/GB). Size and total cost are confirmed in the ticket before proceeding. No fee or recovery promise applies to a nonexistent copy. Keep independent backups."
+        ]
       }
     ]
   },
@@ -480,7 +483,7 @@
       {
         "title": "20. Liability",
         "paragraphs": [
-          "Indirect damage, lost revenue/users, community disruption and losses caused by missing backups, user error, vulnerable software or violations are excluded. Any compensation is capped at the affected service’s paid cycle fee. FREE zero-Credit and OpenClaw Beta services are provided as available without uptime or recovery guarantees. Paid FREE-group products retain their separate 100% Credit refund policy. Covered downtime is remedied solely by eligible SLA service credits."
+          "Indirect damage, lost revenue/users, community disruption and losses caused by missing backups, user error, vulnerable software or violations are excluded. Any compensation is capped at the affected service’s paid cycle fee. FREE zero-Credit and OpenClaw Beta services are provided as available without uptime or recovery guarantees. FREE-group refunds follow the Activity, expiry and customer-requested deletion conditions at /en/refund/. Covered downtime is remedied solely by eligible SLA service credits."
         ]
       },
       {
