@@ -11,7 +11,7 @@ const sitemap = read("sitemap.xml");
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
   (match) => match[1],
 );
-assert.equal(urls.length, 32, "Review the public sitemap when routes change");
+assert.equal(urls.length, 44, "Review the public sitemap when routes change");
 assert.ok(
   urls.includes(`${origin}/pricing/`) && urls.includes(`${origin}/network/`),
   "Missing dedicated catalog/map routes",
@@ -270,7 +270,7 @@ for (const fact of [
 ])
   assert.ok(enFree.includes(fact), `Missing English FREE fact: ${fact}`);
 console.log(
-  "International SEO checks passed: 32 canonical pages, static VI/EN, reciprocal hreflang, legacy FREE forwarding.",
+  "International SEO checks passed: 44 canonical pages, static VI/EN, reciprocal hreflang, legacy FREE forwarding.",
 );
 
 for (const prefix of ['', 'en/']) {
@@ -345,3 +345,22 @@ for (const prefix of ['', 'en/']) {
   assert.ok(free && !free.includes('Tuesday') && !free.includes('Thứ 3'), 'FREE refund section must not include paid backup schedule');
 }
 console.log('All 14 legal pages passed list formatting, scope and unique-anchor checks.');
+
+// Documentation routes must ship readable content and reciprocal discovery links.
+for (const prefix of ['', 'en/']) {
+  const hub = read(`${prefix}docs/index.html`);
+  for (const slug of ['mcp', 'mcp-api', 'python', 'nodejs', 'eggs']) {
+    const docPath = `${prefix}docs/${slug}/`;
+    assert.ok(urls.includes(`${origin}/${docPath}`), `Missing docs sitemap route: ${docPath}`);
+    assert.ok(hub.includes(`href="/${docPath}"`), `Missing docs hub link: ${docPath}`);
+    const html = read(`${docPath}index.html`);
+    assert.ok(html.includes('"@type":"TechArticle"'), `Missing article schema: ${docPath}`);
+    assert.ok(html.includes('class="docs-section"'), `Missing static documentation: ${docPath}`);
+    const sectionIds = [...html.matchAll(/class="docs-section" id="([^"]+)"/g)].map(m => m[1]);
+    assert.ok(sectionIds.length > 0, `Missing sections: ${docPath}`);
+    assert.equal(new Set(sectionIds).size, sectionIds.length, `Duplicate docs anchors: ${docPath}`);
+    for (const id of sectionIds) assert.ok(html.includes(`href="#${id}"`), `Missing docs contents entry: ${id}`);
+  }
+  assert.ok(read(`${prefix}index.html`).includes(`href="/${prefix}docs/"`), 'Docs must be discoverable from navigation');
+}
+console.log('Documentation checks passed: 12 canonical VI/EN pages, static articles, schema and navigation.');

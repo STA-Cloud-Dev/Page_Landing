@@ -4,7 +4,7 @@ import { englishMetadata } from "@/lib/i18n/metadata";
 import { publicPages, type PublicPage } from "@/lib/i18n/config";
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return publicPages.filter(Boolean).map((page) => ({ page }));
+  return publicPages.filter(page => Boolean(page) && !page.startsWith("docs")).map((page) => ({ page }));
 }
 export async function generateMetadata({
   params,

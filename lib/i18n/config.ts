@@ -20,6 +20,12 @@ export const publicPages = [
   "security",
   "cookies",
   "policies",
+  "docs",
+  "docs/mcp",
+  "docs/mcp-api",
+  "docs/python",
+  "docs/nodejs",
+  "docs/eggs",
 ] as const;
 export type PublicPage = (typeof publicPages)[number];
 export function localizedPath(path: string, locale: Locale) {

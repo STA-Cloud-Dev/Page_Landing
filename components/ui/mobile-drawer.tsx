@@ -45,6 +45,7 @@ export function MobileDrawer({
     ["/vps/", t.vps],
     ["/network/", t.network],
     ["/egg/", t.egg],
+    ["/docs/", locale === "en" ? "Docs" : "Hướng dẫn"],
     ["/about/", t.about],
     ["/history/", t.history],
     ["/policies/", locale === "en" ? "Policy center" : "Trung tâm chính sách"],

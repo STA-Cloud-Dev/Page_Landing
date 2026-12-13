@@ -62,5 +62,29 @@
   "policies": {
     "title": "STA Cloud Policy Center | Terms, Credit, backups & support",
     "description": "Find all seven STA Cloud policy documents: terms, privacy, SLA, Credit refunds, security, cookies and partners. Resource limits, abuse, appeals, expiry and data retention."
+  },
+  "docs": {
+    "title": "STA Cloud Docs — MCP & Egg deployment",
+    "description": "Practical guides for STA Cloud MCP connections, API tools and Egg deployments."
+  },
+  "docs/mcp": {
+    "title": "Connect AI to STA Cloud with MCP",
+    "description": "Create scoped MCP tokens and connect compatible AI clients."
+  },
+  "docs/mcp-api": {
+    "title": "STA Cloud MCP API reference",
+    "description": "MCP tools, JSON-RPC, uploads, limits and errors."
+  },
+  "docs/python": {
+    "title": "Deploy Python on STA Cloud",
+    "description": "Upload Python code and configure Egg Startup."
+  },
+  "docs/nodejs": {
+    "title": "Deploy Node.js on STA Cloud",
+    "description": "Upload Node.js code and configure Egg Startup."
+  },
+  "docs/eggs": {
+    "title": "STA Cloud Egg runtime guide",
+    "description": "Runtime choices, startup variables and MCP workflow boundaries."
   }
 }

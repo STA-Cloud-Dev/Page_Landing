@@ -30,6 +30,7 @@ export function SiteShell({
     ["/vps/", t.vps],
     ["/network/", t.network],
     ["/egg/", t.egg],
+    ["/docs/", locale === "en" ? "Docs" : "Hướng dẫn"],
   ];
   return (
     <div

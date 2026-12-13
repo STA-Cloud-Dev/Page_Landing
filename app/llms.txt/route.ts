@@ -14,6 +14,8 @@ Thông tin giới thiệu rà soát ngày ${factsReviewedAt}. Ngôn ngữ chính
 
 ## Thông tin chính thức
 
+- [Hướng dẫn MCP và triển khai Egg](${siteUrl}/docs/): kết nối AI Client, API tham chiếu, upload và Startup cho Python/Node.js; MCP không cung cấp shell, chỉnh Startup hoặc nút nguồn.
+
 - [Giới thiệu và thông tin dịch vụ](${siteUrl}/about/): tên thương hiệu, câu trả lời ngắn, tóm tắt FREE/Dev và nguồn dữ liệu.
 - [Bảng giá hosting STA Cloud](${siteUrl}/pricing/): các gói riêng FREE, Dev, Linux Egg và Game Servers; cấu hình, chu kỳ và so sánh.
 - [Khu vực và bản đồ](${siteUrl}/network/): danh mục region và ping mô phỏng, điều kiện slot.

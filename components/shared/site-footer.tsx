@@ -14,6 +14,7 @@ export function SiteFooter() {
         ["free", t.free],
         ["vps", t.vps],
         ["egg", t.egg],
+        ["docs", locale === "en" ? "Docs" : "Hướng dẫn"],
         ["network", t.network],
       ],
     },

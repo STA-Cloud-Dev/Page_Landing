@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { SiteShell } from "@/components/shared/site-shell";
 import { ContactLinks } from "@/components/shared/contact-links";
 import { useLocale } from "@/lib/i18n/use-locale";
+import { localizedPath } from "@/lib/i18n/config";
 import { eggGroups, eggTotals } from "./content";
 import { EggIcon } from "./egg-icon";
 const englishSubtitles: Record<string, string> = {
@@ -84,6 +85,9 @@ export function EggPage() {
             {en ? "environments and variants" : "môi trường và phiên bản"}
           </p>
           <ContactLinks />
+          <a className="action-link mt-4" href={localizedPath('/docs/eggs/', locale)}>
+            {en ? 'How to upload, configure Startup & use MCP →' : 'Hướng dẫn upload, chỉnh Startup & dùng MCP →'}
+          </a>
         </header>
         <section className="catalog-layout mt-8" aria-label={t.egg}>
           <aside className="catalog-filters">
