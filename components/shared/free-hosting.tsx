@@ -1,3 +1,4 @@
+import registration from '@/lib/i18n/dictionaries/free-registration.json';
 import { ServerExpiryNotice } from '@/components/shared/server-expiry-notice';
 import { CreditRateNotice } from './credit-rate-notice';
 import { freePlans, freePolicy } from "./free-plans";
@@ -21,6 +22,7 @@ export function FreeHosting({ locale = "vi" }: { locale?: Locale }) {
             ? "Free DEV and Free Gamming + AI are Free Forever: no charges, $0.00 and free renewals. The 5-day management cycle is not a paid trial. Resources may change in the future. Verified accounts and available capacity are required."
             : "Free DEV và Free Gamming + AI đều Free Forever: không thu phí, 0 Credit và gia hạn 0đ. Chu kỳ quản lý 5 ngày không phải dùng thử có phí. Cấu hình có thể điều chỉnh trong tương lai; dành cho tài khoản đã xác minh và tùy slot."}
         </p>
+        <aside className="my-4 rounded-xl border border-cyan-300/30 p-4 text-sm leading-7" aria-label={en ? "FREE registration schedule" : "Lịch mở slot FREE"}>{registration[locale]}</aside>
         <CreditRateNotice locale={locale} compact />
         <ContactLinks />
       </header>
@@ -74,8 +76,8 @@ export function FreeHosting({ locale = "vi" }: { locale?: Locale }) {
                     </li>
                     <li>
                       {en
-                        ? "Keep independent backups. If a usable copy remains, backup data costs $0.20/GB via ticket."
-                        : "Tự lưu bản sao dữ liệu. Nếu còn backup có thể cung cấp, phí lấy dữ liệu là 5.000 Credit/GB qua ticket."}
+                        ? "Keep independent backups. If a usable copy remains, backup data costs $0.20 per started GB via ticket."
+                        : "Tự lưu bản sao dữ liệu. Nếu còn backup có thể cung cấp, phí lấy dữ liệu là 5.000 Credit/GB, làm tròn lên mỗi GB bắt đầu, qua ticket."}
                     </li>
                     <li>
                       {en

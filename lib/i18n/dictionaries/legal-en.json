@@ -8,7 +8,8 @@
         "bullets": [
           "Free DEV and Free Gamming + AI require verified accounts and are Free Forever: $0.00 per 5-day management cycle, with free renewals. Resources may change.",
           "Activity, inactive-server deletion and renewal/expiry rules appear in the corresponding sections of these Terms.",
-          "FREE-group refund eligibility and amounts are defined at /en/refund/. Backup benefits, data preservation and charges for any remaining copy are defined at /en/security/."
+          "FREE-group refund eligibility and amounts are defined at /en/refund/. Backup benefits, data preservation and charges for any remaining copy are defined at /en/security/.",
+          "FREE hosting registration slots open on the 1st and 15th of each month in Vietnam time (Asia/Ho_Chi_Minh). Check the Portal or official announcements for opening time, slot count and availability; the schedule does not guarantee allocation for every request. The 5-day management/renewal cycle for Free DEV and Free Gamming + AI is unchanged."
         ]
       },
       {
@@ -68,7 +69,7 @@
       {
         "title": "9. Changes and Free Forever",
         "paragraphs": [
-          "Terms may be updated; continued use after changes indicates acceptance. Free Forever describes the published zero-price policy, not unlimited resources or a guarantee that configurations never change. Plan counts, provisioning times and new registrations may be limited by available capacity. Free services are supplied as available and do not qualify for SLA credits."
+          "Free Forever describes the published zero-price policy, not unlimited resources or fixed configurations. FREE hosting registration slots open on the 1st and 15th of each month in Vietnam time (Asia/Ho_Chi_Minh). Check the Portal or official announcements for opening time, slot count and availability; the schedule does not guarantee allocation for every request. The 5-day management/renewal cycle for Free DEV and Free Gamming + AI is unchanged. Changes follow the Policy changes and effective dates section below."
         ]
       },
       {
@@ -252,7 +253,7 @@
         "title": "1. Scope",
         "bullets": [
           "Verified accounts are required. Free DEV and Free Gamming + AI are Free Forever: $0.00 per 5-day management cycle, with free renewals. Resources may change.",
-          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation.",
+          "This applies only to newly created FREE servers with no startup or usage logs in Activity 1 hour after creation. New activity is not required every hour; a previously used server is not deleted under this rule merely for low CPU, few users or no new visits. If system logging is faulty or incomplete, review the evidence before deletion; customers may request a ticket review.",
           "Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A $0.00 plan has a refund of 0 Credit.",
           "Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions.",
           "A Credit refund does not include data recovery. Backup benefits and charges for any remaining FREE backup are defined at /en/security/.",
@@ -315,7 +316,7 @@
         "bullets": [
           "Paid servers supplied directly by STA Cloud, outside the FREE group, include infrastructure backups, usually on Tuesday, Friday and Sunday.",
           "The account owner may request a backup copy and free download through a ticket after ownership verification.",
-          "FREE does not include backups or guaranteed data preservation. If a usable copy remains, supplying backup data costs $0.20/GB (5,000 Credit/GB). Size and total cost are confirmed through a ticket before proceeding.",
+          "FREE does not include backups or guaranteed data preservation. If a usable copy remains, supplying backup data costs $0.20/GB (5,000 Credit/GB). Size and total cost are confirmed through a ticket before proceeding. Billing uses the compressed backup file actually supplied: 1 GB = 1,000,000,000 bytes, rounded up to each started GB. Fee = ceil(bytes / 1,000,000,000) × $0.20 (5,000 Credit). Thus 0.5 GB costs $0.20 and 1.2 GB costs $0.40. Charge only for an available copy after the customer approves size and total cost in the ticket; no available copy means no backup retrieval charge.",
           "A Credit refund does not include data recovery. Backup availability and deleted-data recovery are not promised; keep independent copies.",
           "Infrastructure copies do not replace independent backups. Retention, completeness and successful restoration are not guaranteed; confirm the requested recovery point through a ticket."
         ]

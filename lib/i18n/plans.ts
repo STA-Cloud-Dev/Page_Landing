@@ -55,7 +55,7 @@ export function hostingPlans(locale: Locale) {
                       ? "Paid game server hosting with the published resource and renewal limits."
                       : "For Discord bots, small web applications and development environments.";
       const warning = free
-        ? "5-day management cycle; renew for free within the published renewal limit. No included backups or data-preservation guarantee; available backup data costs $0.20/GB via ticket. Keep an independent copy. Slot availability must be confirmed."
+        ? "5-day management cycle; renew for free within the published renewal limit. No included backups or data-preservation guarantee; available backup data costs $0.20 per started GB via ticket. Keep an independent copy. Registration opens on the 1st and 15th monthly (Vietnam time); check Portal for opening time and available slots."
         : plan.id === "openclaw"
           ? "Hong Kong nodes are not recommended for AI workloads: some third-party APIs restrict the region."
           : plan.category === "community" && !plan.name.startsWith("Dev ")

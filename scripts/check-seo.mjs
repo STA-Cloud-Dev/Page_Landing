@@ -364,3 +364,16 @@ for (const prefix of ['', 'en/']) {
   assert.ok(read(`${prefix}index.html`).includes(`href="/${prefix}docs/"`), 'Docs must be discoverable from navigation');
 }
 console.log('Documentation checks passed: 12 canonical VI/EN pages, static articles, schema and navigation.');
+
+for (const prefix of ['', 'en/']) {
+  const free = read(`${prefix}free/index.html`);
+  const terms = read(`${prefix}terms/index.html`);
+  const privacy = read(`${prefix}privacy/index.html`);
+  const security = read(`${prefix}security/index.html`);
+  assert.ok(free.includes(prefix ? '1st and 15th' : 'ngày 1 và ngày 15'), 'FREE twice-monthly slot notice missing');
+  for (const id of ['free-registration', 'ai-mcp-terms', 'policy-changes']) assert.ok(terms.includes(`id="${id}"`), `Terms section missing ${id}`);
+  assert.ok(privacy.includes('id="ai-mcp-data"'), 'MCP data disclosure missing');
+  assert.ok(security.includes('id="ai-mcp-security"'), 'MCP security controls missing');
+  for (const fact of prefix ? ['0.5 GB costs $0.20', '1.2 GB costs $0.40'] : ['0,5 GB tính 1 GB = 5.000 Credit', '1,2 GB tính 2 GB = 10.000 Credit']) assert.ok(security.includes(fact), `Whole-GB fee example missing ${fact}`);
+}
+console.log('FREE schedule, whole-GB fees and MCP policy checks passed in both languages.');

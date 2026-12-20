@@ -199,7 +199,7 @@ function EnglishHome() {
               ],
               [
                 "Are backups included?",
-                "FREE has no included backup or data-preservation guarantee. If a usable copy remains, FREE backup data costs $0.20/GB via ticket. Paid servers outside the FREE group include backups, usually Tuesday, Friday and Sunday, with free download via ticket. Keep independent copies.",
+                "FREE has no included backup or data-preservation guarantee. If a usable copy remains, FREE backup data costs $0.20 per started GB via ticket. Paid servers outside the FREE group include backups, usually Tuesday, Friday and Sunday, with free download via ticket. Keep independent copies.",
               ],
               [
                 "Where do I buy Oracle VPS/GPU?",
@@ -367,7 +367,7 @@ export function EnglishPage({ page }: { page: PublicPage }) {
         eyebrow="STA Cloud policies"
         title={data.title}
         intro={data.intro}
-        lastUpdated={["terms", "refund", "security", "privacy", "partner"].includes(page) ? "12/12/2026" : page === "terms" ? "26/11/2026" : ["privacy", "sla", "refund", "security"].includes(page) ? "24/11/2026" : "17/11/2026"}
+        lastUpdated={["terms", "refund", "security", "privacy", "partner"].includes(page) ? "20/12/2026" : page === "terms" ? "26/11/2026" : ["privacy", "sla", "refund", "security"].includes(page) ? "24/11/2026" : "17/11/2026"}
         sections={[...data.sections, ...(page in supplements.en ? supplements.en[page as keyof typeof supplements.en] : [])]}
       />
     );

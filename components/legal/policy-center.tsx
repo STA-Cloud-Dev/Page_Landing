@@ -17,6 +17,8 @@ const documents = [
       ["suspension-appeal", "Suspension & Appeal"],
       ["network-policy", "Network Policy"],
       ["renewal-expiration", "Renewal & Expiration"],
+      ["free-registration", "Lịch mở slot FREE", "FREE registration schedule"],
+      ["ai-mcp-terms", "Sử dụng AI / MCP", "AI / MCP use"],
     ],
   },
   {
@@ -27,7 +29,7 @@ const documents = [
       "Thu thập và sử dụng thông tin; quyền yêu cầu truy cập, chỉnh sửa, xóa và thời hạn lưu dữ liệu.",
     enDescription:
       "Collection and use of information, access/correction/deletion requests and retention of personal and operational records.",
-    topics: [["data-retention", "Data Retention Policy"]],
+    topics: [["data-retention", "Data Retention Policy"], ["ai-mcp-data", "Dữ liệu AI / MCP", "AI / MCP data"]],
   },
   {
     path: "sla",
@@ -57,7 +59,7 @@ const documents = [
       "Cách ly, truy cập hỗ trợ, trách nhiệm bảo mật và điều kiện nhận backup hoặc khôi phục.",
     enDescription:
       "Isolation, support access, customer security and conditions for obtaining backups or restoration.",
-    topics: [["backup-restore", "Backup & Restore Policy"]],
+    topics: [["backup-restore", "Backup & Restore Policy"], ["ai-mcp-security", "Bảo mật AI / MCP", "AI / MCP security"]],
   },
   {
     path: "cookies",
@@ -97,7 +99,7 @@ export function PolicyCenter({ locale = "vi" }: { locale?: Locale }) {
     name: title,
     url: `${siteUrl}${en ? "/en" : ""}/policies/`,
     inLanguage: locale,
-    dateModified: "2026-12-12",
+    dateModified: "2026-12-20",
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: documents.length,
@@ -129,7 +131,7 @@ export function PolicyCenter({ locale = "vi" }: { locale?: Locale }) {
               : "7 văn bản tại một nơi để hiểu rõ dịch vụ, thanh toán, dữ liệu và hỗ trợ. Chọn chính sách hoặc đi thẳng đến nội dung bạn cần bên dưới."}
           </p>
           <p className="text-sm">
-            {en ? "Reviewed: 12 December 2026" : "Rà soát nội dung: 12/12/2026"}
+            {en ? "Reviewed: 20 December 2026" : "Rà soát nội dung: 20/12/2026"}
           </p>
           <ContactLinks />
         </header>

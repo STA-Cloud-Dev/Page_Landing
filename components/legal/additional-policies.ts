@@ -3,8 +3,8 @@ import { freePolicyBullets } from '@/components/shared/free-plans';
 import type { LegalSection } from './legal-content';
 
 export const policyUpdated = '17/11/2026';
-export const securityUpdated = '12/12/2026';
-export const refundUpdated = '12/12/2026';
+export const securityUpdated = '20/12/2026';
+export const refundUpdated = '20/12/2026';
 
 export const refundSections: LegalSection[] = [
   { title: 'Chính sách riêng cho nhóm FREE', bullets: [...freePolicyBullets.slice(0, 4), 'Hoàn Credit không bao gồm khôi phục dữ liệu. Quyền lợi backup và phí lấy bản sao FREE còn tồn tại xem /security/.', freePolicyBullets[6]] },

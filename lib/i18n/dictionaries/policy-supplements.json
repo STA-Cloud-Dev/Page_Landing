@@ -42,8 +42,32 @@
         "id": "free-inactivity",
         "title": "Server FREE — Activity và xóa server",
         "bullets": [
-          "Server nhóm FREE có thể bị xóa nếu sau 1 giờ kể từ khi tạo không có log khởi chạy hoặc sử dụng trong Activity.",
+          "Chỉ áp dụng server FREE mới tạo chưa có log khởi chạy hoặc sử dụng trong Activity sau 1 giờ kể từ khi tạo. Không yêu cầu hoạt động mới mỗi giờ; server đã có hoạt động không bị xóa theo quy tắc này chỉ vì ít người dùng, CPU thấp hoặc không có truy cập mới. Nếu Activity lỗi hoặc thiếu dữ liệu do hệ thống, phải kiểm tra lại trước khi xóa; khách có thể gửi ticket để đối chiếu.",
           "Điều kiện hoàn Credit khi bị xóa hoặc khách chủ động yêu cầu xóa xem /refund/; chính sách dữ liệu xem /security/."
+        ]
+      },
+      {
+        "id": "free-registration",
+        "title": "Lịch mở slot FREE",
+        "bullets": [
+          "Mở slot đăng ký hosting FREE vào ngày 1 và ngày 15 hằng tháng theo giờ Việt Nam (Asia/Ho_Chi_Minh). Giờ mở cụ thể, số lượng slot và tình trạng còn chỗ được thông báo trên Portal hoặc kênh chính thức; lịch mở không bảo đảm mọi yêu cầu đều được cấp server. Chu kỳ quản lý/gia hạn 5 ngày của Free DEV và Free Gamming + AI vẫn giữ nguyên."
+        ]
+      },
+      {
+        "id": "ai-mcp-terms",
+        "title": "Sử dụng AI / MCP",
+        "bullets": [
+          "Khách chủ động tạo kết nối, chọn AI Client, quyền, thư mục và thời hạn token; thao tác MCP chịu cùng quy định sử dụng và giới hạn tài nguyên của server.",
+          "Khách cần kiểm tra và duyệt thay đổi trước khi cho AI ghi file. Ứng dụng tự tải lại mã có thể áp dụng thay đổi ngay. MCP không có SSH, shell, chỉnh Startup, điều khiển nguồn hoặc xóa server.",
+          "Lỗi do AI hoặc ứng dụng khách sửa sai không mặc nhiên được hoàn Credit. Sự cố thuộc trách nhiệm STA Cloud vẫn được xét theo chính sách hoàn Credit và SLA đã công bố."
+        ]
+      },
+      {
+        "id": "policy-changes",
+        "title": "Hiệu lực và thông báo thay đổi",
+        "bullets": [
+          "Nội dung bổ sung về MCP/AI, làm rõ Activity, làm tròn phí backup và lịch mở slot FREE được công bố ngày 20/12/2026 và áp dụng từ ngày này, theo nguyên tắc không hồi tố bên dưới. Văn bản ghi ngày cập nhật và ngày bắt đầu áp dụng. Thay đổi quan trọng về giá, quyền lợi, xóa dữ liệu hoặc hoàn Credit được thông báo qua kênh chính thức trước khi áp dụng.",
+          "Không áp dụng hồi tố điều kiện bất lợi cho chu kỳ đã thanh toán, trừ xử lý vi phạm, an ninh hoặc yêu cầu pháp luật. Quy định riêng chỉ ưu tiên trong đúng phạm vi của gói hoặc thỏa thuận đã xác nhận."
         ]
       }
     ],
@@ -54,7 +78,8 @@
         "paragraphs": [
           "Giá và chu kỳ của dịch vụ được công bố trên Portal; trước khi xác nhận mua, khách hàng cần kiểm tra đúng gói, tài nguyên, region, giá và điều kiện ưu đãi. Tỷ lệ quy đổi STA Cloud: 1 Credit = 1 VNĐ; bản tiếng Anh công bố US$1 = 25.000 Credit. Credit là số dư dùng cho dịch vụ theo chính sách Portal.",
           "Chỉ thanh toán qua kênh chính thức; giữ mã giao dịch và tài khoản đã thanh toán. Nếu chuyển khoản sai nội dung, thiếu Credit, giao dịch trùng hoặc chưa ghi nhận, gửi ticket kèm thông tin đối soát đã che dữ liệu nhạy cảm. Không gửi lại thanh toán chỉ vì chưa thấy số dư mà chưa kiểm tra trạng thái giao dịch.",
-          "Giá mới, ưu đãi, thuế và phí bổ sung áp dụng theo thông tin xác nhận cho giao dịch; không tự hiểu ưu đãi được cộng dồn hoặc giá cũ được giữ vĩnh viễn. Chính sách refund 3 giờ và các điều kiện hoàn Credit nằm trong cùng văn bản này. Sản phẩm Oracle của ICS có bảng giá, VAT và thanh toán riêng tại ICS."
+          "Giá mới, ưu đãi, thuế và phí bổ sung áp dụng theo thông tin xác nhận cho giao dịch; không tự hiểu ưu đãi được cộng dồn hoặc giá cũ được giữ vĩnh viễn. Chính sách refund 3 giờ và các điều kiện hoàn Credit nằm trong cùng văn bản này. Sản phẩm Oracle của ICS có bảng giá, VAT và thanh toán riêng tại ICS.",
+          "Phí lấy backup FREE và cách làm tròn được công bố tại /security/#backup-restore. Khách cần đồng ý tổng phí qua ticket trước khi thực hiện."
         ]
       }
     ],
@@ -81,7 +106,18 @@
           "Hoàn Credit không bao gồm khôi phục dữ liệu. Không cam kết có bản sao hoặc khôi phục dữ liệu đã xóa; khách hàng cần tự giữ bản sao độc lập.",
           "Số bản giữ lại và thời gian lưu phụ thuộc cấu hình gói/node được xác nhận; không có cam kết giữ mọi phiên bản hoặc lưu vô thời hạn. Bản sao có thể bị thay thế theo chu kỳ; dữ liệu mới phát sinh sau lần sao lưu gần nhất có thể không nằm trong bản đó.",
           "Gửi ticket từ chủ tài khoản, nêu server, mốc dữ liệu mong muốn và mục đích nhận file hoặc restore. Nếu backup còn tồn tại khi yêu cầu, STA Cloud cung cấp bản sao còn có sau xác minh quyền sở hữu. Việc khôi phục vào server đang có dữ liệu cần xác nhận phạm vi ghi đè trước khi thực hiện.",
-          "Không bảo đảm backup luôn tồn tại, đầy đủ, không hỏng hoặc tương thích để restore; không cam kết khôi phục dữ liệu đã xóa. Khách hàng cần giữ bản sao độc lập và kiểm tra khả năng phục hồi. Yêu cầu nhận backup không dừng quy trình xóa server hết hạn hoặc tự tạo quyền lợi backup cho gói không có."
+          "Không bảo đảm backup luôn tồn tại, đầy đủ, không hỏng hoặc tương thích để restore; không cam kết khôi phục dữ liệu đã xóa. Khách hàng cần giữ bản sao độc lập và kiểm tra khả năng phục hồi. Yêu cầu nhận backup không dừng quy trình xóa server hết hạn hoặc tự tạo quyền lợi backup cho gói không có.",
+          "Dung lượng tính phí là file backup thực tế bàn giao sau nén; 1 GB = 1.000.000.000 byte, làm tròn lên mỗi GB bắt đầu. Phí = ceil(dung lượng byte / 1.000.000.000) × 5.000 Credit. Ví dụ 0,5 GB tính 1 GB = 5.000 Credit; 1,2 GB tính 2 GB = 10.000 Credit. Chỉ thu khi còn bản sao có thể cung cấp, sau khi khách đồng ý dung lượng và tổng phí qua ticket; không có bản sao thì không thu phí lấy backup."
+        ]
+      },
+      {
+        "id": "ai-mcp-security",
+        "title": "Bảo mật kết nối AI / MCP",
+        "bullets": [
+          "Bắt đầu bằng quyền chỉ đọc, thư mục nhỏ nhất cần thiết và thời hạn ngắn. Không chia sẻ token lên GitHub, URL, ảnh chụp hoặc nhóm công khai.",
+          "Khi nghi lộ token: tạm dừng, đổi hoặc thu hồi kết nối, cập nhật client và kiểm tra hoạt động liên quan. Thu hồi không hoàn tác file đã sửa.",
+          "Nhật ký hoạt động MCP ghi thông tin thao tác cần thiết, không ghi token hoặc nội dung file/Console trong nhật ký này. Log ứng dụng riêng vẫn có thể chứa dữ liệu do ứng dụng xuất ra.",
+          "Kiểm tra path/SHA256 không thay thế backup hoặc khóa nguyên tử với SFTP. Tránh để AI, SFTP và ứng dụng cùng sửa một file."
         ]
       }
     ],
@@ -95,6 +131,15 @@
           "Backup nếu còn được lưu theo chu kỳ và cấu hình sao lưu áp dụng cho dịch vụ; có thể được thay thế hoặc xóa độc lập với server. Không cam kết một số ngày lưu backup cố định cho mọi gói. Khách cần xác nhận thời hạn của gói trước khi dựa vào bản sao hạ tầng.",
           "Dữ liệu tài khoản, giao dịch, ticket và log kỹ thuật được giữ trong khoảng thời gian cần thiết để cung cấp dịch vụ, đối soát, xử lý an ninh, tranh chấp hoặc nghĩa vụ pháp luật. Các nhóm dữ liệu này không mặc nhiên bị xóa cùng server và không có chung mốc 3 ngày. STA Cloud không công bố một thời hạn số ngày chung khi chưa có lịch lưu giữ áp dụng được xác nhận.",
           "Chủ tài khoản có thể yêu cầu truy cập, chỉnh sửa hoặc xóa dữ liệu cá nhân qua ticket/email; yêu cầu được xác minh danh tính và xem xét theo nghĩa vụ pháp lý, bảo mật và vận hành. Khi còn căn cứ phải lưu, STA Cloud thông báo phạm vi có thể xử lý thay vì cam kết xóa ngay mọi bản ghi. Không gửi giấy tờ hoặc bí mật vào nhóm công khai."
+        ]
+      },
+      {
+        "id": "ai-mcp-data",
+        "title": "Chia sẻ dữ liệu qua AI / MCP",
+        "bullets": [
+          "Khi khách kết nối AI Client, nội dung file và log mà client yêu cầu đọc có thể được gửi tới nhà cung cấp AI đó; khách cần kiểm tra chính sách riêng của nhà cung cấp trước khi kết nối.",
+          "Không đưa mật khẩu, token, khóa riêng hoặc dữ liệu cá nhân không cần thiết vào prompt hoặc file cho AI đọc. Chỉ cấp phạm vi cần thiết.",
+          "Thu hồi token ngăn yêu cầu MCP mới, không xóa dữ liệu đã gửi cho nhà cung cấp AI. Yêu cầu đã bắt đầu trước khi thu hồi có thể hoàn tất."
         ]
       }
     ]
@@ -142,8 +187,32 @@
         "id": "free-inactivity",
         "title": "FREE servers — Activity and deletion",
         "bullets": [
-          "FREE-group servers may be deleted when Activity contains no startup or usage logs 1 hour after creation.",
+          "This applies only to newly created FREE servers with no startup or usage logs in Activity 1 hour after creation. New activity is not required every hour; a previously used server is not deleted under this rule merely for low CPU, few users or no new visits. If system logging is faulty or incomplete, review the evidence before deletion; customers may request a ticket review.",
           "Refund eligibility for inactivity/expiry deletion or customer-requested deletion is defined at /en/refund/; backup/data conditions are defined at /en/security/."
+        ]
+      },
+      {
+        "id": "free-registration",
+        "title": "FREE registration schedule",
+        "bullets": [
+          "FREE hosting registration slots open on the 1st and 15th of each month in Vietnam time (Asia/Ho_Chi_Minh). Check the Portal or official announcements for opening time, slot count and availability; the schedule does not guarantee allocation for every request. The 5-day management/renewal cycle for Free DEV and Free Gamming + AI is unchanged."
+        ]
+      },
+      {
+        "id": "ai-mcp-terms",
+        "title": "AI / MCP use",
+        "bullets": [
+          "Customers choose their AI client, connection permissions, directory and token lifetime. MCP operations follow the same service rules and resource limits.",
+          "Review and approve changes before AI writes files. Hot-reloading apps may apply changes immediately. MCP has no SSH, shell, Startup, power or server-deletion tools.",
+          "AI/client mistakes do not automatically qualify for Credit refunds. STA Cloud-attributable incidents remain reviewable under the published refund and SLA policies."
+        ]
+      },
+      {
+        "id": "policy-changes",
+        "title": "Policy changes and effective dates",
+        "bullets": [
+          "The MCP/AI additions, Activity clarification, whole-GB backup fees and FREE registration schedule are published and effective from 20 December 2026, subject to the non-retroactivity rule below. Documents state their update and effective dates. Important changes to pricing, benefits, data deletion or refunds are announced through official channels before applying.",
+          "Unfavorable conditions are not applied retroactively to a paid cycle, except for abuse, security or legal requirements. Specific conditions take precedence only within the stated plan or confirmed agreement scope."
         ]
       }
     ],
@@ -154,7 +223,8 @@
         "paragraphs": [
           "Check the Portal plan, resources, region, price, cycle and promotion conditions before confirming a purchase. STA Cloud conversion: 1 Credit = 1 VND; English prices are displayed in USD at US$1 = 25,000 VND = 25,000 Credit, rounded to two decimal places. Portal billing uses Credit. Credit is a service balance governed by Portal policies.",
           "Use official payment channels and retain the transaction reference and paying account. Report incorrect transfer references, missing Credit, duplicate or unrecorded transactions through a ticket with sanitized reconciliation details. Check payment status before paying again because a balance has not yet appeared.",
-          "Updated prices, discounts, taxes and additional fees follow the confirmed transaction terms. Do not assume discounts stack or historic prices remain fixed forever. The 3-hour Credit refund window and refund conditions appear in this same document. ICS Oracle products have separate ICS prices, VAT and payment arrangements."
+          "Updated prices, discounts, taxes and additional fees follow the confirmed transaction terms. Do not assume discounts stack or historic prices remain fixed forever. The 3-hour Credit refund window and refund conditions appear in this same document. ICS Oracle products have separate ICS prices, VAT and payment arrangements.",
+          "FREE backup retrieval charges and whole-GB rounding are defined at /en/security/#backup-restore. Customer approval of the total ticket quote is required before proceeding."
         ]
       }
     ],
@@ -181,7 +251,18 @@
           "A Credit refund does not include data recovery. Backup availability and deleted-data recovery are not promised; keep independent copies.",
           "Retained copy counts and storage periods depend on the confirmed plan/node configuration. Not every historical version is kept, and retention is not indefinite. New data after a backup may be absent from that copy.",
           "The account owner must open a ticket identifying the server, desired recovery point and whether they need files or restoration. If a backup still exists at request time, STA Cloud supplies the remaining copy after ownership verification. Restoration over existing server data requires confirmation of the overwrite scope first.",
-          "Backup availability, completeness, integrity and restore compatibility are not guaranteed. Deleted-data recovery is not promised. Keep independent copies and test recovery. A backup request does not stop expiry deletion or create backup benefits for an ineligible plan."
+          "Backup availability, completeness, integrity and restore compatibility are not guaranteed. Deleted-data recovery is not promised. Keep independent copies and test recovery. A backup request does not stop expiry deletion or create backup benefits for an ineligible plan.",
+          "Billing uses the compressed backup file actually supplied: 1 GB = 1,000,000,000 bytes, rounded up to each started GB. Fee = ceil(bytes / 1,000,000,000) × $0.20 (5,000 Credit). Thus 0.5 GB costs $0.20 and 1.2 GB costs $0.40. Charge only for an available copy after the customer approves size and total cost in the ticket; no available copy means no backup retrieval charge."
+        ]
+      },
+      {
+        "id": "ai-mcp-security",
+        "title": "AI / MCP connection security",
+        "bullets": [
+          "Start with read-only access, the smallest necessary directory and a short lifetime. Never share tokens in GitHub, URLs, screenshots or public chats.",
+          "If a token may be exposed, pause, rotate or revoke it, update the client and review related activity. Revocation does not undo file changes.",
+          "MCP activity records contain necessary operation metadata, not tokens or file/Console contents. Separate application logs may still contain application-generated data.",
+          "Path/SHA256 checks do not replace backups or provide atomic locking against SFTP. Avoid simultaneous edits by AI, SFTP and the application."
         ]
       }
     ],
@@ -195,6 +276,15 @@
           "Any remaining backups follow the service’s configured retention cycle and may be replaced or deleted independently of the server. No universal fixed number of backup-retention days is promised. Confirm plan-specific retention before relying on infrastructure copies.",
           "Account, payment, ticket and technical-log records are retained as needed for service delivery, reconciliation, security, disputes or legal obligations. They are not automatically deleted with the server and do not share its 3-day deadline. No single day count is published without a confirmed applicable retention schedule.",
           "Account owners may request access, correction or deletion of personal data through a ticket/email. Identity, legal, security and operational requirements are checked. Where records must be retained, STA Cloud explains the scope it can process rather than promising immediate deletion of every record. Do not send identity documents or secrets in public groups."
+        ]
+      },
+      {
+        "id": "ai-mcp-data",
+        "title": "Data sharing through AI / MCP",
+        "bullets": [
+          "File and log content requested by a connected AI client may be sent to that AI provider. Review its independent data policy before connecting.",
+          "Keep passwords, tokens, private keys and unnecessary personal data out of prompts and AI-readable files. Grant only the required scope.",
+          "Revocation blocks new MCP requests but does not erase data already sent to an AI provider. Requests already started may finish."
         ]
       }
     ]

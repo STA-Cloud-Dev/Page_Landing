@@ -15,10 +15,10 @@ export type LegalSection = {
   subsections?: LegalSubsection[];
 };
 
-export const termsLastUpdated = '12/12/2026';
-export const legalLastUpdated = '12/12/2026';
+export const termsLastUpdated = '20/12/2026';
+export const legalLastUpdated = '20/12/2026';
 export const slaLastUpdated = '24/11/2026';
-export const partnerLastUpdated = '12/12/2026';
+export const partnerLastUpdated = '20/12/2026';
 
 export const termsSections: LegalSection[] = [
   { title: 'Phạm vi dịch vụ nhóm FREE', bullets: ["Free DEV và Free Gamming + AI dành cho tài khoản đã xác minh, Free Forever, giá 0 Credit / chu kỳ quản lý 5 ngày và gia hạn 0đ. Cấu hình có thể thay đổi trong tương lai.", "Quy định Activity, xóa server không hoạt động và gia hạn/hết hạn được nêu trong các mục tương ứng của Điều khoản này.", "Điều kiện và số Credit được hoàn của nhóm FREE xem Chính sách hoàn Credit tại /refund/. Quyền lợi sao lưu, bảo toàn dữ liệu và phí lấy bản sao còn tồn tại xem Bảo mật máy chủ tại /security/."] },
@@ -123,8 +123,8 @@ export const termsSections: LegalSection[] = [
         bullets: [
           'STA Cloud Free Gamming + AI: 75% CPU, 2048 MB RAM, 3072 MB ổ đĩa. STA Cloud Free DEV: 50% CPU, 1024 MB RAM, 1024 MB ổ đĩa. Cả hai đều Free Forever, không thu phí; cấu hình có thể điều chỉnh trong tương lai.',
           'Hosting FREE được cung cấp theo chính sách Free Forever và mỗi lần tạo plan có giá 0 Credit.',
-          'Người dùng kiểm tra slot và đăng ký trên Portal; có thể tạo ticket Discord để được hỗ trợ.',
-          'Hosting FREE không bao gồm backup hoặc bảo đảm dữ liệu. Nếu còn bản sao có thể cung cấp, phí lấy backup là 5.000 Credit/GB theo ticket. Người dùng phải tự giữ bản sao độc lập.',
+          'Slot FREE mở ngày 1 và 15 hằng tháng theo giờ Việt Nam; xem giờ mở, số slot trên Portal hoặc kênh chính thức. Có thể tạo ticket Discord để được hỗ trợ.',
+          'Hosting FREE không bao gồm backup hoặc bảo đảm dữ liệu. Nếu còn bản sao có thể cung cấp, phí lấy backup là 5.000 Credit/GB, làm tròn lên mỗi GB bắt đầu, theo ticket. Người dùng phải tự giữ bản sao độc lập.',
           'Nghiêm cấm DDoS, mining, scan port, botnet, mã độc, nội dung độc hại hoặc vi phạm pháp luật. Tài khoản có vi phạm nghiêm trọng đã được xác minh bị khóa vĩnh viễn và không hỗ trợ mở lại; chủ tài khoản có thể yêu cầu kiểm tra lại nếu cho rằng quyết định nhầm lẫn.',
         ],
       },
@@ -133,7 +133,7 @@ export const termsSections: LegalSection[] = [
   {
     title: '8. Thay đổi điều khoản',
     paragraphs: [
-      'Chúng tôi có thể cập nhật các điều khoản này bất kỳ lúc nào. Nếu bạn tiếp tục sử dụng dịch vụ sau khi có thay đổi, điều đó đồng nghĩa với việc bạn chấp nhận các điều khoản mới.',
+      'Việc cập nhật và áp dụng điều khoản tuân theo mục Hiệu lực và thông báo thay đổi bên dưới; quy định riêng chỉ được ưu tiên trong đúng phạm vi.',
     ],
   },
   {
