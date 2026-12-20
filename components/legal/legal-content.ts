@@ -353,6 +353,9 @@ export const partnerSections: LegalSection[] = [
   {
     title: '2. Tư cách Partner',
     bullets: [
+      'Cộng đồng đăng ký mới cần có trên 200 thành viên thực (từ 201 người) tại thời điểm xét duyệt và có bài đăng hoặc tương tác gần đây. Không tính bot, tài khoản giả hoặc tài khoản tạo chỉ để đạt ngưỡng.',
+      'Gửi liên kết cộng đồng và thống kê tổng hợp về số thành viên, hoạt động gần đây qua ticket Discord chính thức. Không cần gửi danh sách thành viên, mật khẩu hay thông tin cá nhân không cần thiết.',
+      'Đủ số lượng không đồng nghĩa được duyệt. STA Cloud thông báo và rà soát riêng với Partner hiện tại, không tự động thu hồi tư cách vì ngưỡng mới.',
       'Partner là bên hợp tác cộng đồng với STACloud, không mặc nhiên là nhân viên, đại lý pháp lý, nhà phân phối chính thức hoặc người đại diện có quyền cam kết thay STACloud.',
       'Partner không được tự ý sử dụng tên, logo, thương hiệu, hình ảnh hoặc thông tin dịch vụ của STACloud theo cách gây hiểu nhầm rằng Partner có quyền đại diện pháp lý cho STACloud.',
       'STACloud có quyền xét duyệt, từ chối hoặc thu hồi tư cách Partner dựa trên mức độ phù hợp, uy tín cộng đồng, lịch sử sử dụng dịch vụ và mức độ tuân thủ quy định.',
@@ -362,7 +365,7 @@ export const partnerSections: LegalSection[] = [
   {
     title: '3. Quyền lợi Partner',
     bullets: [
-      'Partner được giảm 20% trên các dịch vụ trả phí đủ điều kiện của STACloud.',
+      'Partner được giảm 10% khi mua mới hoặc gia hạn hosting trả phí đủ điều kiện do STA Cloud trực tiếp cung cấp.',
       'Partner được ưu tiên hỗ trợ qua ticket hoặc kênh hỗ trợ riêng nếu STACloud có bố trí.',
       'Partner được ưu tiên tiếp nhận thông báo về thay đổi dịch vụ, bảo trì, chương trình thử nghiệm, thay đổi giá hoặc các gói mới.',
       'Partner có thể được hỗ trợ tư vấn cấu hình phù hợp cho VPS, server game, bot, web, proxy, OpenClaw hoặc các nhu cầu vận hành cộng đồng.',
@@ -370,10 +373,10 @@ export const partnerSections: LegalSection[] = [
     ],
   },
   {
-    title: '4. Phạm vi giảm giá 20%',
+    title: '4. Phạm vi giảm giá 10%',
     bullets: [
-      'Ưu đãi 20% chỉ áp dụng cho phí dịch vụ trả phí chính được STACloud xác nhận là đủ điều kiện.',
-      'Ưu đãi không áp dụng cho hosting FREE, OpenClaw Beta miễn phí, phí setup riêng, phí khôi phục dữ liệu, phí xử lý khẩn cấp, phụ phí tài nguyên, dịch vụ tùy chỉnh hoặc các khoản phí phát sinh khác nếu không có thỏa thuận trước.',
+      'Ưu đãi 10% chỉ áp dụng cho phí gói hosting chính trên tài khoản Partner đã được duyệt.',
+      'Ưu đãi không áp dụng cho nhóm FREE, OpenClaw Beta miễn phí, sản phẩm ICS, phí lấy backup, phí setup riêng, phí khôi phục dữ liệu, phí xử lý khẩn cấp, phụ phí tài nguyên, dịch vụ tùy chỉnh hoặc các khoản phí phát sinh khác nếu không có thỏa thuận trước.',
       'Ưu đãi không được cộng dồn với mã giảm giá, chương trình khuyến mãi hoặc thỏa thuận riêng khác, trừ khi STACloud xác nhận bằng văn bản.',
       'STACloud có quyền điều chỉnh danh sách dịch vụ được áp dụng ưu đãi nếu chi phí hạ tầng, chính sách nhà cung cấp hoặc tình trạng vận hành thay đổi.',
       'Ưu đãi Partner không có giá trị quy đổi thành tiền mặt, không hoàn lại và không chuyển nhượng cho bên thứ ba nếu chưa được STACloud đồng ý.',
@@ -520,6 +523,7 @@ export const partnerSections: LegalSection[] = [
       'Partner không được sử dụng thương hiệu STACloud cho nội dung sai lệch, gây hiểu nhầm, lừa đảo, quảng cáo quá mức hoặc cam kết vượt quá chính sách công bố.',
       'Nếu Partner đăng thông tin về giá, chương trình khuyến mãi hoặc quyền lợi, nội dung đó cần đúng với thông báo hiện hành của STACloud.',
       'STACloud có quyền yêu cầu chỉnh sửa hoặc gỡ nội dung nếu nội dung đó gây hiểu nhầm, ảnh hưởng đến uy tín thương hiệu hoặc không còn chính xác.',
+      'Partner chỉ phải đặt logo hoặc liên kết STA Cloud khi hai bên đã thống nhất hình thức quảng bá.',
       'Partner không được dùng logo, ảnh, banner hoặc nội dung của STACloud cho mục đích thương mại ngoài phạm vi hợp tác nếu chưa được đồng ý.',
     ],
   },
@@ -535,6 +539,7 @@ export const partnerSections: LegalSection[] = [
   {
     title: '18. Chuyển nhượng và bán lại',
     bullets: [
+      'Không cho mượn tài khoản Partner hoặc dùng ưu đãi để mua hộ, bán lại dịch vụ khi chưa có thỏa thuận riêng được STA Cloud xác nhận.',
       'Partner không được chuyển nhượng tư cách Partner, ưu đãi Partner hoặc quyền hỗ trợ ưu tiên cho bên thứ ba nếu chưa có sự đồng ý của STACloud.',
       'Việc giới thiệu người dùng mới được khuyến khích, nhưng Partner không được tự thu tiền, tự cấp cam kết hoặc tự đứng ra bán lại dịch vụ STACloud nếu chưa có thỏa thuận reseller riêng.',
       'Nếu Partner vận hành cộng đồng nhiều thành viên, Partner vẫn chịu trách nhiệm với các dịch vụ đăng ký dưới danh nghĩa của mình.',
@@ -546,7 +551,8 @@ export const partnerSections: LegalSection[] = [
     bullets: [
       'STACloud có quyền tạm dừng hoặc chấm dứt tư cách Partner nếu Partner vi phạm điều khoản dịch vụ, lạm dụng ưu đãi, không thanh toán đúng hạn, gây ảnh hưởng đến hệ thống hoặc làm tổn hại đến cộng đồng.',
       'STACloud cũng có quyền chấm dứt hợp tác nếu Partner có hành vi thiếu tôn trọng, đe dọa, xúc phạm, công kích cá nhân, phát tán thông tin sai lệch hoặc gây áp lực không phù hợp.',
-      'Khi hợp tác bị chấm dứt, ưu đãi Partner và quyền hỗ trợ ưu tiên sẽ kết thúc. Các dịch vụ đang hoạt động có thể được chuyển về giá thông thường hoặc xử lý theo điều khoản dịch vụ hiện hành.',
+      'Nếu cộng đồng không còn đáp ứng điều kiện, STA Cloud thông báo và dành thời gian để Partner phản hồi, bổ sung thông tin trước khi quyết định. Vi phạm nghiêm trọng vẫn được xử lý theo Điều khoản dịch vụ.',
+      'Khi hợp tác kết thúc, quyền hỗ trợ ưu tiên chấm dứt. Thay đổi ưu đãi áp dụng từ chu kỳ tiếp theo, không tính lại phí chu kỳ đã thanh toán.',
       'Partner có thể chủ động dừng hợp tác bất cứ lúc nào bằng cách thông báo qua ticket hoặc kênh liên hệ chính thức.',
       'Việc chấm dứt tư cách Partner không tự động xóa nghĩa vụ thanh toán, nghĩa vụ bảo mật, trách nhiệm với dữ liệu hoặc trách nhiệm xử lý vi phạm đã phát sinh trước đó.',
     ],
@@ -564,7 +570,8 @@ export const partnerSections: LegalSection[] = [
     title: '21. Thay đổi điều khoản',
     bullets: [
       'STACloud có quyền cập nhật điều khoản Partner khi mô hình dịch vụ, chi phí hạ tầng, chính sách nhà cung cấp hoặc yêu cầu vận hành thay đổi.',
-      'Các thay đổi quan trọng sẽ được thông báo qua website, Discord, ticket hoặc kênh phù hợp.',
+      'Các thay đổi quan trọng sẽ được thông báo trước khi áp dụng qua website, Discord, ticket hoặc kênh phù hợp.',
+      'Mức giảm 10% áp dụng từ lần mua mới hoặc gia hạn tiếp theo sau thông báo. Chu kỳ đã thanh toán giữ mức ưu đãi đã hưởng. Thỏa thuận riêng đã được xác nhận bằng văn bản được ưu tiên trong phạm vi đã thống nhất.',
       'Việc Partner tiếp tục sử dụng quyền lợi Partner sau khi điều khoản mới được công bố được xem là đồng ý với điều khoản cập nhật.',
       'Partner nên kiểm tra định kỳ trang này để nắm phiên bản điều khoản mới nhất.',
     ],

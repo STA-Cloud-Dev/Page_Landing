@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://stacloud.eu.cc/partner" },
   title: "Partner Program | STACloud",
   description:
-    "Đọc quy định Partner Discord, ưu đãi 20%, SLA hỗ trợ Partner và điều khoản hợp tác của STACloud.",
+    "Điều kiện Partner cho cộng đồng trên 200 thành viên thực, giảm 10% khi mua mới và gia hạn hosting đủ điều kiện tại STA Cloud.",
 };
 
 metadata.alternates = localizedAlternates("/partner/");
@@ -23,7 +23,7 @@ export default function PartnerPage() {
     <LegalPage
       eyebrow="Partner"
       title="STACloud Partner Program"
-      intro="Tài liệu này mô tả quyền lợi Partner, phạm vi giảm giá 20%, SLA hỗ trợ ưu tiên, quy tắc hợp tác, trách nhiệm dữ liệu và các trường hợp tạm dừng hoặc chấm dứt hợp tác."
+      intro="Cộng đồng đăng ký mới cần trên 200 thành viên thực và có hoạt động gần đây. Partner được duyệt hưởng mức giảm 10% khi mua mới hoặc gia hạn hosting đủ điều kiện."
       lastUpdated={partnerLastUpdated}
       sections={partnerSections}
     />

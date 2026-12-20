@@ -80,12 +80,13 @@ const documents = [
     vi: "Chính sách Partner",
     en: "Partner Program",
     viDescription:
-      "Điều kiện hợp tác, giảm 20% cho dịch vụ đủ điều kiện và mục tiêu phản hồi ban đầu.",
+      "Cộng đồng đăng ký mới cần trên 200 thành viên thực. Giảm 10% khi mua mới hoặc gia hạn hosting đủ điều kiện.",
     enDescription:
-      "Cooperation conditions, 20% off eligible services and initial response targets.",
+      "New community applicants need over 200 real members. Get 10% off eligible hosting purchases and renewals.",
     topics: [
       ["muc-2", "Tư cách Partner", "Partner status"],
       ["muc-3", "Ưu đãi Partner", "Partner benefits"],
+      ["muc-4", "Phạm vi giảm giá 10%", "10% discount scope"],
       ["muc-13", "Dữ liệu và backup", "Data & backups"],
     ],
   },

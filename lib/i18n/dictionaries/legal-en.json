@@ -367,7 +367,7 @@
   },
   "partner": {
     "title": "STA Cloud Partner Program",
-    "intro": "Community cooperation, a 20% discount on eligible services, responsibilities and support targets.",
+    "intro": "New community applicants need over 200 real members and recent activity. Approved Partners get 10% off eligible hosting purchases and renewals.",
     "sections": [
       {
         "title": "1. Purpose",
@@ -378,19 +378,22 @@
       {
         "title": "2. Status",
         "paragraphs": [
+          "New community applicants must have over 200 real members (at least 201) at review and show recent posts or interaction. Bots, fake accounts and accounts created only to meet the threshold do not count.",
+          "Submit a community link and aggregate membership and activity statistics through an official Discord ticket. No member list, password or unnecessary personal data is required.",
+          "Meeting the threshold does not guarantee approval. Existing Partners will be notified and reviewed separately without automatic revocation under the new threshold.",
           "A partner is not automatically an employee, legal agent, official distributor or authorized representative. Do not imply legal representation through names, logos or service claims. STA Cloud may approve, reject or withdraw status according to fit, reputation, service history and compliance. Status takes effect only after official confirmation."
         ]
       },
       {
         "title": "3. Benefits",
         "paragraphs": [
-          "20% off eligible paid STA Cloud services, priority ticket support where arranged, early operational/service notices and configuration advice. Priority does not mean immediate resolution of upstream, user configuration, DDoS, third-party software or other matters outside reasonable control."
+          "10% off eligible paid hosting purchases and renewals supplied directly by STA Cloud, priority ticket support where arranged, early operational/service notices and configuration advice. Priority does not mean immediate resolution of upstream, user configuration, DDoS, third-party software or other matters outside reasonable control."
         ]
       },
       {
         "title": "4. Discount scope",
         "paragraphs": [
-          "The 20% discount applies only to eligible core paid-service fees confirmed by STA Cloud. FREE hosting, free OpenClaw Beta, separate setup, recovery, emergency handling, resource surcharges, custom services and other additional charges are excluded without prior agreement. Discounts do not stack unless confirmed in writing. Eligibility can change with supplier costs or operations. Benefits cannot be exchanged for cash, refunded or transferred without agreement."
+          "The 10% discount applies only to eligible base hosting fees on the approved Partner account. FREE-group plans, ICS products, backup retrieval, free OpenClaw Beta, separate setup, recovery, emergency handling, resource surcharges, custom services and other additional charges are excluded without prior agreement. Discounts do not stack unless confirmed in writing. Eligibility can change with supplier costs or operations. Benefits cannot be exchanged for cash, refunded or transferred without agreement."
         ]
       },
       {
@@ -462,7 +465,8 @@
       {
         "title": "16. Branding and communications",
         "paragraphs": [
-          "Use STA Cloud branding and service information accurately and within confirmed permission. Do not imply legal representation, publish misleading claims or promise unapproved prices, refunds or uptime. Correct inaccurate public information when notified."
+          "Use STA Cloud branding and service information accurately and within confirmed permission. Do not imply legal representation, publish misleading claims or promise unapproved prices, refunds or uptime. Correct inaccurate public information when notified.",
+          "Logo or link placement is required only when both parties have agreed to that form of promotion."
         ]
       },
       {
@@ -474,12 +478,14 @@
       {
         "title": "18. Transfer and resale",
         "paragraphs": [
-          "Do not transfer partner benefits, accounts or services or resell as an official STA Cloud reseller without a separate approved agreement. You remain responsible for authorized users and their compliance."
+          "Do not transfer partner benefits, accounts or services or resell as an official STA Cloud reseller without a separate approved agreement. You remain responsible for authorized users and their compliance.",
+          "Do not lend the Partner account or use its discount to buy for others or resell services without a separate confirmed agreement."
         ]
       },
       {
         "title": "19. Suspension and termination",
         "paragraphs": [
+          "If eligibility lapses, STA Cloud gives notice and time to respond before deciding. Discount changes apply from the next cycle. Serious violations remain subject to the Terms of Service.",
           "STA Cloud may suspend or end cooperation for violations, abuse, misleading representation, reputational harm or operational needs. Benefits and priority support end with status; remaining paid-service rights are determined by the relevant service terms and confirmed agreements."
         ]
       },
@@ -492,6 +498,7 @@
       {
         "title": "21. Changes",
         "paragraphs": [
+          "Important changes are announced in advance through official channels. The 10% rate applies to the next new purchase or renewal after notice. Already paid cycles retain their original discount.",
           "Partner conditions may change with service and operational requirements. Continuing cooperation after changes means accepting the updated conditions. Separate confirmed written agreements remain applicable within their scope."
         ]
       },
