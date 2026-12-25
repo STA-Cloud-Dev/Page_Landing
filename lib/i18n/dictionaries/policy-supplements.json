@@ -54,12 +54,32 @@
         ]
       },
       {
+        "id": "free-slots",
+        "title": "Đăng ký và sử dụng slot FREE",
+        "bullets": [
+          "Slot có hạn. Lịch mở ngày 1 và 15 hằng tháng không bảo đảm còn chỗ khi bạn đăng ký. Mỗi người vẫn phải tuân thủ quy định tài khoản và giới hạn của từng gói.",
+          "Không dùng bot, script hoặc công cụ tự động để tranh slot. Không tạo hoạt động giả trong Activity để giữ chỗ hoặc né quy định xóa server chưa sử dụng.",
+          "Không mua bán, trao đổi hoặc cho thuê lại server FREE.",
+          "STA Cloud có thể thu hồi server sau khi xác minh vi phạm. Chủ tài khoản có thể yêu cầu đối chiếu qua ticket theo mục Khóa dịch vụ và khiếu nại."
+        ]
+      },
+      {
         "id": "ai-mcp-terms",
         "title": "Sử dụng AI / MCP",
         "bullets": [
           "Khách chủ động tạo kết nối, chọn AI Client, quyền, thư mục và thời hạn token; thao tác MCP chịu cùng quy định sử dụng và giới hạn tài nguyên của server.",
           "Khách cần kiểm tra và duyệt thay đổi trước khi cho AI ghi file. Ứng dụng tự tải lại mã có thể áp dụng thay đổi ngay. MCP không có SSH, shell, chỉnh Startup, điều khiển nguồn hoặc xóa server.",
           "Lỗi do AI hoặc ứng dụng khách sửa sai không mặc nhiên được hoàn Credit. Sự cố thuộc trách nhiệm STA Cloud vẫn được xét theo chính sách hoàn Credit và SLA đã công bố."
+        ]
+      },
+      {
+        "id": "reinstallation",
+        "title": "Đổi Egg và cài đặt lại server",
+        "bullets": [
+          "Dừng server, tải bản sao dữ liệu cần giữ và kiểm tra bản sao trước khi đổi Egg hoặc cài đặt lại. Ghi lại các biến Startup cần dùng.",
+          "Đổi Egg sẽ đặt lại biến Startup theo mặc định của Egg mới. Dữ liệu cũ có thể không tương thích. Thao tác đổi Egg không tự chạy trình cài đặt.",
+          "Trình cài đặt có thể ghi đè hoặc xóa file. Chỉ xác nhận Install hoặc Reinstall sau khi kiểm tra đúng server, Egg và dữ liệu đã sao lưu.",
+          "Thao tác nhầm của khách hàng không tự tạo quyền hoàn Credit. Sự cố thuộc trách nhiệm STA Cloud và yêu cầu đủ điều kiện vẫn được xem xét theo chính sách Hoàn Credit và SLA."
         ]
       },
       {
@@ -81,6 +101,26 @@
           "Giá mới, ưu đãi, thuế và phí bổ sung áp dụng theo thông tin xác nhận cho giao dịch; không tự hiểu ưu đãi được cộng dồn hoặc giá cũ được giữ vĩnh viễn. Chính sách refund 3 giờ và các điều kiện hoàn Credit nằm trong cùng văn bản này. Sản phẩm Oracle của ICS có bảng giá, VAT và thanh toán riêng tại ICS.",
           "Phí lấy backup FREE và cách làm tròn được công bố tại /security/#backup-restore. Khách cần đồng ý tổng phí qua ticket trước khi thực hiện."
         ]
+      },
+      {
+        "id": "plan-changes",
+        "title": "Nâng cấp và hạ gói",
+        "bullets": [
+          "Khi Portal cho phép nâng gói, hãy kiểm tra tài nguyên mới, Credit chênh lệch, giá gia hạn và ngày hết hạn trên báo giá trước khi xác nhận.",
+          "Phí nâng gói trên Portal bằng chênh lệch giá hai gói cho một chu kỳ nhân với số giây còn lại, chia cho tổng số giây của một chu kỳ và làm tròn lên Credit nguyên. Ngày hết hạn giữ nguyên. Giá gia hạn mới áp dụng từ kỳ tiếp theo.",
+          "Nếu giao dịch đang đồng bộ, không mua lại. Khi khôi phục gói cũ, Credit được hoàn sau khi hệ thống xác nhận đã khôi phục cấu hình.",
+          "Để hạ gói hoặc đổi cấu hình riêng, gửi ticket kèm gói mong muốn. Kiểm tra dung lượng đang dùng, số cổng, cơ sở dữ liệu và bản sao lưu so với giới hạn mới. Hai bên xác nhận khả năng chuyển, thời điểm áp dụng, hạn còn lại và Credit chênh lệch nếu có trước khi thực hiện."
+        ]
+      },
+      {
+        "id": "credit-promotions",
+        "title": "Credit khuyến mãi và mã giảm giá",
+        "bullets": [
+          "Mã tặng Credit cộng số dư theo chương trình. Mã giảm giá chỉ giảm giao dịch được áp dụng. Kiểm tra thời hạn, số lượt, gói đủ điều kiện và phạm vi mua mới hoặc gia hạn trước khi xác nhận.",
+          "Mã dùng cho một lần gia hạn không làm giảm giá các kỳ sau. Ưu đãi Partner không cộng dồn với mã khác trừ khi STA Cloud xác nhận bằng văn bản.",
+          "Khi đủ điều kiện hoàn, số Credit được tính theo khoản thực trả sau giảm giá. Việc cấp lại mã hoặc hoàn Credit khuyến mãi tùy điều kiện của chương trình.",
+          "Không tạo nhiều tài khoản hoặc khai thác lỗi để nhận ưu đãi vượt giới hạn. Nếu số dư hoặc mức giảm sai, gửi mã giao dịch qua ticket để đối soát."
+        ]
       }
     ],
     "sla": [
@@ -92,6 +132,16 @@
           "Hỗ trợ bao gồm kiểm tra cấp phát, truy cập Portal, tài nguyên được cấp, sự cố hạ tầng thuộc phạm vi STA Cloud và hướng dẫn sử dụng cơ bản. Viết/sửa code ứng dụng, plugin, mod, quản trị nội dung, chuyển dữ liệu hoặc cấu hình chuyên sâu chỉ được thực hiện khi có thỏa thuận phù hợp. Khách vẫn chịu trách nhiệm với phần mềm và dữ liệu của mình.",
           "Khách có thể gửi yêu cầu bất cứ lúc nào; phản hồi phụ thuộc đội ngũ đang online, mức độ sự cố và thông tin cung cấp. Đây không phải cam kết nhân sự trực 24/7. Mốc 24–48 giờ làm việc của hồ sơ refund và mục tiêu phản hồi Partner áp dụng theo chính sách tương ứng; không phải thời hạn sửa xong mọi sự cố.",
           "Ticket cần có mã dịch vụ, thời điểm/múi giờ, lỗi quan sát được, các bước tái hiện và log đã che bí mật. Sự cố upstream hoặc sản phẩm ICS cần phối hợp bên cung cấp, không thể cam kết thời gian khắc phục thay họ."
+        ]
+      },
+      {
+        "id": "server-migration",
+        "title": "Chuyển server giữa các Node",
+        "bullets": [
+          "Khi cần chuyển Node, STA Cloud thông báo qua kênh chính thức về thời gian dự kiến, phạm vi ảnh hưởng và khả năng gián đoạn khi có thể. Trường hợp khẩn cấp áp dụng quy định bảo trì khẩn cấp.",
+          "Trước khi chuyển, khách cần sao lưu dữ liệu quan trọng và phối hợp tạm dừng ghi dữ liệu theo hướng dẫn để hạn chế mất thay đổi trong lúc sao chép.",
+          "IP và cổng có thể thay đổi. Sau khi chuyển, kiểm tra file, cơ sở dữ liệu và kết nối. Cập nhật DNS, proxy hoặc cấu hình ứng dụng nếu địa chỉ thay đổi.",
+          "Nếu gián đoạn kéo dài hoặc thiếu dữ liệu, gửi ticket kèm mã server và thời điểm xảy ra. Thời gian ngừng dịch vụ được xét theo tiêu chí và loại trừ của SLA hiện hành."
         ]
       }
     ],
@@ -118,6 +168,16 @@
           "Khi nghi lộ token: tạm dừng, đổi hoặc thu hồi kết nối, cập nhật client và kiểm tra hoạt động liên quan. Thu hồi không hoàn tác file đã sửa.",
           "Nhật ký hoạt động MCP ghi thông tin thao tác cần thiết, không ghi token hoặc nội dung file/Console trong nhật ký này. Log ứng dụng riêng vẫn có thể chứa dữ liệu do ứng dụng xuất ra.",
           "Kiểm tra path/SHA256 không thay thế backup hoặc khóa nguyên tử với SFTP. Tránh để AI, SFTP và ứng dụng cùng sửa một file."
+        ]
+      },
+      {
+        "id": "account-sharing",
+        "title": "Chia sẻ quyền quản trị và Subuser",
+        "bullets": [
+          "Nên mời từng cộng tác viên bằng Subuser và chỉ cấp quyền cần thiết. Giữ riêng mật khẩu, mã 2FA và token của tài khoản chính.",
+          "Chủ server chịu trách nhiệm quản lý quyền đã cấp, kiểm tra hoạt động và thu hồi quyền khi cộng tác viên ngừng làm việc.",
+          "Thao tác của Subuser trong phạm vi được cấp không tự tạo quyền hoàn Credit. Nếu nghi ngờ truy cập trái phép, thu hồi quyền liên quan và báo qua ticket.",
+          "Quyền truy cập server không đủ để chứng minh quyền sở hữu. Khi có tranh chấp, STA Cloud đối chiếu thông tin tài khoản, giao dịch và lịch sử cấp quyền qua kênh hỗ trợ chính thức."
         ]
       }
     ],
@@ -199,12 +259,32 @@
         ]
       },
       {
+        "id": "free-slots",
+        "title": "FREE slot registration and use",
+        "bullets": [
+          "Slots are limited. The openings on the 1st and 15th of each month do not guarantee availability. Account rules and individual plan limits still apply.",
+          "Do not use bots, scripts or automation to claim slots. Do not fabricate Activity events to reserve capacity or evade deletion of unused servers.",
+          "Do not buy, sell, trade or sublet FREE servers between users.",
+          "STA Cloud may reclaim a server after verifying a violation. The account owner can request a ticket review under Suspension & Appeal."
+        ]
+      },
+      {
         "id": "ai-mcp-terms",
         "title": "AI / MCP use",
         "bullets": [
           "Customers choose their AI client, connection permissions, directory and token lifetime. MCP operations follow the same service rules and resource limits.",
           "Review and approve changes before AI writes files. Hot-reloading apps may apply changes immediately. MCP has no SSH, shell, Startup, power or server-deletion tools.",
           "AI/client mistakes do not automatically qualify for Credit refunds. STA Cloud-attributable incidents remain reviewable under the published refund and SLA policies."
+        ]
+      },
+      {
+        "id": "reinstallation",
+        "title": "Egg changes and server reinstallation",
+        "bullets": [
+          "Stop the server, download and check a backup of the data you need, and record your Startup settings before changing the Egg or reinstalling.",
+          "Changing the Egg resets Startup variables to the new defaults. Existing data may be incompatible. Changing the Egg does not automatically run the installer.",
+          "The installer may overwrite or delete files. Confirm Install or Reinstall only after checking the server, Egg and backed-up data.",
+          "Customer mistakes do not automatically qualify for a Credit refund. Incidents attributable to STA Cloud and eligible claims remain subject to the Credit refund policy and SLA."
         ]
       },
       {
@@ -226,6 +306,26 @@
           "Updated prices, discounts, taxes and additional fees follow the confirmed transaction terms. Do not assume discounts stack or historic prices remain fixed forever. The 3-hour Credit refund window and refund conditions appear in this same document. ICS Oracle products have separate ICS prices, VAT and payment arrangements.",
           "FREE backup retrieval charges and whole-GB rounding are defined at /en/security/#backup-restore. Customer approval of the total ticket quote is required before proceeding."
         ]
+      },
+      {
+        "id": "plan-changes",
+        "title": "Upgrades and downgrades",
+        "bullets": [
+          "When an upgrade is available in the Portal, review the new resources, Credit charge, renewal price and expiry date before confirming.",
+          "The Portal multiplies the difference in cycle prices by the remaining seconds, divides by the seconds in one cycle and rounds up to a whole Credit. The expiry date stays the same. The new renewal price applies from the next cycle.",
+          "Do not repeat a pending upgrade. If the upgrade is rolled back, Credit is returned after the system confirms restoration of the previous configuration.",
+          "For a downgrade or a custom change, open a ticket with the desired plan. Compare current storage, ports, databases and backups with the new limits. Confirm feasibility, timing, remaining term and any Credit adjustment before proceeding."
+        ]
+      },
+      {
+        "id": "credit-promotions",
+        "title": "Promotional Credit and vouchers",
+        "bullets": [
+          "A Credit gift adds balance under the promotion terms. A discount voucher reduces the eligible transaction. Check expiry, usage limits, eligible plans and purchase or renewal restrictions before confirming.",
+          "A renewal voucher does not reduce later renewal prices. Partner discounts cannot be combined with other codes unless STA Cloud confirms this in writing.",
+          "Eligible refunds are based on Credit actually paid after discounts. Voucher reissue and restoration of promotional Credit depend on the promotion terms.",
+          "Do not use multiple accounts or exploit errors to exceed promotion limits. If a balance or discount is incorrect, submit the transaction reference in a ticket for review."
+        ]
       }
     ],
     "sla": [
@@ -237,6 +337,16 @@
           "Support covers provisioning checks, Portal access, allocated resources, STA Cloud infrastructure incidents and basic usage guidance. Application coding, plugins, mods, content administration, migrations and advanced configuration require a suitable separate agreement. Customers remain responsible for their software and data.",
           "Requests may be submitted at any time. Responses depend on team availability, severity and sufficient information; staffing is not guaranteed 24/7. Refund review periods of 24–48 business hours and partner initial-response targets follow their respective policies and are not guaranteed resolution times for every incident.",
           "Provide the service ID, time/timezone, observed error, reproduction steps and sanitized logs. Upstream incidents and ICS products require provider coordination; STA Cloud cannot promise another provider’s repair time."
+        ]
+      },
+      {
+        "id": "server-migration",
+        "title": "Server migration between nodes",
+        "bullets": [
+          "When possible, STA Cloud announces the planned migration window, affected services and possible interruptions through official channels. Emergency maintenance rules apply to urgent moves.",
+          "Before migration, back up important data and follow instructions to pause writes so that changes made during copying are less likely to be lost.",
+          "IP addresses and ports may change. After migration, check files, databases and connectivity. Update DNS, proxies or application settings if the address changes.",
+          "Report extended downtime or missing data in a ticket with the server ID and time. Downtime is assessed under the existing SLA criteria and exclusions."
         ]
       }
     ],
@@ -263,6 +373,16 @@
           "If a token may be exposed, pause, rotate or revoke it, update the client and review related activity. Revocation does not undo file changes.",
           "MCP activity records contain necessary operation metadata, not tokens or file/Console contents. Separate application logs may still contain application-generated data.",
           "Path/SHA256 checks do not replace backups or provide atomic locking against SFTP. Avoid simultaneous edits by AI, SFTP and the application."
+        ]
+      },
+      {
+        "id": "account-sharing",
+        "title": "Account sharing and subusers",
+        "bullets": [
+          "Invite each collaborator as a subuser and grant only the permissions needed. Keep the main account password, two-factor codes and tokens private.",
+          "The server owner is responsible for managing permissions, reviewing activity and revoking access when collaboration ends.",
+          "Actions within a subuser’s granted permissions do not automatically qualify for a Credit refund. Revoke the relevant permissions and report suspected unauthorized access through a ticket.",
+          "Access alone does not establish ownership. For disputes, STA Cloud reviews account information, transaction records and permission history through official support channels."
         ]
       }
     ],

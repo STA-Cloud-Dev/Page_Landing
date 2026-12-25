@@ -15,9 +15,9 @@ export type LegalSection = {
   subsections?: LegalSubsection[];
 };
 
-export const termsLastUpdated = '20/12/2026';
+export const termsLastUpdated = '26/12/2026';
 export const legalLastUpdated = '20/12/2026';
-export const slaLastUpdated = '24/11/2026';
+export const slaLastUpdated = '26/12/2026';
 export const partnerLastUpdated = '20/12/2026';
 
 export const termsSections: LegalSection[] = [

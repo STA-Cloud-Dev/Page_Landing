@@ -3,8 +3,8 @@ import { freePolicyBullets } from '@/components/shared/free-plans';
 import type { LegalSection } from './legal-content';
 
 export const policyUpdated = '17/11/2026';
-export const securityUpdated = '20/12/2026';
-export const refundUpdated = '20/12/2026';
+export const securityUpdated = '26/12/2026';
+export const refundUpdated = '26/12/2026';
 
 export const refundSections: LegalSection[] = [
   { title: 'Chính sách riêng cho nhóm FREE', bullets: [...freePolicyBullets.slice(0, 4), 'Hoàn Credit không bao gồm khôi phục dữ liệu. Quyền lợi backup và phí lấy bản sao FREE còn tồn tại xem /security/.', freePolicyBullets[6]] },
@@ -33,7 +33,7 @@ export const refundSections: LegalSection[] = [
     'OpenClaw Beta và dịch vụ có giá thực trả 0 không có khoản thanh toán để hoàn. Nhóm FREE có thanh toán Credit áp dụng chính sách hoàn 100% riêng ở trên.',
     'Sự cố do cấu hình, phần mềm, plugin, script, thao tác xóa dữ liệu hoặc lộ thông tin đăng nhập thuộc phía khách hàng.',
     'Tên miền đã đăng ký, IP riêng đã kích hoạt, lưu lượng Shield đã tiêu thụ và các khoản thiết lập đặc biệt không thu hồi được.',
-    'Gói Partner đã hưởng ưu đãi trên 20% không thuộc chính sách hủy hoàn Credit theo nhu cầu; sự cố đủ điều kiện vẫn được xét theo SLA và thỏa thuận riêng.',
+    'Mức giảm Partner tiêu chuẩn 10% không thuộc ngoại lệ này. Gói Partner được giảm trên 20% theo thỏa thuận riêng không thuộc chính sách hủy hoàn Credit theo nhu cầu; sự cố đủ điều kiện vẫn được xét theo SLA và thỏa thuận riêng.',
   ] },
   { title: '5. Gửi và xử lý yêu cầu', paragraphs: [
     'Tạo Ticket Discord chính thức hoặc gửi email stacloud.dev@gmail.com, kèm ID tài khoản Portal, mã giao dịch, tên gói, thời điểm mua và kích hoạt, thời điểm gửi yêu cầu, lý do và log/ảnh lỗi đã che mật khẩu, khóa API hoặc dữ liệu riêng tư.',

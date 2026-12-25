@@ -12,6 +12,8 @@ const documents = [
     enDescription:
       "Service responsibilities, resource and network limits, abuse response and review of restrictions.",
     topics: [
+      ["reinstallation", "Đổi Egg và cài đặt lại server", "Egg changes and server reinstallation"],
+      ["free-slots", "Đăng ký và sử dụng slot FREE", "FREE slot registration and use"],
       ["fair-use", "Fair Use · CPU / RAM / I/O / Network"],
       ["abuse", "Abuse Policy"],
       ["suspension-appeal", "Suspension & Appeal"],
@@ -39,7 +41,9 @@ const documents = [
       "Mục tiêu uptime 99% cho dịch vụ trả phí đủ điều kiện, bồi hoàn và phạm vi hỗ trợ.",
     enDescription:
       "99% monthly uptime target for eligible paid services, service credits and support scope.",
-    topics: [["support", "Support Policy"]],
+    topics: [
+      ["server-migration", "Chuyển server giữa các Node", "Server migration between nodes"],
+      ["support", "Support Policy"]],
   },
   {
     path: "refund",
@@ -49,7 +53,10 @@ const documents = [
       "Thanh toán, quy đổi Credit và hoàn gói mua trong 3 giờ đầu; nhóm FREE áp dụng điều kiện xóa/hoàn riêng.",
     enDescription:
       "Payments, Credit conversion and 3-hour paid-plan refunds; FREE servers have separate deletion/refund conditions.",
-    topics: [["billing", "Billing Policy"]],
+    topics: [
+      ["plan-changes", "Nâng cấp và hạ gói", "Upgrades and downgrades"],
+      ["credit-promotions", "Credit khuyến mãi và mã giảm giá", "Promotional Credit and vouchers"],
+      ["billing", "Billing Policy"]],
   },
   {
     path: "security",
@@ -59,7 +66,9 @@ const documents = [
       "Cách ly, truy cập hỗ trợ, trách nhiệm bảo mật và điều kiện nhận backup hoặc khôi phục.",
     enDescription:
       "Isolation, support access, customer security and conditions for obtaining backups or restoration.",
-    topics: [["backup-restore", "Backup & Restore Policy"], ["ai-mcp-security", "Bảo mật AI / MCP", "AI / MCP security"]],
+    topics: [
+      ["account-sharing", "Chia sẻ quyền quản trị và Subuser", "Account sharing and subusers"],
+      ["backup-restore", "Backup & Restore Policy"], ["ai-mcp-security", "Bảo mật AI / MCP", "AI / MCP security"]],
   },
   {
     path: "cookies",
@@ -100,7 +109,7 @@ export function PolicyCenter({ locale = "vi" }: { locale?: Locale }) {
     name: title,
     url: `${siteUrl}${en ? "/en" : ""}/policies/`,
     inLanguage: locale,
-    dateModified: "2026-12-20",
+    dateModified: "2026-12-26",
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: documents.length,
@@ -132,7 +141,7 @@ export function PolicyCenter({ locale = "vi" }: { locale?: Locale }) {
               : "7 văn bản tại một nơi để hiểu rõ dịch vụ, thanh toán, dữ liệu và hỗ trợ. Chọn chính sách hoặc đi thẳng đến nội dung bạn cần bên dưới."}
           </p>
           <p className="text-sm">
-            {en ? "Reviewed: 20 December 2026" : "Rà soát nội dung: 20/12/2026"}
+            {en ? "Reviewed: 26 December 2026" : "Rà soát nội dung: 26/12/2026"}
           </p>
           <ContactLinks />
         </header>
