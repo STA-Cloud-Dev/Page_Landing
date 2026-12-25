@@ -367,7 +367,7 @@ export function EnglishPage({ page }: { page: PublicPage }) {
         eyebrow="STA Cloud policies"
         title={data.title}
         intro={data.intro}
-        lastUpdated={["terms", "refund", "security", "sla"].includes(page) ? "26/12/2026" : page === "cookies" ? "17/11/2026" : "20/12/2026"}
+        lastUpdated="26/12/2026"
         sections={[...data.sections, ...(page in supplements.en ? supplements.en[page as keyof typeof supplements.en] : [])]}
       />
     );

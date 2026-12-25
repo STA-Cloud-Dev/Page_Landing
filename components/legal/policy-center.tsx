@@ -17,7 +17,8 @@ const documents = [
       ["fair-use", "Fair Use · CPU / RAM / I/O / Network"],
       ["abuse", "Abuse Policy"],
       ["suspension-appeal", "Suspension & Appeal"],
-      ["network-policy", "Network Policy"],
+      ["network-policy", "IP, cổng và băng thông", "IP addresses, ports and bandwidth"],
+      ["tunnel-access", "Tunnel, Proxy, VPN và Remote Access", "Tunnels, proxies, VPNs and remote access"],
       ["renewal-expiration", "Renewal & Expiration"],
       ["free-registration", "Lịch mở slot FREE", "FREE registration schedule"],
       ["ai-mcp-terms", "Sử dụng AI / MCP", "AI / MCP use"],
@@ -31,7 +32,7 @@ const documents = [
       "Thu thập và sử dụng thông tin; quyền yêu cầu truy cập, chỉnh sửa, xóa và thời hạn lưu dữ liệu.",
     enDescription:
       "Collection and use of information, access/correction/deletion requests and retention of personal and operational records.",
-    topics: [["data-retention", "Data Retention Policy"], ["ai-mcp-data", "Dữ liệu AI / MCP", "AI / MCP data"]],
+    topics: [["mcp-logs", "Nhật ký MCP", "MCP activity records"], ["data-retention", "Data Retention Policy"], ["ai-mcp-data", "Dữ liệu AI / MCP", "AI / MCP data"]],
   },
   {
     path: "sla",
@@ -43,7 +44,7 @@ const documents = [
       "99% monthly uptime target for eligible paid services, service credits and support scope.",
     topics: [
       ["server-migration", "Chuyển server giữa các Node", "Server migration between nodes"],
-      ["support", "Support Policy"]],
+      ["sla-credit", "Cách tính bồi hoàn", "Service credits"], ["support", "Support Policy"]],
   },
   {
     path: "refund",
@@ -79,6 +80,7 @@ const documents = [
     enDescription:
       "Session cookies, security verification, interface preferences and browser storage controls.",
     topics: [
+      ["browser-storage", "Bộ nhớ trình duyệt", "Browser storage"],
       ["muc-2", "Cookie thiết yếu và an ninh", "Essential & security cookies"],
       ["muc-3", "Tùy chọn giao diện và phân tích", "Preferences & analytics"],
       ["muc-4", "Kiểm soát và xóa dữ liệu trình duyệt", "Browser data controls"],
@@ -95,7 +97,7 @@ const documents = [
     topics: [
       ["muc-2", "Tư cách Partner", "Partner status"],
       ["muc-3", "Ưu đãi Partner", "Partner benefits"],
-      ["muc-4", "Phạm vi giảm giá 10%", "10% discount scope"],
+      ["partner-voucher", "Tài khoản và voucher 10%", "Account and 10% voucher"],
       ["muc-13", "Dữ liệu và backup", "Data & backups"],
     ],
   },

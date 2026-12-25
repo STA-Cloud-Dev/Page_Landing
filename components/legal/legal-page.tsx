@@ -86,6 +86,15 @@ export function LegalPage({
                     )}
                   </section>
                 ))}
+                {s.examples && (
+                  <table className="policy-examples">
+                    <caption>{s.examples.caption}</caption>
+                    <thead><tr>{s.examples.headers.map(label => <th key={label} scope="col">{label}</th>)}</tr></thead>
+                    <tbody>{s.examples.rows.map(([action, status]) => (
+                      <tr key={action}><th scope="row">{action}</th><td>{status}</td></tr>
+                    ))}</tbody>
+                  </table>
+                )}
               </article>
             ))}
           </div>

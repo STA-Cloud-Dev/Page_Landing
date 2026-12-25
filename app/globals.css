@@ -1581,3 +1581,10 @@ body {
   .docs-sidebar { position:static;align-self:start;max-height:none;overflow:visible; }
   .docs-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
 }
+
+.policy-examples { width:100%; table-layout:fixed; margin-top:1.5rem; text-align:left; font-size:.9rem; line-height:1.65; }
+.policy-examples caption { text-align:left; color:white; font-weight:700; padding-bottom:.75rem; }
+.policy-examples th,.policy-examples td { padding:.75rem clamp(.35rem,1vw,.9rem); vertical-align:top; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+.policy-examples thead { background:rgba(34,211,238,.09); color:#a5f3fc; }
+.policy-examples thead th:first-child { width:54%; }
+.policy-examples tbody th { font-weight:500; }

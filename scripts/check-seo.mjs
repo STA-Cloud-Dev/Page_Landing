@@ -277,12 +277,12 @@ for (const prefix of ['', 'en/']) {
  const hub=read(`${prefix}policies/index.html`);
  const policySchema=[...hub.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map(m=>JSON.parse(m[1])).find(n=>n['@type']==='CollectionPage');
  assert.equal(policySchema?.mainEntity?.numberOfItems,7,'Policy hub must contain exactly seven documents');
- for(const [page,anchors]of Object.entries({terms:['fair-use','abuse','suspension-appeal','network-policy','renewal-expiration'],refund:['billing'],sla:['support'],security:['backup-restore'],privacy:['data-retention']})){
+ for(const [page,anchors]of Object.entries({terms:['fair-use','abuse','suspension-appeal','network-policy','tunnel-access','renewal-expiration'],refund:['billing'],sla:['support','sla-credit'],security:['backup-restore'],privacy:['data-retention','mcp-logs'],cookies:['browser-storage'],partner:['partner-voucher']})){
   const html=read(`${prefix}${page}/index.html`);
   for(const anchor of anchors){assert.ok(html.includes(`id="${anchor}"`),`Missing policy anchor ${prefix}${page}#${anchor}`);assert.ok(hub.includes(`/${prefix}${page}/#${anchor}`),`Missing policy discovery link ${anchor}`);}
  }
 }
-console.log('Policy checks passed: seven documents per language and all nine policy topics linked.');
+console.log('Policy checks passed: seven documents per language and all required policy topics linked.');
 
 const minimalSitemap = read('sitemap-pages.xml');
 assert.ok(!minimalSitemap.includes(String.fromCharCode(92) + 'n'), 'XML must contain real line breaks');
@@ -377,3 +377,14 @@ for (const prefix of ['', 'en/']) {
   for (const fact of prefix ? ['0.5 GB costs $0.20', '1.2 GB costs $0.40'] : ['0,5 GB tính 1 GB = 5.000 Credit', '1,2 GB tính 2 GB = 10.000 Credit']) assert.ok(security.includes(fact), `Whole-GB fee example missing ${fact}`);
 }
 console.log('FREE schedule, whole-GB fees and MCP policy checks passed in both languages.');
+
+for (const prefix of ['', 'en/']) {
+  const rules = read(prefix + 'terms/index.html').split('id="tunnel-access"')[1].split('</article>')[0];
+  assert.equal((rules.match(/<h3>/g) || []).length, 4);
+  assert.equal((rules.match(/<tbody>.*?<\/tbody>/s)?.[0].match(/<tr>/g) || []).length, 10);
+  for (const term of ['SSH', 'TCP/UDP', 'STAShield', 'Cloudflare Tunnel', 'DDoS', 'playit.gg']) assert.ok(rules.includes(term));
+  const security = read(prefix + 'security/index.html').split('</article>').filter(block => block.includes(prefix ? '$0.20/GB' : '5.000 Credit/GB'));
+  assert.equal(security.filter(block => block.includes('<article')).length, 1, 'Keep one backup fee section');
+  const partner = read(prefix + 'partner/index.html').split('id="partner-voucher"')[1].split('</article>')[0];
+  for (const term of ['10%', 'ticket', 'voucher']) assert.ok(partner.includes(term));
+}

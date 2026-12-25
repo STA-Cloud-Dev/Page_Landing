@@ -17,7 +17,8 @@
         "paragraphs": [
           "Gửi báo cáo qua ticket Discord chính thức hoặc stacloud.dev@gmail.com, kèm IP/domain hoặc mã dịch vụ liên quan, thời điểm và múi giờ, mô tả tác động cùng log hoặc bằng chứng cần thiết đã che bí mật. Không đăng công khai mật khẩu, token hoặc dữ liệu cá nhân.",
           "STA Cloud đối chiếu dữ liệu kỹ thuật và có thể yêu cầu thông tin bổ sung hoặc liên hệ chủ dịch vụ để xử lý. Không tự động coi mọi cảnh báo tài nguyên là tấn công hay mọi báo cáo là bằng chứng đã xác minh.",
-          "Trường hợp mã độc, DDoS, botnet, phishing, truy cập trái phép hoặc nguy cơ gây hại nghiêm trọng có thể bị giới hạn hoặc cô lập trước khi thông báo. Các trường hợp khác được yêu cầu khắc phục theo thông báo cụ thể. Có thể gỡ nội dung, hạn chế kết nối, khóa dịch vụ hoặc chấm dứt khi vi phạm được xác nhận."
+          "Trường hợp mã độc, DDoS, botnet, phishing, truy cập trái phép hoặc nguy cơ gây hại nghiêm trọng có thể bị giới hạn hoặc cô lập trước khi thông báo. Các trường hợp khác được yêu cầu khắc phục theo thông báo cụ thể. Có thể gỡ nội dung, hạn chế kết nối, khóa dịch vụ hoặc chấm dứt khi vi phạm được xác nhận.",
+          "Khi phát hiện lưu lượng bất thường, STA Cloud kiểm tra hướng lưu lượng và dữ liệu liên quan để phân biệt server bị tấn công với server phát tán hoặc chuyển tiếp tấn công. Việc bị DDoS không tự chứng minh khách vi phạm."
         ]
       },
       {
@@ -31,12 +32,103 @@
       },
       {
         "id": "network-policy",
-        "title": "Network Policy — IP, port, proxy và băng thông",
+        "title": "IP, cổng và băng thông",
         "paragraphs": [
           "IP công cộng, IP riêng/dùng chung, NAT và số port được cấp theo từng gói. Không mặc nhiên có IP riêng, mọi port hoặc quyền cấu hình mạng trên host. Chỉ sử dụng IP và port được cấp; không giả mạo địa chỉ, chiếm port hoặc can thiệp lưu lượng của dịch vụ khác.",
-          "Không chạy open proxy, VPN/proxy công cộng hoặc dịch vụ chuyển tiếp nếu gói và đội ngũ chưa xác nhận cho phép; các hạn chế nghiêm ngặt hơn của gói miễn phí vẫn áp dụng. Không spam, tấn công mạng, quét trái phép hoặc phát tán nội dung độc hại.",
           "Tốc độ cổng mạng, băng thông thực tế, lưu lượng, tuyến quốc tế và Anti-DDoS phụ thuộc dịch vụ, region và upstream. Ping trên sơ đồ là mô phỏng. Việc thay IP/port/location có thể cần thiết khi bảo trì hoặc xử lý sự cố; khả năng giữ địa chỉ cũ phải được xác nhận riêng. VPS/GPU của ICS theo điều kiện mạng do ICS xác nhận."
         ]
+      },
+      {
+        "id": "tunnel-access",
+        "title": "Quy định về Tunnel, Proxy, VPN và Remote Access",
+        "subsections": [
+          {
+            "title": "1. Các hành vi bị nghiêm cấm",
+            "bullets": [
+              "Tự ý cài đặt, triển khai hoặc vận hành TCP/UDP Tunnel, SSH Tunnel, Reverse Tunnel hoặc Port Forwarding.",
+              "Tự xây dựng VPN Server, HTTP Proxy, SOCKS4/5 Proxy, Open Proxy hoặc hệ thống chuyển tiếp lưu lượng khi chưa được cấp phép.",
+              "Tự triển khai SSH Server, Remote Desktop, RDP, VNC hoặc công cụ điều khiển từ xa khi chưa được cấp phép.",
+              "Dùng ngrok, Cloudflare Tunnel, FRP, Tailscale, ZeroTier, playit.gg hoặc công cụ tương tự để tạo kết nối trái phép.",
+              "Dùng server để che giấu nguồn truy cập, vượt giới hạn mạng, chia sẻ IP hoặc bán lại băng thông trái phép.",
+              "Dùng proxy, tunnel hoặc bất kỳ hình thức trung chuyển nào phục vụ DDoS, DoS, Flood, Botnet, Spam hoặc tấn công mạng. Cấm quét trái phép và phát tán mã độc."
+            ]
+          },
+          {
+            "title": "2. Các trường hợp được phép",
+            "bullets": [
+              "Các tính năng do STA Cloud trực tiếp triển khai, tích hợp và cấp phép.",
+              "SSH, RDP và VNC có sẵn trong Egg Linux theo cấu hình STA Cloud cấp.",
+              "Proxy Minecraft như Velocity, BungeeCord và STAShield theo đúng Egg được cấp và mục đích đã duyệt.",
+              "Tunnel, SSL Proxy hoặc Custom Domain do STA Cloud quản lý và cung cấp.",
+              "Trường hợp được STA Cloud chấp thuận riêng bằng văn bản hoặc qua ticket chính thức."
+            ]
+          },
+          {
+            "title": "3. Giới hạn quyền sử dụng",
+            "bullets": [
+              "Được cấp SSH, RDP hoặc Proxy không cho phép khách tự mở thêm dịch vụ tương tự.",
+              "Không dùng tính năng được cấp để tạo tunnel, proxy hoặc dịch vụ trung chuyển khác ngoài phạm vi cho phép.",
+              "Mọi hành vi lạm dụng hoặc tấn công mạng đều bị cấm, kể cả khi dịch vụ đã được cấp phép."
+            ]
+          },
+          {
+            "title": "4. Xử lý vi phạm",
+            "bullets": [
+              "STA Cloud có thể tạm ngưng hoặc cô lập server để kiểm tra khi phát hiện dấu hiệu vi phạm.",
+              "Vi phạm nghiêm trọng đã được xác minh có thể dẫn đến khóa vĩnh viễn và không hoàn Credit.",
+              "Khách có thể gửi ticket yêu cầu kiểm tra lại nếu cho rằng hệ thống nhận diện nhầm."
+            ]
+          }
+        ],
+        "examples": {
+          "caption": "Ví dụ áp dụng",
+          "headers": [
+            "Hành vi",
+            "Trạng thái"
+          ],
+          "rows": [
+            [
+              "Sử dụng SSH có sẵn của Egg Linux",
+              "✅ Cho phép"
+            ],
+            [
+              "Sử dụng RDP do STA Cloud cấp",
+              "✅ Cho phép"
+            ],
+            [
+              "Chạy Velocity đúng Egg được cấp",
+              "✅ Cho phép"
+            ],
+            [
+              "Chạy website, API, bot Discord đúng mục đích",
+              "✅ Cho phép"
+            ],
+            [
+              "Sử dụng Custom Domain do STA Cloud cấp",
+              "✅ Cho phép"
+            ],
+            [
+              "Tự cài Cloudflare Tunnel",
+              "❌ Cấm nếu chưa được phép"
+            ],
+            [
+              "Tự cài SSH Server trên Egg Python",
+              "❌ Cấm nếu chưa được phép"
+            ],
+            [
+              "Tự tạo SOCKS5, VPN, TCP/UDP Tunnel",
+              "❌ Cấm nếu chưa được phép"
+            ],
+            [
+              "Tạo proxy phục vụ DDoS",
+              "❌ Cấm tuyệt đối"
+            ],
+            [
+              "Server bị người khác DDoS",
+              "⚠️ Kiểm tra và bảo vệ hạ tầng"
+            ]
+          ]
+        }
       },
       {
         "id": "free-inactivity",
@@ -148,16 +240,16 @@
     "security": [
       {
         "id": "backup-restore",
-        "title": "Backup & Restore Policy — Bản sao lưu và khôi phục",
+        "title": "4. Sao lưu và khôi phục dữ liệu",
         "bullets": [
+          "Số bản sao lưu thủ công khách có thể tạo trên Panel tùy giới hạn từng gói, kể cả FREE. Giới hạn 0 chỉ có nghĩa khách không thể tự tạo bản sao bằng tính năng này.",
           "Server trả phí do STA Cloud trực tiếp cung cấp, ngoài nhóm FREE, được sao lưu dự phòng; lịch thường vào Thứ 3, Thứ 6 và Chủ nhật.",
           "Chủ tài khoản tạo ticket để yêu cầu bản sao và tải backup miễn phí sau xác minh quyền sở hữu.",
-          "FREE không bao gồm backup hoặc cam kết bảo toàn dữ liệu. Nếu còn bản sao có thể cung cấp, phí lấy dữ liệu backup là 5.000 Credit/GB; dung lượng và tổng phí được xác nhận qua ticket trước khi thực hiện.",
-          "Hoàn Credit không bao gồm khôi phục dữ liệu. Không cam kết có bản sao hoặc khôi phục dữ liệu đã xóa; khách hàng cần tự giữ bản sao độc lập.",
+          "Nhóm FREE không được cam kết sao lưu dự phòng. Nếu còn bản sao có thể bàn giao, phí lấy dữ liệu là 5.000 Credit/GB.",
+          "Dung lượng tính phí là file backup thực tế bàn giao sau nén; 1 GB = 1.000.000.000 byte, làm tròn lên mỗi GB bắt đầu. Phí = ceil(dung lượng byte / 1.000.000.000) × 5.000 Credit. Ví dụ 0,5 GB tính 1 GB = 5.000 Credit; 1,2 GB tính 2 GB = 10.000 Credit. Chỉ thu khi còn bản sao có thể cung cấp, sau khi khách đồng ý dung lượng và tổng phí qua ticket; không có bản sao thì không thu phí lấy backup.",
           "Số bản giữ lại và thời gian lưu phụ thuộc cấu hình gói/node được xác nhận; không có cam kết giữ mọi phiên bản hoặc lưu vô thời hạn. Bản sao có thể bị thay thế theo chu kỳ; dữ liệu mới phát sinh sau lần sao lưu gần nhất có thể không nằm trong bản đó.",
-          "Gửi ticket từ chủ tài khoản, nêu server, mốc dữ liệu mong muốn và mục đích nhận file hoặc restore. Nếu backup còn tồn tại khi yêu cầu, STA Cloud cung cấp bản sao còn có sau xác minh quyền sở hữu. Việc khôi phục vào server đang có dữ liệu cần xác nhận phạm vi ghi đè trước khi thực hiện.",
-          "Không bảo đảm backup luôn tồn tại, đầy đủ, không hỏng hoặc tương thích để restore; không cam kết khôi phục dữ liệu đã xóa. Khách hàng cần giữ bản sao độc lập và kiểm tra khả năng phục hồi. Yêu cầu nhận backup không dừng quy trình xóa server hết hạn hoặc tự tạo quyền lợi backup cho gói không có.",
-          "Dung lượng tính phí là file backup thực tế bàn giao sau nén; 1 GB = 1.000.000.000 byte, làm tròn lên mỗi GB bắt đầu. Phí = ceil(dung lượng byte / 1.000.000.000) × 5.000 Credit. Ví dụ 0,5 GB tính 1 GB = 5.000 Credit; 1,2 GB tính 2 GB = 10.000 Credit. Chỉ thu khi còn bản sao có thể cung cấp, sau khi khách đồng ý dung lượng và tổng phí qua ticket; không có bản sao thì không thu phí lấy backup."
+          "Chủ tài khoản ghi rõ server, mốc dữ liệu cần lấy và yêu cầu tải file hay khôi phục. Khi khôi phục trên server đang có dữ liệu, cần xác nhận phạm vi ghi đè trước.",
+          "Không bảo đảm backup luôn tồn tại, đầy đủ, không hỏng hoặc tương thích để restore; không cam kết khôi phục dữ liệu đã xóa. Khách hàng cần giữ bản sao độc lập và kiểm tra khả năng phục hồi. Yêu cầu nhận backup không dừng quy trình xóa server hết hạn hoặc tự tạo quyền lợi backup cho gói không có."
         ]
       },
       {
@@ -201,6 +293,26 @@
           "Không đưa mật khẩu, token, khóa riêng hoặc dữ liệu cá nhân không cần thiết vào prompt hoặc file cho AI đọc. Chỉ cấp phạm vi cần thiết.",
           "Thu hồi token ngăn yêu cầu MCP mới, không xóa dữ liệu đã gửi cho nhà cung cấp AI. Yêu cầu đã bắt đầu trước khi thu hồi có thể hoàn tất."
         ]
+      },
+      {
+        "id": "mcp-logs",
+        "title": "Nhật ký thao tác MCP",
+        "bullets": [
+          "Để kiểm tra quyền truy cập và đối chiếu sự cố, Panel ghi nhận kết nối gắn với tài khoản và server, IP, công cụ, đường dẫn file nếu có, thời gian và kết quả.",
+          "Khi hoàn tất thao tác, Panel giữ tối đa 100 bản ghi hoạt động gần nhất cho mỗi kết nối. Giới hạn này không áp dụng cho nhật ký quản trị hoặc ticket.",
+          "Nhật ký thao tác MCP không lưu token, nội dung file hay đầu ra Console. Nhà cung cấp AI xử lý nội dung đã nhận theo chính sách riêng."
+        ]
+      }
+    ],
+    "cookies": [
+      {
+        "id": "browser-storage",
+        "title": "Lưu trữ trong trình duyệt trên Portal",
+        "bullets": [
+          "localStorage lưu một số tùy chọn giao diện, trạng thái thông báo, hướng dẫn và danh sách bỏ qua trong chat cộng đồng.",
+          "sessionStorage có thể lưu tạm mã yêu cầu mua gói trong thẻ trình duyệt để đối chiếu khi gửi lại giao dịch.",
+          "Xóa riêng cookie có thể vẫn giữ dữ liệu trên. Để xóa cả hai loại bộ nhớ, chọn xóa dữ liệu trang web cho Portal trong cài đặt trình duyệt. Bạn có thể cần đăng nhập và đặt lại tùy chọn."
+        ]
       }
     ]
   },
@@ -222,7 +334,8 @@
         "paragraphs": [
           "Report through an official Discord ticket or stacloud.dev@gmail.com. Provide the relevant IP/domain or service ID, incident time and timezone, impact and necessary sanitized logs/evidence. Do not publish credentials, tokens or personal data.",
           "STA Cloud checks technical evidence and may request more information or contact the service owner. A resource warning is not automatically an attack, and a report alone does not establish a confirmed violation.",
-          "Malware, DDoS, botnets, phishing, unauthorized access or serious ongoing harm may require restrictions or isolation before notice. Other issues may receive a specific remediation request. Confirmed violations can result in content removal, network restrictions, suspension or termination."
+          "Malware, DDoS, botnets, phishing, unauthorized access or serious ongoing harm may require restrictions or isolation before notice. Other issues may receive a specific remediation request. Confirmed violations can result in content removal, network restrictions, suspension or termination.",
+          "STA Cloud reviews traffic direction and related evidence to distinguish a target from a server sending or relaying attacks. Being targeted by a DDoS attack alone does not establish a violation."
         ]
       },
       {
@@ -236,12 +349,103 @@
       },
       {
         "id": "network-policy",
-        "title": "Network Policy — IP addresses, ports, proxies and bandwidth",
+        "title": "IP addresses, ports and bandwidth",
         "paragraphs": [
           "Public, dedicated/shared IPs, NAT and port allocations follow the chosen plan. A service does not automatically include a dedicated IP, all ports or host network administration. Use only allocated addresses and ports; do not spoof addresses, occupy others’ ports or interfere with their traffic.",
-          "Do not run open proxies, public VPN/proxy or forwarding services without explicit plan/support approval. Stricter free-tier restrictions continue to apply. Spam, network attacks, unauthorized scanning and malicious content are prohibited.",
           "Port speed, actual bandwidth, traffic allowances, international routing and Anti-DDoS depend on the service, region and upstream. Map pings are simulated. IP/port/location changes may be needed for maintenance or incidents; retention of an old address must be confirmed separately. ICS Oracle products follow network conditions confirmed by ICS."
         ]
+      },
+      {
+        "id": "tunnel-access",
+        "title": "Tunnels, proxies, VPNs and remote access",
+        "subsections": [
+          {
+            "title": "1. Prohibited activities",
+            "bullets": [
+              "Setting up or operating TCP/UDP tunnels, SSH tunnels, reverse tunnels or port forwarding without authorization.",
+              "Running an unauthorized VPN server, HTTP proxy, SOCKS4/5 proxy, open proxy or traffic relay.",
+              "Deploying SSH servers, Remote Desktop, RDP, VNC or remote control tools without authorization.",
+              "Using ngrok, Cloudflare Tunnel, FRP, Tailscale, ZeroTier, playit.gg or similar tools to establish unauthorized connections.",
+              "Using a server to mask traffic sources, bypass network limits, share IPs or resell bandwidth without permission.",
+              "Using any proxy, tunnel or relay for DDoS, DoS, flooding, botnets, spam or other network attacks. Unauthorized scanning and malware distribution are prohibited."
+            ]
+          },
+          {
+            "title": "2. Permitted uses",
+            "bullets": [
+              "Features deployed, integrated and authorized by STA Cloud.",
+              "SSH, RDP and VNC provided in the Linux Egg as configured by STA Cloud.",
+              "Minecraft proxies such as Velocity, BungeeCord and STAShield within the assigned Egg and approved purpose.",
+              "Tunnels, SSL proxies and custom domains managed and supplied by STA Cloud.",
+              "Other uses expressly approved by STA Cloud in writing or through an official ticket."
+            ]
+          },
+          {
+            "title": "3. Scope of authorization",
+            "bullets": [
+              "Access to SSH, RDP or a proxy does not authorize additional services of the same kind.",
+              "Do not use an approved feature to create other tunnels, proxies or relays outside its scope.",
+              "Abuse and attacks are always prohibited, even on approved services."
+            ]
+          },
+          {
+            "title": "4. Enforcement and review",
+            "bullets": [
+              "STA Cloud may suspend or isolate a server to investigate suspected violations.",
+              "Verified serious violations may result in permanent suspension without a Credit refund.",
+              "Customers may open a ticket to request review of a suspected false positive."
+            ]
+          }
+        ],
+        "examples": {
+          "caption": "Examples",
+          "headers": [
+            "Activity",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Use SSH provided with the Linux Egg",
+              "✅ Allowed"
+            ],
+            [
+              "Use RDP supplied by STA Cloud",
+              "✅ Allowed"
+            ],
+            [
+              "Run Velocity in the assigned Egg",
+              "✅ Allowed"
+            ],
+            [
+              "Run websites, APIs or Discord bots as intended",
+              "✅ Allowed"
+            ],
+            [
+              "Use a custom domain provided by STA Cloud",
+              "✅ Allowed"
+            ],
+            [
+              "Install your own Cloudflare Tunnel",
+              "❌ Prohibited without approval"
+            ],
+            [
+              "Install an SSH server on a Python Egg",
+              "❌ Prohibited without approval"
+            ],
+            [
+              "Set up SOCKS5, a VPN or TCP/UDP tunnels",
+              "❌ Prohibited without approval"
+            ],
+            [
+              "Run a proxy for DDoS",
+              "❌ Always prohibited"
+            ],
+            [
+              "Your server is targeted by DDoS",
+              "⚠️ Investigate and protect infrastructure"
+            ]
+          ]
+        }
       },
       {
         "id": "free-inactivity",
@@ -352,20 +556,6 @@
     ],
     "security": [
       {
-        "id": "backup-restore",
-        "title": "Backup & Restore Policy — Copies and recovery",
-        "bullets": [
-          "Paid servers supplied directly by STA Cloud, outside the FREE group, include infrastructure backups, usually on Tuesday, Friday and Sunday.",
-          "The account owner may request a backup copy and free download through a ticket after ownership verification.",
-          "FREE does not include backups or guaranteed data preservation. If a usable copy remains, supplying backup data costs $0.20/GB (5,000 Credit/GB). Size and total cost are confirmed through a ticket before proceeding.",
-          "A Credit refund does not include data recovery. Backup availability and deleted-data recovery are not promised; keep independent copies.",
-          "Retained copy counts and storage periods depend on the confirmed plan/node configuration. Not every historical version is kept, and retention is not indefinite. New data after a backup may be absent from that copy.",
-          "The account owner must open a ticket identifying the server, desired recovery point and whether they need files or restoration. If a backup still exists at request time, STA Cloud supplies the remaining copy after ownership verification. Restoration over existing server data requires confirmation of the overwrite scope first.",
-          "Backup availability, completeness, integrity and restore compatibility are not guaranteed. Deleted-data recovery is not promised. Keep independent copies and test recovery. A backup request does not stop expiry deletion or create backup benefits for an ineligible plan.",
-          "Billing uses the compressed backup file actually supplied: 1 GB = 1,000,000,000 bytes, rounded up to each started GB. Fee = ceil(bytes / 1,000,000,000) × $0.20 (5,000 Credit). Thus 0.5 GB costs $0.20 and 1.2 GB costs $0.40. Charge only for an available copy after the customer approves size and total cost in the ticket; no available copy means no backup retrieval charge."
-        ]
-      },
-      {
         "id": "ai-mcp-security",
         "title": "AI / MCP connection security",
         "bullets": [
@@ -405,6 +595,26 @@
           "File and log content requested by a connected AI client may be sent to that AI provider. Review its independent data policy before connecting.",
           "Keep passwords, tokens, private keys and unnecessary personal data out of prompts and AI-readable files. Grant only the required scope.",
           "Revocation blocks new MCP requests but does not erase data already sent to an AI provider. Requests already started may finish."
+        ]
+      },
+      {
+        "id": "mcp-logs",
+        "title": "MCP activity records",
+        "bullets": [
+          "For access and incident reviews, the Panel records the connection linked to the account and server, IP, tool, file path when present, time and result.",
+          "After an operation finishes, the Panel retains up to 100 recent activity records per connection. This limit does not cover administrative logs or tickets.",
+          "MCP activity records exclude tokens, file contents and Console output. AI providers process content they receive under their own policies."
+        ]
+      }
+    ],
+    "cookies": [
+      {
+        "id": "browser-storage",
+        "title": "Portal browser storage",
+        "bullets": [
+          "localStorage stores selected interface preferences, announcement and onboarding states, and the community chat ignore list.",
+          "sessionStorage may temporarily hold a plan purchase request ID in the browser tab to match retries.",
+          "Clearing cookies alone may leave these records. Clear site data for the Portal in browser settings to remove both storage types. You may need to sign in and set preferences again."
         ]
       }
     ]

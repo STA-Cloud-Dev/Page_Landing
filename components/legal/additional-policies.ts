@@ -2,7 +2,7 @@ import supplements from '@/lib/i18n/dictionaries/policy-supplements.json';
 import { freePolicyBullets } from '@/components/shared/free-plans';
 import type { LegalSection } from './legal-content';
 
-export const policyUpdated = '17/11/2026';
+export const policyUpdated = '26/12/2026';
 export const securityUpdated = '26/12/2026';
 export const refundUpdated = '26/12/2026';
 
@@ -11,6 +11,8 @@ export const refundSections: LegalSection[] = [
   { title: '1. Nguyên tắc hoàn vào số dư Credit', bullets: [
     'Theo chính sách dịch vụ của STACloud, giao dịch đã hoàn tất không được hoàn bằng tiền mặt, chuyển khoản ngân hàng, ví điện tử hoặc cổng thanh toán bên ngoài. Ngoại lệ bắt buộc theo pháp luật áp dụng vẫn được thực hiện.',
     'Khoản hoàn trả hoặc bồi hoàn được chấp thuận được cộng vào số dư Credit của chính tài khoản Portal đã thanh toán tại portal.stacloud.eu.cc.',
+    'STA Cloud đối chiếu giao dịch mua hoặc gia hạn đủ điều kiện theo số Credit thực trả sau giảm giá. Hoàn tài nguyên của server Custom khác với hoàn Credit của server Plan.',
+    'Nếu chưa nhận khoản hoàn FREE, gửi mã giao dịch và chu kỳ bị ảnh hưởng qua ticket để đối soát.',
     'Credit hoàn dùng để mua mới, nâng cấp hoặc gia hạn dịch vụ, không hết hạn; không được rút thành tiền mặt, chuyển nhượng hay chuyển sang tài khoản khác.',
   ] },
   { title: '2. Điều kiện xem xét', bullets: [
@@ -26,10 +28,10 @@ export const refundSections: LegalSection[] = [
     'Credit hoàn = max(0, Credit thực trả − đơn giá ngày × số ngày đã sử dụng − phí thiết lập đặc biệt đã công bố và được chấp thuận trước). Đơn giá ngày = Credit thực trả / số ngày của chu kỳ gói đã mua.',
     'Thời gian sử dụng được tính từ kích hoạt đến thời điểm dừng dịch vụ được xác nhận, làm tròn lên ngày nguyên. Dịch vụ chưa kích hoạt do không thể cấp phát được hoàn toàn bộ Credit thực trả. Không khấu trừ ngày chờ cấp phát do lỗi STACloud.',
     'Công thức theo ngày chỉ dùng cho hồ sơ đủ điều kiện hoàn theo tỷ lệ; không tạo quyền hủy hoàn theo nhu cầu cá nhân sau mốc 3 giờ. Sự cố đủ điều kiện theo SLA và điều kiện hoàn riêng vẫn được xét riêng.',
-    'Không hoàn hai lần cho cùng phần phí hoặc cùng thiệt hại. Khoản service credit theo SLA được cộng vào số dư Portal sau xác minh: 10%, 25% hoặc 50% phí chu kỳ bị ảnh hưởng theo mức uptime được quy định tại /sla.',
+    'Không hoàn hai lần cho cùng phần phí hoặc cùng thiệt hại. Cách tính bồi hoàn theo phần phí đủ điều kiện trong tháng được quy định tại mục 6 của Cam kết SLA.',
   ] },
   { title: '4. Các trường hợp không thuộc diện hoàn', bullets: [
-    'Vi phạm quy định sử dụng: DDoS, mining, botnet, scan trái phép, mã độc, phishing, nội dung vi phạm pháp luật hoặc quyền hợp pháp của bên thứ ba.',
+    'Vi phạm đã xác minh như dùng máy chủ hoặc proxy để tấn công DDoS, mining, botnet, scan trái phép, mã độc, phishing, nội dung vi phạm pháp luật hoặc quyền hợp pháp của bên thứ ba.',
     'OpenClaw Beta và dịch vụ có giá thực trả 0 không có khoản thanh toán để hoàn. Nhóm FREE có thanh toán Credit áp dụng chính sách hoàn 100% riêng ở trên.',
     'Sự cố do cấu hình, phần mềm, plugin, script, thao tác xóa dữ liệu hoặc lộ thông tin đăng nhập thuộc phía khách hàng.',
     'Tên miền đã đăng ký, IP riêng đã kích hoạt, lưu lượng Shield đã tiêu thụ và các khoản thiết lập đặc biệt không thu hồi được.',
@@ -57,13 +59,7 @@ export const securitySections: LegalSection[] = [
     'Cập nhật hệ điều hành, thư viện, plugin; bảo vệ token bot, khóa API, tệp .env và thông tin thanh toán. Không gửi bí mật vào nhóm chat công khai.',
     'Khách hàng chịu trách nhiệm với người được mình chia sẻ quyền. Báo ngay khi phát hiện truy cập lạ để phối hợp khóa phiên, cô lập và khôi phục.',
   ] },
-  { title: '4. Backup và khôi phục', bullets: [
-    'Server trả phí do STA Cloud trực tiếp cung cấp, ngoài nhóm FREE, được sao lưu dự phòng; lịch thường vào Thứ 3, Thứ 6 và Chủ nhật.',
-    'Chủ tài khoản tạo ticket để yêu cầu bản sao và tải backup miễn phí sau xác minh quyền sở hữu.',
-    freePolicyBullets[4],
-    freePolicyBullets[5],
-    'Bản sao hạ tầng không thay thế backup độc lập của khách hàng. Thời gian lưu, tính đầy đủ và khả năng khôi phục phụ thuộc bản sao còn hợp lệ; xác nhận mốc dữ liệu cần lấy qua ticket.',
-  ] },
+  supplements.vi.security.find(section => section.id === "backup-restore")!,
   { title: '5. Báo cáo lỗ hổng và ứng phó sự cố', paragraphs: [
     'Báo cáo riêng qua stacloud.dev@gmail.com hoặc Ticket Discord. Cung cấp phạm vi, cách tái hiện và tác động; không tải dữ liệu khách hàng, phá hoại, gây gián đoạn hoặc công khai chi tiết khai thác khi chưa phối hợp xử lý.',
     'STACloud bảo vệ thông tin người báo cáo trong phạm vi vận hành và pháp luật cho phép. Báo cáo có giá trị có thể được xem xét thưởng Credit sau xác nhận; đây không phải cam kết thưởng tự động hoặc cho phép kiểm thử trái phép.',
@@ -96,4 +92,5 @@ export const cookieSections: LegalSection[] = [
 ];
 
 refundSections.push(...supplements.vi.refund);
-securitySections.push(...supplements.vi.security);
+securitySections.push(...supplements.vi.security.filter(section => section.id !== "backup-restore"));
+cookieSections.push(...supplements.vi.cookies);

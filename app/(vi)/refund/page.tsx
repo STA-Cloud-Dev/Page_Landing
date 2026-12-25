@@ -10,7 +10,7 @@ import {
 export const metadata: Metadata = {
   title: "Chính sách hoàn Credit | STACloud",
   description:
-    "Hoàn Credit trong 3 giờ đầu sau khi mua gói server nếu chọn sai gói hoặc không phù hợp nhu cầu. Điều kiện, cách tính và quy trình hoàn vào số dư Portal.",
+    "Gói mua đủ điều kiện có thời hạn gửi yêu cầu hoàn Credit trong 3 giờ đầu. Nhóm FREE áp dụng quy định riêng về xóa server và hoàn Credit.",
   alternates: { canonical: "https://stacloud.eu.cc/refund" },
 };
 
@@ -23,7 +23,7 @@ export default function PolicyPage() {
     <LegalPage
       eyebrow="Chính sách dịch vụ"
       title="Chính sách hoàn Credit"
-      intro="Hoàn Credit trong 3 giờ đầu sau khi mua gói server nếu chọn sai gói hoặc không phù hợp nhu cầu. Điều kiện, cách tính và quy trình hoàn vào số dư Portal."
+      intro="Gói mua đủ điều kiện có thời hạn gửi yêu cầu hoàn Credit trong 3 giờ đầu. Nhóm FREE áp dụng quy định riêng về xóa server và hoàn Credit."
       lastUpdated={refundUpdated}
       sections={refundSections}
     />

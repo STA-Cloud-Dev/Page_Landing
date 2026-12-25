@@ -13,12 +13,13 @@ export type LegalSection = {
   paragraphs?: string[];
   bullets?: string[];
   subsections?: LegalSubsection[];
+  examples?: { caption: string; headers: string[]; rows: string[][] };
 };
 
 export const termsLastUpdated = '26/12/2026';
-export const legalLastUpdated = '20/12/2026';
+export const legalLastUpdated = '26/12/2026';
 export const slaLastUpdated = '26/12/2026';
-export const partnerLastUpdated = '20/12/2026';
+export const partnerLastUpdated = '26/12/2026';
 
 export const termsSections: LegalSection[] = [
   { title: 'Phạm vi dịch vụ nhóm FREE', bullets: ["Free DEV và Free Gamming + AI dành cho tài khoản đã xác minh, Free Forever, giá 0 Credit / chu kỳ quản lý 5 ngày và gia hạn 0đ. Cấu hình có thể thay đổi trong tương lai.", "Quy định Activity, xóa server không hoạt động và gia hạn/hết hạn được nêu trong các mục tương ứng của Điều khoản này.", "Điều kiện và số Credit được hoàn của nhóm FREE xem Chính sách hoàn Credit tại /refund/. Quyền lợi sao lưu, bảo toàn dữ liệu và phí lấy bản sao còn tồn tại xem Bảo mật máy chủ tại /security/."] },
@@ -49,6 +50,7 @@ export const termsSections: LegalSection[] = [
     title: '4. Tài khoản & trách nhiệm sử dụng',
     bullets: [
       'Mỗi người chỉ được đăng ký và sử dụng 01 tài khoản STA Cloud, trừ trường hợp được đội ngũ chấp thuận trước. Không tạo hoặc sử dụng nhiều tài khoản để nhận thêm ưu đãi, vượt giới hạn gói FREE, né giới hạn tài nguyên hoặc tránh quyết định khóa tài khoản.',
+      'Tài khoản Partner riêng do STA Cloud cấp qua ticket là ngoại lệ được chấp thuận trước. Partner không tự đăng ký thêm tài khoản hoặc dùng tài khoản này để nhận thêm slot FREE.',
       'Quy định 01 tài khoản không đồng nghĩa chỉ được mua 01 server. Số server và số lần mua áp dụng theo giới hạn của từng gói.',
       'Khi có dấu hiệu nhiều tài khoản cùng một người, STA Cloud có thể tạm hạn chế các tài khoản liên quan để xác minh. Không coi việc trùng IP là đủ bằng chứng vi phạm, vì người cùng nhà, ký túc xá hoặc công ty có thể dùng chung mạng.',
       'Trường hợp xác nhận cố tình vi phạm quy định nhiều tài khoản có thể bị khóa các tài khoản và dịch vụ liên quan. Chủ tài khoản có thể gửi ticket yêu cầu kiểm tra lại nếu cho rằng xử lý nhầm, theo quy trình khóa dịch vụ và khiếu nại.',
@@ -90,7 +92,7 @@ export const termsSections: LegalSection[] = [
         title: '7.2 Những gì không được phép',
         bullets: [
           'Lạm dụng tài nguyên: Không sử dụng băng thông quá mức, gây quá tải máy chủ hoặc làm gián đoạn mạng lưới của chúng tôi.',
-          'Bot và công cụ trái phép: Không sử dụng spam bot, selfbot, crypto-mining, VPN hoặc proxy service, hay bất kỳ công cụ nào gây quá tải cho máy chủ hoặc mạng, đặc biệt trên gói miễn phí.',
+          'Bot và công cụ trái phép: Không sử dụng spam bot, selfbot, crypto-mining, tunnel hoặc proxy trái quy định tại mục Quy định về Tunnel, Proxy, VPN và Remote Access, hay bất kỳ công cụ nào gây quá tải cho máy chủ hoặc mạng, đặc biệt trên gói miễn phí.',
           'Bot game trên free tier: Free Fire Bot và Minecraft Bot không được phép trên gói miễn phí.',
           'Mã bị làm rối: Không được tải lên hoặc chạy mã bị obfuscate, mã hóa hoặc cố tình làm cho khó đọc trên free tier.',
         ],
@@ -113,7 +115,7 @@ export const termsSections: LegalSection[] = [
         title: '7.5 Thực thi',
         bullets: [
           'Giám sát: Chúng tôi có thể giám sát việc sử dụng để giữ môi trường công bằng và an toàn.',
-          'Phát hiện lạm dụng tự động: Chúng tôi sử dụng hệ thống tự động để phát hiện hành vi lạm dụng như crypto mining, selfbot hoặc proxy. Tài khoản và máy chủ có thể bị hạn chế tạm thời để bảo vệ hệ thống khi bị gắn cờ; khách hàng có thể yêu cầu kiểm tra lại kết quả. Hãy bảo đảm script của bạn tuân thủ quy định.',
+          'Phát hiện lạm dụng tự động: Chúng tôi sử dụng hệ thống tự động để phát hiện hành vi lạm dụng như crypto mining, selfbot hoặc lạm dụng proxy. Tài khoản và máy chủ có thể bị hạn chế tạm thời để bảo vệ hệ thống khi bị gắn cờ; khách hàng có thể yêu cầu kiểm tra lại kết quả. Hãy bảo đảm script của bạn tuân thủ quy định.',
           'Hợp tác từ người dùng: Vui lòng hỗ trợ nếu chúng tôi cần điều tra một vấn đề nào đó.',
           'Vi phạm: Chúng tôi có thể gỡ bỏ nội dung, tạm ngưng hoặc chấm dứt tài khoản nếu các quy định này bị vi phạm.',
         ],
@@ -122,7 +124,7 @@ export const termsSections: LegalSection[] = [
         title: '7.6 Điều khoản riêng cho hosting FREE',
         bullets: [
           'STA Cloud Free Gamming + AI: 75% CPU, 2048 MB RAM, 3072 MB ổ đĩa. STA Cloud Free DEV: 50% CPU, 1024 MB RAM, 1024 MB ổ đĩa. Cả hai đều Free Forever, không thu phí; cấu hình có thể điều chỉnh trong tương lai.',
-          'Hosting FREE được cung cấp theo chính sách Free Forever và mỗi lần tạo plan có giá 0 Credit.',
+          'Free DEV và Free Gamming + AI có giá 0 Credit. Các gói cộng đồng khác trong nhóm FREE áp dụng mức Credit công bố trên Portal.',
           'Slot FREE mở ngày 1 và 15 hằng tháng theo giờ Việt Nam; xem giờ mở, số slot trên Portal hoặc kênh chính thức. Có thể tạo ticket Discord để được hỗ trợ.',
           'Hosting FREE không bao gồm backup hoặc bảo đảm dữ liệu. Nếu còn bản sao có thể cung cấp, phí lấy backup là 5.000 Credit/GB, làm tròn lên mỗi GB bắt đầu, theo ticket. Người dùng phải tự giữ bản sao độc lập.',
           'Nghiêm cấm DDoS, mining, scan port, botnet, mã độc, nội dung độc hại hoặc vi phạm pháp luật. Tài khoản có vi phạm nghiêm trọng đã được xác minh bị khóa vĩnh viễn và không hỗ trợ mở lại; chủ tài khoản có thể yêu cầu kiểm tra lại nếu cho rằng quyết định nhầm lẫn.',
@@ -165,7 +167,7 @@ export const termsSections: LegalSection[] = [
   },
 ];
 
-termsSections.push({ id: 'renewal-expiration', title: 'Gia hạn, hết hạn và xóa server', bullets: [expiryPolicy.vi.text, 'Quy tắc không có Activity sau 1 giờ chỉ áp dụng nhóm FREE, theo mục Server FREE — Activity và xóa server bên dưới.', 'Điều kiện hoàn Credit khi xóa server xem /refund/; quyền lợi sao lưu và yêu cầu lấy dữ liệu xem /security/.'] });
+termsSections.push({ id: 'renewal-expiration', title: 'Gia hạn, hết hạn và xóa server', bullets: [expiryPolicy.vi.text, 'Server có thể bị dừng và tạm ngưng ngay khi hết hạn. Mốc 3 ngày là thời hạn trước khi xóa, không phải thời gian được sử dụng miễn phí.', 'Quy tắc không có Activity sau 1 giờ chỉ áp dụng nhóm FREE, theo mục Server FREE — Activity và xóa server bên dưới.', 'Điều kiện hoàn Credit khi xóa server xem /refund/; quyền lợi sao lưu và yêu cầu lấy dữ liệu xem /security/.'] });
 
 export const privacySections: LegalSection[] = [
   {
@@ -284,7 +286,8 @@ export const slaSections: LegalSection[] = [
     title: '2. Cam kết uptime',
     bullets: [
       'STACloud cam kết mục tiêu uptime hàng tháng tối thiểu 99% cho các dịch vụ trả phí đủ điều kiện tại location trong nước và ngoài nước.',
-      'Uptime hàng tháng được tính theo công thức: (tổng thời gian trong tháng - downtime hợp lệ) / tổng thời gian trong tháng.',
+      'Uptime tháng = (thời gian dịch vụ đủ điều kiện trong tháng − thời gian gián đoạn hợp lệ) / thời gian dịch vụ đủ điều kiện trong tháng × 100%.',
+      'Nếu sự cố kéo dài qua hai tháng, xét tính liên tục của toàn bộ sự cố trước rồi chia thời gian gián đoạn thực tế cho từng tháng.',
       'Downtime hợp lệ là khoảng thời gian dịch vụ không thể truy cập do lỗi phía STACloud kéo dài liên tục từ 5 phút trở lên.',
     ],
   },
@@ -314,14 +317,15 @@ export const slaSections: LegalSection[] = [
     ],
   },
   {
-    title: '6. Service credit',
+    id: 'sla-credit', title: '6. Bồi hoàn SLA vào ví Credit',
     paragraphs: [
       'Nếu vi phạm SLA được xác nhận, khoản service credit được cộng vào số dư Credit của tài khoản Portal đã thanh toán, theo quy trình xác minh tại /refund; không quy đổi thành tiền mặt, trừ trường hợp pháp luật bắt buộc khác.',
     ],
     bullets: [
-      'Uptime từ 98.0% đến dưới 99.0%: service credit 10% giá trị chu kỳ hiện tại.',
-      'Uptime từ 95.0% đến dưới 98.0%: service credit 25% giá trị chu kỳ hiện tại.',
-      'Uptime dưới 95.0%: service credit 50% giá trị chu kỳ hiện tại.',
+      'Với từng dịch vụ, lấy phí thực trả sau giảm giá của mỗi chu kỳ nhân với thời gian đủ điều kiện trong tháng rồi chia cho toàn bộ thời lượng chu kỳ. Cộng các phần phí này để tính giá trị dịch vụ trong tháng, kể cả gói 12 hoặc 28 ngày.',
+      'Nhân giá trị dịch vụ trong tháng với tỷ lệ tương ứng. Uptime từ 99% trở lên được bồi hoàn 0%, từ 98% đến dưới 99% được 10%, từ 95% đến dưới 98% được 25%, dưới 95% được 50%.',
+      'Ví dụ, nếu 14 ngày của gói 28 ngày thuộc tháng đang xét và uptime đạt 97%, khoản bồi hoàn cho phần này bằng 25% của nửa phí chu kỳ.',
+      'Không bồi hoàn hai lần cho cùng sự cố và khoản phí.',
       'Tổng service credit tối đa cho một chu kỳ không vượt quá phí của chính chu kỳ đó.',
     ],
   },
@@ -373,8 +377,11 @@ export const partnerSections: LegalSection[] = [
     ],
   },
   {
-    title: '4. Phạm vi giảm giá 10%',
+    id: 'partner-voucher', title: '4. Tài khoản và voucher Partner 10%',
     bullets: [
+      'Khi muốn mua dịch vụ, Partner mở ticket chính thức để STA Cloud xác nhận và cấp một tài khoản Partner riêng. Sử dụng đúng tài khoản đã cấp cho các lần mua và gia hạn sau.',
+      'Chỉ được dùng voucher Partner 10% trên tài khoản riêng do STA Cloud cấp. Không dùng trên tài khoản cá nhân, tài khoản của thành viên hoặc bất kỳ tài khoản nào khác. Không chia sẻ mã.',
+      'Nhập voucher khi mua mới hoặc gia hạn gói đủ điều kiện. Kiểm tra mức giảm và số Credit phải trả trước khi xác nhận. Nếu giá chưa đúng, liên hệ qua ticket để đối soát.',
       'Ưu đãi 10% chỉ áp dụng cho phí gói hosting chính trên tài khoản Partner đã được duyệt.',
       'Ưu đãi không áp dụng cho nhóm FREE, OpenClaw Beta miễn phí, sản phẩm ICS, phí lấy backup, phí setup riêng, phí khôi phục dữ liệu, phí xử lý khẩn cấp, phụ phí tài nguyên, dịch vụ tùy chỉnh hoặc các khoản phí phát sinh khác nếu không có thỏa thuận trước.',
       'Ưu đãi không được cộng dồn với mã giảm giá, chương trình khuyến mãi hoặc thỏa thuận riêng khác, trừ khi STACloud xác nhận bằng văn bản.',
@@ -473,7 +480,7 @@ export const partnerSections: LegalSection[] = [
       'STACloud cam kết mục tiêu uptime tối thiểu 99% theo tháng cho các dịch vụ trả phí đủ điều kiện tại location trong nước và ngoài nước.',
       'Uptime được tính dựa trên hệ thống giám sát của STACloud hoặc dữ liệu từ nhà cung cấp hạ tầng nếu có.',
       'Các trường hợp không tính là vi phạm SLA gồm bảo trì đã thông báo, lỗi từ nhà cung cấp hạ tầng, lỗi mạng quốc tế, DDoS, cấu hình sai từ phía người dùng, phần mềm người dùng gây treo máy, hành vi vi phạm điều khoản, sự cố bất khả kháng hoặc lỗi nằm ngoài phạm vi kiểm soát hợp lý của STACloud.',
-      'Nếu dịch vụ trả phí đủ điều kiện không đạt SLA và lỗi được xác nhận thuộc trách nhiệm của STACloud, STACloud có thể bồi hoàn bằng service credit cho chu kỳ tiếp theo. Service credit không quy đổi thành tiền mặt.',
+      'Điều kiện và mức bồi hoàn áp dụng theo mục 6 của Cam kết SLA. Sau xác minh, Credit được cộng vào ví Portal của tài khoản đã thanh toán.',
     ],
   },
   {
@@ -562,7 +569,7 @@ export const partnerSections: LegalSection[] = [
     bullets: [
       'STACloud không chịu trách nhiệm cho thiệt hại gián tiếp, mất doanh thu, mất dữ liệu, mất người dùng, gián đoạn cộng đồng hoặc thiệt hại phát sinh từ việc Partner không backup, cấu hình sai, dùng phần mềm lỗi hoặc vi phạm điều khoản.',
       'Trong mọi trường hợp, mức bồi hoàn tối đa nếu có sẽ không vượt quá phí dịch vụ mà Partner đã thanh toán cho dịch vụ bị ảnh hưởng trong chu kỳ xảy ra sự cố.',
-      'Hosting FREE 0 Credit và OpenClaw Beta được cung cấp theo khả năng hiện có, không kèm cam kết uptime hoặc khôi phục dữ liệu. Nhóm FREE có thanh toán trên Portal áp dụng điều kiện hoàn riêng tại /refund: xóa vì không có Activity sau 1 giờ hoặc hết hạn 3 ngày được hoàn 100% Credit thực trả của chu kỳ bị xóa; khách chủ động xin xóa không hoàn, trừ ngoại lệ đã công bố.',
+      'Hosting FREE và OpenClaw Beta không có cam kết uptime hay khôi phục dữ liệu. Điều kiện hoàn của nhóm FREE được quy định tại /refund/.',
       'Service credit, nếu được áp dụng, là biện pháp khắc phục duy nhất cho sự cố downtime thuộc phạm vi SLA.',
     ],
   },
