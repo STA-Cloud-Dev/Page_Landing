@@ -2,6 +2,15 @@ import { SiteShell } from "@/components/shared/site-shell";
 import { ContactLinks } from "@/components/shared/contact-links";
 import { localizedPath, type Locale } from "@/lib/i18n/config";
 import { siteUrl } from "@/lib/site-seo";
+const summary = [
+  ["refund", "paid-refunds", "Hoàn Credit", "Refunds", "Mua nhầm hoặc chọn gói trả phí không phù hợp ngoài nhóm FREE được hoàn 100% Credit thực trả nếu gửi yêu cầu hợp lệ trong 3 giờ đầu.", "For mistaken or unsuitable paid purchases outside FREE, submit a valid request within 3 hours for a full refund of Credit paid."],
+  ["security", "backup-restore", "Sao lưu", "Backups", "Bản dự phòng thường được giữ 2 tuần đến 1 tháng. Gói mua tải miễn phí qua ticket. FREE chỉ lấy được nếu còn bản sao, phí 5.000 Credit cho mỗi GB bắt đầu.", "Infrastructure backups are normally kept for 2 weeks to 1 month. Paid plans include free downloads via ticket. FREE retrieval costs $0.20 per started GB if a copy exists."],
+  ["terms", "renewal-expiration", "Hết hạn", "Expiry", "Server có thể dừng ngay khi hết hạn. Nếu không gia hạn trong 3 ngày, server và dữ liệu trên đó sẽ bị xóa.", "Service may stop at expiry. Without renewal within 3 days, the server and its data will be deleted."],
+  ["terms", "free-inactivity", "Xóa server FREE", "FREE deletion", "Server FREE mới tạo có thể bị xóa nếu sau 1 giờ Activity chưa ghi nhận khởi chạy hoặc sử dụng. Không bảo đảm khôi phục dữ liệu.", "A new FREE server may be deleted if Activity shows no startup or usage after 1 hour. Data recovery is not guaranteed."],
+  ["sla", "sla-credit", "Cam kết SLA", "SLA", "Mục tiêu uptime tháng là 99% với dịch vụ đủ điều kiện. Gửi yêu cầu trong 7 ngày sau khi sự cố kết thúc.", "Eligible services target 99% monthly uptime. Submit a claim within 7 days after the incident ends."],
+  ["terms", "tunnel-access", "Hành vi cấm", "Prohibited use", "Cấm tấn công mạng, đào tiền ảo, spam và tự mở tunnel, proxy, VPN hoặc remote khi chưa được phép.", "Network attacks, mining, spam and unauthorized tunnels, proxies, VPNs or remote access are prohibited."],
+] as const;
+
 const documents = [
   {
     path: "terms",
@@ -145,8 +154,20 @@ export function PolicyCenter({ locale = "vi" }: { locale?: Locale }) {
           <p className="text-sm">
             {en ? "Reviewed: 26 December 2026" : "Rà soát nội dung: 26/12/2026"}
           </p>
-          <ContactLinks />
+          <a className="action-link mt-2" href={localizedPath("policies/changelog", locale)}>{en ? "Policy change history →" : "Lịch sử thay đổi chính sách →"}</a>
         </header>
+        <table className="policy-examples policy-summary">
+          <caption>{en ? "Policies at a glance" : "Tra cứu nhanh chính sách"}</caption>
+          <thead><tr><th scope="col">{en ? "Topic" : "Chủ đề"}</th><th scope="col">{en ? "Key points" : "Nội dung chính"}</th></tr></thead>
+          <tbody>{summary.map(([page, id, vi, english, textVi, textEn]) => (
+            <tr key={id}>
+              <th scope="row"><a className="action-link" href={localizedPath(page, locale) + "#" + id}>{en ? english : vi} →</a></th>
+              <td>{en ? textEn : textVi}{page === "refund" && <> <a className="action-link" href={localizedPath(page, locale) + "#free-refunds"}>{en ? "FREE refunds" : "Hoàn FREE"} →</a></>}</td>
+            </tr>
+          ))}</tbody>
+        </table>
+        <p className="mt-4 text-sm">{en ? "Policy questions and complaints" : "Liên hệ về chính sách và khiếu nại"} · <a className="action-link" href="mailto:stacloud.dev@gmail.com">stacloud.dev@gmail.com</a></p>
+        <ContactLinks />
         <aside className="my-8 rounded-xl border border-cyan-300/25 p-5 text-sm leading-7">
           <strong className="text-white">
             {en ? "Service scope" : "Phạm vi áp dụng"}

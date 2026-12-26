@@ -178,7 +178,8 @@
         "id": "policy-changes",
         "title": "Hiệu lực và thông báo thay đổi",
         "bullets": [
-          "Nội dung bổ sung về MCP/AI, làm rõ Activity, làm tròn phí backup và lịch mở slot FREE được công bố ngày 20/12/2026 và áp dụng từ ngày này, theo nguyên tắc không hồi tố bên dưới. Văn bản ghi ngày cập nhật và ngày bắt đầu áp dụng. Thay đổi quan trọng về giá, quyền lợi, xóa dữ liệu hoặc hoàn Credit được thông báo qua kênh chính thức trước khi áp dụng.",
+          "STA Cloud thông báo trước khi áp dụng thay đổi quan trọng về giá, quyền lợi, xóa dữ liệu hoặc hoàn Credit qua website, Discord hoặc ticket chính thức.",
+          "Xem phiên bản, nội dung, ngày công bố và ngày hiệu lực tại /policies/changelog/.",
           "Không áp dụng hồi tố điều kiện bất lợi cho chu kỳ đã thanh toán, trừ xử lý vi phạm, an ninh hoặc yêu cầu pháp luật. Quy định riêng chỉ ưu tiên trong đúng phạm vi của gói hoặc thỏa thuận đã xác nhận."
         ]
       }
@@ -247,7 +248,8 @@
           "Chủ tài khoản tạo ticket để yêu cầu bản sao và tải backup miễn phí sau xác minh quyền sở hữu.",
           "Nhóm FREE không được cam kết sao lưu dự phòng. Nếu còn bản sao có thể bàn giao, phí lấy dữ liệu là 5.000 Credit/GB.",
           "Dung lượng tính phí là file backup thực tế bàn giao sau nén; 1 GB = 1.000.000.000 byte, làm tròn lên mỗi GB bắt đầu. Phí = ceil(dung lượng byte / 1.000.000.000) × 5.000 Credit. Ví dụ 0,5 GB tính 1 GB = 5.000 Credit; 1,2 GB tính 2 GB = 10.000 Credit. Chỉ thu khi còn bản sao có thể cung cấp, sau khi khách đồng ý dung lượng và tổng phí qua ticket; không có bản sao thì không thu phí lấy backup.",
-          "Số bản giữ lại và thời gian lưu phụ thuộc cấu hình gói/node được xác nhận; không có cam kết giữ mọi phiên bản hoặc lưu vô thời hạn. Bản sao có thể bị thay thế theo chu kỳ; dữ liệu mới phát sinh sau lần sao lưu gần nhất có thể không nằm trong bản đó.",
+          "STA Cloud thường lưu mỗi bản sao dự phòng khoảng 2 tuần đến 1 tháng kể từ lúc tạo, sau đó xóa theo lịch của hệ thống. Đây là thời gian dự kiến, không bảo đảm bản sao còn đến một ngày cụ thể.",
+          "Bản sao không chứa thay đổi phát sinh sau thời điểm sao lưu. Lịch xóa backup độc lập với thời điểm xóa server.",
           "Chủ tài khoản ghi rõ server, mốc dữ liệu cần lấy và yêu cầu tải file hay khôi phục. Khi khôi phục trên server đang có dữ liệu, cần xác nhận phạm vi ghi đè trước.",
           "Không bảo đảm backup luôn tồn tại, đầy đủ, không hỏng hoặc tương thích để restore; không cam kết khôi phục dữ liệu đã xóa. Khách hàng cần giữ bản sao độc lập và kiểm tra khả năng phục hồi. Yêu cầu nhận backup không dừng quy trình xóa server hết hạn hoặc tự tạo quyền lợi backup cho gói không có."
         ]
@@ -278,9 +280,8 @@
         "id": "data-retention",
         "title": "Data Retention Policy — Lưu trữ và xóa dữ liệu",
         "paragraphs": [
-          "Server không gia hạn trong vòng 3 ngày kể từ thời điểm hết hạn sẽ bị xóa theo chính sách gia hạn của STA Cloud. Sau khi xóa, không còn cam kết truy cập hoặc khôi phục dữ liệu trên server. FREE Forever vẫn cần tuân thủ chu kỳ quản lý/gia hạn đã công bố.",
-          "Riêng nhóm FREE có thể bị xóa nếu sau 1 giờ kể từ lúc tạo không có log khởi chạy hoặc sử dụng trong Activity, theo /terms/. Việc xóa server không đồng nghĩa xóa ngay tài khoản, hồ sơ thanh toán hoặc ticket.",
-          "Backup nếu còn được lưu theo chu kỳ và cấu hình sao lưu áp dụng cho dịch vụ; có thể được thay thế hoặc xóa độc lập với server. Không cam kết một số ngày lưu backup cố định cho mọi gói. Khách cần xác nhận thời hạn của gói trước khi dựa vào bản sao hạ tầng.",
+          "Khi dịch vụ kết thúc, dữ liệu trên server có thể bị xóa. Xem điều kiện và thời điểm tại /terms/#renewal-expiration và /terms/#free-inactivity.",
+          "Bản sao dự phòng có lịch xóa riêng. Xem thời gian lưu và điều kiện nhận bản sao tại /security/#backup-restore.",
           "Dữ liệu tài khoản, giao dịch, ticket và log kỹ thuật được giữ trong khoảng thời gian cần thiết để cung cấp dịch vụ, đối soát, xử lý an ninh, tranh chấp hoặc nghĩa vụ pháp luật. Các nhóm dữ liệu này không mặc nhiên bị xóa cùng server và không có chung mốc 3 ngày. STA Cloud không công bố một thời hạn số ngày chung khi chưa có lịch lưu giữ áp dụng được xác nhận.",
           "Chủ tài khoản có thể yêu cầu truy cập, chỉnh sửa hoặc xóa dữ liệu cá nhân qua ticket/email; yêu cầu được xác minh danh tính và xem xét theo nghĩa vụ pháp lý, bảo mật và vận hành. Khi còn căn cứ phải lưu, STA Cloud thông báo phạm vi có thể xử lý thay vì cam kết xóa ngay mọi bản ghi. Không gửi giấy tờ hoặc bí mật vào nhóm công khai."
         ]
@@ -495,7 +496,8 @@
         "id": "policy-changes",
         "title": "Policy changes and effective dates",
         "bullets": [
-          "The MCP/AI additions, Activity clarification, whole-GB backup fees and FREE registration schedule are published and effective from 20 December 2026, subject to the non-retroactivity rule below. Documents state their update and effective dates. Important changes to pricing, benefits, data deletion or refunds are announced through official channels before applying.",
+          "STA Cloud announces material changes to prices, benefits, data deletion or refunds through the website, Discord or an official ticket before they take effect.",
+          "See /en/policies/changelog/ for versions, changes, publication and effective dates.",
           "Unfavorable conditions are not applied retroactively to a paid cycle, except for abuse, security or legal requirements. Specific conditions take precedence only within the stated plan or confirmed agreement scope."
         ]
       }
@@ -581,9 +583,8 @@
         "id": "data-retention",
         "title": "Data Retention Policy — Storage and deletion",
         "paragraphs": [
-          "A server not renewed within 3 days after expiry is deleted under STA Cloud’s renewal policy. Access or restoration of server data is not guaranteed afterwards. Free Forever services must still follow their published management/renewal cycle.",
-          "FREE-group servers may also be deleted if Activity contains no startup or usage logs 1 hour after creation, under /en/terms/. Server deletion does not automatically erase the account, payment records or support tickets.",
-          "Any remaining backups follow the service’s configured retention cycle and may be replaced or deleted independently of the server. No universal fixed number of backup-retention days is promised. Confirm plan-specific retention before relying on infrastructure copies.",
+          "Server data may be deleted when service ends. See /en/terms/#renewal-expiration and /en/terms/#free-inactivity for the applicable timing.",
+          "Infrastructure backups follow a separate deletion schedule. See /en/security/#backup-restore for retention and retrieval conditions.",
           "Account, payment, ticket and technical-log records are retained as needed for service delivery, reconciliation, security, disputes or legal obligations. They are not automatically deleted with the server and do not share its 3-day deadline. No single day count is published without a confirmed applicable retention schedule.",
           "Account owners may request access, correction or deletion of personal data through a ticket/email. Identity, legal, security and operational requirements are checked. Where records must be retained, STA Cloud explains the scope it can process rather than promising immediate deletion of every record. Do not send identity documents or secrets in public groups."
         ]

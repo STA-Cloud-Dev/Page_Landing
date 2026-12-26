@@ -11,7 +11,7 @@ const sitemap = read("sitemap.xml");
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
   (match) => match[1],
 );
-assert.equal(urls.length, 44, "Review the public sitemap when routes change");
+assert.equal(urls.length, 46, "Review the public sitemap when routes change");
 assert.ok(
   urls.includes(`${origin}/pricing/`) && urls.includes(`${origin}/network/`),
   "Missing dedicated catalog/map routes",
@@ -270,7 +270,7 @@ for (const fact of [
 ])
   assert.ok(enFree.includes(fact), `Missing English FREE fact: ${fact}`);
 console.log(
-  "International SEO checks passed: 44 canonical pages, static VI/EN, reciprocal hreflang, legacy FREE forwarding.",
+  "International SEO checks passed: 46 canonical pages, static VI/EN, reciprocal hreflang, legacy FREE forwarding.",
 );
 
 for (const prefix of ['', 'en/']) {
@@ -388,3 +388,21 @@ for (const prefix of ['', 'en/']) {
   const partner = read(prefix + 'partner/index.html').split('id="partner-voucher"')[1].split('</article>')[0];
   for (const term of ['10%', 'ticket', 'voucher']) assert.ok(partner.includes(term));
 }
+
+for (const prefix of ["", "en/"]) {
+  const pages = ["policies", "policies/changelog", "terms", "privacy", "sla", "refund", "security", "partner", "cookies"];
+  const history = prefix + "policies/changelog/";
+  assert.ok(urls.includes(origin + "/" + history));
+  const hub = read(prefix + "policies/index.html");
+  assert.equal(hub.match(/<tbody>(.*?)<\/tbody>/s)?.[1].match(/<tr>/g)?.length, 6);
+  for (const page of pages) {
+    const html = read(prefix + page + "/index.html");
+    if (page !== "policies/changelog") assert.ok(html.includes('href="/' + history + '"'), page);
+    for (const [, dest, id] of html.matchAll(/href="\/((?:en\/)?(?:terms|privacy|sla|refund|security|partner|cookies|policies)(?:\/changelog)?\/)#([^"]+)"/g)) {
+      assert.equal(dest.startsWith("en/"), !!prefix, "Wrong policy language: " + dest);
+      assert.ok(read(dest + "index.html").includes('id="' + id + '"'), dest + "#" + id);
+    }
+  }
+  assert.ok(read(prefix + "security/index.html").includes(prefix ? "2 weeks to 1 month" : "2 tuần đến 1 tháng"));
+}
+console.log("Policy history, six summary rows, retention and bilingual cross-links passed.");

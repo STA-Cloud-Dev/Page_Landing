@@ -86,5 +86,9 @@
   "docs/eggs": {
     "title": "STA Cloud Egg runtime guide",
     "description": "Runtime choices, startup variables and MCP workflow boundaries."
+  },
+  "policies/changelog": {
+    "title": "Policy change history | STA Cloud",
+    "description": "Review STA Cloud policy versions, publication and effective dates, and links to the affected sections."
   }
 }

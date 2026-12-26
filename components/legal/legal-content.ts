@@ -126,7 +126,7 @@ export const termsSections: LegalSection[] = [
           'STA Cloud Free Gamming + AI: 75% CPU, 2048 MB RAM, 3072 MB ổ đĩa. STA Cloud Free DEV: 50% CPU, 1024 MB RAM, 1024 MB ổ đĩa. Cả hai đều Free Forever, không thu phí; cấu hình có thể điều chỉnh trong tương lai.',
           'Free DEV và Free Gamming + AI có giá 0 Credit. Các gói cộng đồng khác trong nhóm FREE áp dụng mức Credit công bố trên Portal.',
           'Slot FREE mở ngày 1 và 15 hằng tháng theo giờ Việt Nam; xem giờ mở, số slot trên Portal hoặc kênh chính thức. Có thể tạo ticket Discord để được hỗ trợ.',
-          'Hosting FREE không bao gồm backup hoặc bảo đảm dữ liệu. Nếu còn bản sao có thể cung cấp, phí lấy backup là 5.000 Credit/GB, làm tròn lên mỗi GB bắt đầu, theo ticket. Người dùng phải tự giữ bản sao độc lập.',
+          'Quyền lợi và phí lấy bản sao FREE xem /security/#backup-restore.',
           'Nghiêm cấm DDoS, mining, scan port, botnet, mã độc, nội dung độc hại hoặc vi phạm pháp luật. Tài khoản có vi phạm nghiêm trọng đã được xác minh bị khóa vĩnh viễn và không hỗ trợ mở lại; chủ tài khoản có thể yêu cầu kiểm tra lại nếu cho rằng quyết định nhầm lẫn.',
         ],
       },
@@ -167,7 +167,7 @@ export const termsSections: LegalSection[] = [
   },
 ];
 
-termsSections.push({ id: 'renewal-expiration', title: 'Gia hạn, hết hạn và xóa server', bullets: [expiryPolicy.vi.text, 'Server có thể bị dừng và tạm ngưng ngay khi hết hạn. Mốc 3 ngày là thời hạn trước khi xóa, không phải thời gian được sử dụng miễn phí.', 'Quy tắc không có Activity sau 1 giờ chỉ áp dụng nhóm FREE, theo mục Server FREE — Activity và xóa server bên dưới.', 'Điều kiện hoàn Credit khi xóa server xem /refund/; quyền lợi sao lưu và yêu cầu lấy dữ liệu xem /security/.'] });
+termsSections.push({ id: 'renewal-expiration', title: 'Gia hạn, hết hạn và xóa server', bullets: [expiryPolicy.vi.text, 'Server có thể bị dừng và tạm ngưng ngay khi hết hạn. Mốc 3 ngày là thời hạn trước khi xóa, không phải thời gian được sử dụng miễn phí.', 'Quy tắc không có Activity sau 1 giờ chỉ áp dụng nhóm FREE, theo mục Server FREE — Activity và xóa server bên dưới.', 'Điều kiện hoàn Credit khi xóa server xem /refund/; quyền lợi sao lưu và yêu cầu lấy dữ liệu xem /security/#backup-restore.'] });
 
 export const privacySections: LegalSection[] = [
   {
@@ -261,7 +261,7 @@ export const privacySections: LegalSection[] = [
   {
     title: '13. Thay đổi chính sách này',
     paragraphs: [
-      'Chúng tôi có thể cập nhật Chính sách quyền riêng tư này bất kỳ lúc nào. Việc bạn tiếp tục sử dụng dịch vụ sau khi có thay đổi đồng nghĩa với việc bạn chấp nhận phiên bản đã cập nhật.',
+      'Việc thông báo trước và không hồi tố thay đổi bất lợi tuân theo /terms/#policy-changes.',
     ],
   },
   {
@@ -286,6 +286,7 @@ export const slaSections: LegalSection[] = [
     title: '2. Cam kết uptime',
     bullets: [
       'STACloud cam kết mục tiêu uptime hàng tháng tối thiểu 99% cho các dịch vụ trả phí đủ điều kiện tại location trong nước và ngoài nước.',
+      'STA Cloud đối chiếu dữ liệu giám sát của hệ thống và thông tin từ nhà cung cấp hạ tầng khi có để xác định uptime.',
       'Uptime tháng = (thời gian dịch vụ đủ điều kiện trong tháng − thời gian gián đoạn hợp lệ) / thời gian dịch vụ đủ điều kiện trong tháng × 100%.',
       'Nếu sự cố kéo dài qua hai tháng, xét tính liên tục của toàn bộ sự cố trước rồi chia thời gian gián đoạn thực tế cho từng tháng.',
       'Downtime hợp lệ là khoảng thời gian dịch vụ không thể truy cập do lỗi phía STACloud kéo dài liên tục từ 5 phút trở lên.',
@@ -334,7 +335,7 @@ export const slaSections: LegalSection[] = [
     bullets: [
       'Service credit theo SLA là biện pháp khắc phục duy nhất cho downtime thuộc phạm vi SLA.',
       'SLA này không tạo ra nghĩa vụ hoàn tiền mặt và không thay thế các giới hạn trách nhiệm đã nêu trong Terms of Service.',
-      'STACloud có thể cập nhật SLA này khi cần thiết để phù hợp với thay đổi hạ tầng hoặc chính sách vận hành.',
+      'Các thay đổi SLA tuân theo /terms/#policy-changes.',
     ],
   },
   {
@@ -477,10 +478,8 @@ export const partnerSections: LegalSection[] = [
   {
     title: '11. SLA dịch vụ',
     bullets: [
-      'STACloud cam kết mục tiêu uptime tối thiểu 99% theo tháng cho các dịch vụ trả phí đủ điều kiện tại location trong nước và ngoài nước.',
-      'Uptime được tính dựa trên hệ thống giám sát của STACloud hoặc dữ liệu từ nhà cung cấp hạ tầng nếu có.',
-      'Các trường hợp không tính là vi phạm SLA gồm bảo trì đã thông báo, lỗi từ nhà cung cấp hạ tầng, lỗi mạng quốc tế, DDoS, cấu hình sai từ phía người dùng, phần mềm người dùng gây treo máy, hành vi vi phạm điều khoản, sự cố bất khả kháng hoặc lỗi nằm ngoài phạm vi kiểm soát hợp lý của STACloud.',
-      'Điều kiện và mức bồi hoàn áp dụng theo mục 6 của Cam kết SLA. Sau xác minh, Credit được cộng vào ví Portal của tài khoản đã thanh toán.',
+      'Mục tiêu uptime và các trường hợp loại trừ áp dụng theo /sla/. Cách tính bồi hoàn xem /sla/#sla-credit.',
+      'Thời gian phản hồi dành cho Partner chỉ áp dụng cho yêu cầu hỗ trợ.',
     ],
   },
   {
@@ -576,11 +575,8 @@ export const partnerSections: LegalSection[] = [
   {
     title: '21. Thay đổi điều khoản',
     bullets: [
-      'STACloud có quyền cập nhật điều khoản Partner khi mô hình dịch vụ, chi phí hạ tầng, chính sách nhà cung cấp hoặc yêu cầu vận hành thay đổi.',
-      'Các thay đổi quan trọng sẽ được thông báo trước khi áp dụng qua website, Discord, ticket hoặc kênh phù hợp.',
-      'Mức giảm 10% áp dụng từ lần mua mới hoặc gia hạn tiếp theo sau thông báo. Chu kỳ đã thanh toán giữ mức ưu đãi đã hưởng. Thỏa thuận riêng đã được xác nhận bằng văn bản được ưu tiên trong phạm vi đã thống nhất.',
-      'Việc Partner tiếp tục sử dụng quyền lợi Partner sau khi điều khoản mới được công bố được xem là đồng ý với điều khoản cập nhật.',
-      'Partner nên kiểm tra định kỳ trang này để nắm phiên bản điều khoản mới nhất.',
+      'Mức giảm 10% áp dụng từ lần mua mới hoặc gia hạn tiếp theo sau thông báo. Chu kỳ đã thanh toán giữ mức ưu đãi đã hưởng. Thỏa thuận riêng đã xác nhận được ưu tiên trong phạm vi đã thống nhất.',
+      'Quy định báo trước và bảo vệ chu kỳ đã thanh toán xem /terms/#policy-changes.',
     ],
   },
   {

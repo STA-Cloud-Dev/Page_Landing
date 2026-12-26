@@ -33,6 +33,7 @@ ${serviceFacts.map((fact) => `### ${fact.question}\n\n${fact.answer}\n\nNguồn:
 
 ## Chính sách
 
+- [Lịch sử chính sách](${siteUrl}/policies/changelog/): phiên bản, ngày công bố và hiệu lực.
 - [Trung tâm chính sách](${siteUrl}/policies/): 7 văn bản; Fair Use, Abuse, Suspension & Appeal, Billing, Renewal, Backup, Network, Support và Data Retention được phân vào từng văn bản.
 - [Điều khoản](${siteUrl}/terms/): mỗi người 01 tài khoản trừ khi được chấp thuận trước; số server theo từng gói, trùng IP không đủ để kết luận vi phạm.
 - [SLA](${siteUrl}/sla/)

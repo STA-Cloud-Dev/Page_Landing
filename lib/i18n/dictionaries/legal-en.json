@@ -97,7 +97,7 @@
           "For servers supplied directly by STA Cloud: if a server is not renewed within 3 days after its expiry time, the server and its data will be deleted. STA Cloud is not responsible for data loss caused by failure to renew on time. Customers must renew promptly and keep independent copies of their data.",
           "Servers may stop and be suspended at expiry. The 3-day period before deletion does not grant free use.",
           "The 1-hour no-Activity deletion rule applies only to FREE-group servers, under the FREE Activity section below.",
-          "Deletion refunds are defined at /en/refund/; backup benefits and data-copy requests are defined at /en/security/."
+          "For refunds see /en/refund/. For backup retention and downloads see /en/security/#backup-restore."
         ]
       }
     ]
@@ -181,7 +181,7 @@
       {
         "title": "13. Updates",
         "paragraphs": [
-          "This policy may change. Continued service use after an update indicates acceptance of the revised policy."
+          "Advance notice and protection against retroactive adverse changes follow /en/terms/#policy-changes."
         ]
       },
       {
@@ -206,6 +206,7 @@
         "title": "2. Monthly uptime",
         "paragraphs": [
           "Eligible paid services have a monthly uptime target of at least 99%. Only eligible service time in that month counts.",
+          "STA Cloud uses its monitoring records and available infrastructure provider data to determine uptime.",
           "Uptime = (eligible service time − eligible downtime) / eligible service time × 100%. Only continuous downtime attributable to STA Cloud lasting at least 5 minutes qualifies, subject to the exclusions below.",
           "An outage crossing a month boundary is assessed for continuity first, then split by the actual time in each month."
         ]
@@ -241,7 +242,7 @@
       {
         "title": "7. Liability",
         "paragraphs": [
-          "SLA service credits are the sole remedy for covered downtime. This SLA does not create a cash-refund obligation or replace the liability limits in the terms. It may be updated to reflect infrastructure and operating policy changes."
+          "SLA service credits are the sole remedy for covered downtime. This SLA does not create a cash-refund obligation or replace the liability limits in the terms. Changes follow /en/terms/#policy-changes."
         ]
       },
       {
@@ -260,12 +261,13 @@
         "title": "Special rules for the FREE group",
         "bullets": [
           "Verified accounts are required. Free DEV and Free Gamming + AI are Free Forever: $0.00 per 5-day management cycle, with free renewals. Resources may change.",
-          "This applies only to newly created FREE servers with no startup or usage logs in Activity 1 hour after creation. New activity is not required every hour; a previously used server is not deleted under this rule merely for low CPU, few users or no new visits. If system logging is faulty or incomplete, review the evidence before deletion; customers may request a ticket review.",
+          "For the inactivity and expiry rules, see /en/terms/#free-inactivity and /en/terms/#renewal-expiration.",
           "Deletion for no Activity after 1 hour or non-renewal 3 days after expiry qualifies for a 100% refund of Credit actually paid for the purchase/renewal of the deleted cycle, not earlier cycles. A $0.00 plan has a refund of 0 Credit.",
           "Customer-requested deletion of a FREE server is not refundable, including during the first 3 hours; exceptions are verified incidents attributable to STA Cloud or separately published refund conditions.",
           "A Credit refund does not include data recovery. Backup benefits and charges for any remaining FREE backup are defined at /en/security/.",
           "This FREE-group policy takes precedence over the general paid-server 3-hour cancellation policy. No double refund applies to the same payment; abuse does not create refund eligibility."
-        ]
+        ],
+        "id": "free-refunds"
       },
       {
         "title": "1. Portal Credit refunds",
@@ -281,13 +283,14 @@
           "Customer-requested deletion of paid servers outside the FREE group qualifies for refund review only under a valid first-3-hour request, a verified incident attributable to STA Cloud or separately published refund conditions. Deleting a server does not automatically submit a refund request. Personal-preference cancellation outside those conditions is not refundable.",
           "Within the first 3 hours after purchasing a server plan on the STA Cloud Portal, customers may request a Credit refund if they selected the wrong plan, purchased by mistake or find the plan unsuitable for their needs. Refunds return to the purchasing account’s Portal Credit balance, not cash. The 3-hour deadline is based on when the ticket or email is submitted, not when support replies. This applies to paid server plans supplied directly by STA Cloud outside the FREE group; FREE servers follow the separate policy above; ICS products follow ICS policies.",
           "Requests may be considered if a paid service cannot be created within 24 hours of valid payment confirmation, except preorders with an announced 3-day provisioning period or a separate agreement; or resources cannot be supplied and the customer rejects alternatives. During the first 48 hours of a monthly paid service, cancellation may be requested if published technical specifications are not met. Other cycles do not automatically include a 48-hour trial. Covered outages follow the SLA."
-        ]
+        ],
+        "id": "paid-refunds"
       },
       {
         "title": "3. Calculation",
         "paragraphs": [
           "Eligible wrong-plan, mistaken-purchase or unsuitable-plan requests submitted within the first 3 hours receive the full Credit actually paid for the server plan, with no daily usage deduction. Separately charged non-refundable items and the exclusions in section 4 still apply. The daily-rate formula below applies to other prorated refund requests.",
-          "Refund Credit = max(0, Credit actually paid − daily rate × days used − special setup fees disclosed and accepted in advance). Daily rate = Credit actually paid / purchased cycle days. Usage runs from activation to confirmed stop, rounded up to whole days. Unactivated services that cannot be provisioned receive all Credit actually paid; STA Cloud-caused provisioning waits are not deducted. Proration applies only to an eligible refund; it does not grant personal-preference cancellation rights after the first 3 hours. Separate eligible SLA claims remain reviewable. No double refund is given for the same fee or loss. Section 6 of the SLA explains how credits are calculated on the eligible monthly fee."
+          "Refund Credit = max(0, Credit actually paid − daily rate × days used − special setup fees disclosed and accepted in advance). Daily rate = Credit actually paid / purchased cycle days. Usage runs from activation to confirmed stop, rounded up to whole days. Unactivated services that cannot be provisioned receive all Credit actually paid; STA Cloud-caused provisioning waits are not deducted. Proration applies only to an eligible refund; it does not grant personal-preference cancellation rights after the first 3 hours. Separate eligible SLA claims remain reviewable. No double refund is given for the same fee or loss. See /en/sla/#sla-credit for monthly compensation."
         ]
       },
       {
@@ -336,7 +339,8 @@
           "The account owner may request a backup copy and free download through a ticket after ownership verification.",
           "FREE plans have no guaranteed infrastructure backup. If a usable copy remains, retrieval costs $0.20/GB (5,000 Credit/GB).",
           "Billing uses the compressed backup file actually supplied: 1 GB = 1,000,000,000 bytes, rounded up to each started GB. Fee = ceil(bytes / 1,000,000,000) × $0.20 (5,000 Credit). Thus 0.5 GB costs $0.20 and 1.2 GB costs $0.40. Charge only for an available copy after the customer approves size and total cost in the ticket; no available copy means no backup retrieval charge.",
-          "Retained copy counts and storage periods depend on the confirmed plan/node configuration. Not every historical version is kept, and retention is not indefinite. New data after a backup may be absent from that copy.",
+          "STA Cloud normally keeps each infrastructure backup for about 2 weeks to 1 month from creation, then deletes it on the system schedule. This estimate does not guarantee availability on any particular date.",
+          "A backup excludes changes made after it was created. Backup deletion is independent of server deletion.",
           "The owner should specify the server, recovery point and whether they need a download or restore. Confirm the overwrite scope before restoring over existing data.",
           "Backup availability, completeness, integrity and restore compatibility are not guaranteed. Deleted-data recovery is not promised. Keep independent copies and test recovery. A backup request does not stop expiry deletion or create backup benefits for an ineligible plan."
         ]
@@ -459,7 +463,7 @@
       {
         "title": "11. Service SLA",
         "paragraphs": [
-          "The published SLA governs eligibility, downtime and compensation. After verification, service credits go to the paying Portal account. Partner response targets are separate from uptime."
+          "See /en/sla/#sla-credit for service credits and the SLA for uptime and exclusions. Partner response targets apply to support requests only."
         ]
       },
       {
@@ -522,8 +526,8 @@
       {
         "title": "21. Changes",
         "paragraphs": [
-          "Important changes are announced in advance through official channels. The 10% rate applies to the next new purchase or renewal after notice. Already paid cycles retain their original discount.",
-          "Partner conditions may change with service and operational requirements. Continuing cooperation after changes means accepting the updated conditions. Separate confirmed written agreements remain applicable within their scope."
+          "The 10% rate applies to the next purchase or renewal after notice. Paid cycles retain their original discount. Separate confirmed agreements remain applicable within their scope.",
+          "For advance notice and protection of paid cycles, see /en/terms/#policy-changes."
         ]
       },
       {

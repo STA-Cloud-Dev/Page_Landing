@@ -20,6 +20,7 @@ export const publicPages = [
   "security",
   "cookies",
   "policies",
+  "policies/changelog",
   "docs",
   "docs/mcp",
   "docs/mcp-api",

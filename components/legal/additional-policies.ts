@@ -7,7 +7,7 @@ export const securityUpdated = '26/12/2026';
 export const refundUpdated = '26/12/2026';
 
 export const refundSections: LegalSection[] = [
-  { title: 'Chính sách riêng cho nhóm FREE', bullets: [...freePolicyBullets.slice(0, 4), 'Hoàn Credit không bao gồm khôi phục dữ liệu. Quyền lợi backup và phí lấy bản sao FREE còn tồn tại xem /security/.', freePolicyBullets[6]] },
+  { id: 'free-refunds', title: 'Chính sách riêng cho nhóm FREE', bullets: [freePolicyBullets[0], 'Điều kiện xóa xem /terms/#free-inactivity và /terms/#renewal-expiration.', freePolicyBullets[2], freePolicyBullets[3], 'Hoàn Credit không bao gồm khôi phục dữ liệu. Quyền lợi backup và phí lấy bản sao FREE còn tồn tại xem /security/#backup-restore.', freePolicyBullets[6]] },
   { title: '1. Nguyên tắc hoàn vào số dư Credit', bullets: [
     'Theo chính sách dịch vụ của STACloud, giao dịch đã hoàn tất không được hoàn bằng tiền mặt, chuyển khoản ngân hàng, ví điện tử hoặc cổng thanh toán bên ngoài. Ngoại lệ bắt buộc theo pháp luật áp dụng vẫn được thực hiện.',
     'Khoản hoàn trả hoặc bồi hoàn được chấp thuận được cộng vào số dư Credit của chính tài khoản Portal đã thanh toán tại portal.stacloud.eu.cc.',
@@ -15,7 +15,7 @@ export const refundSections: LegalSection[] = [
     'Nếu chưa nhận khoản hoàn FREE, gửi mã giao dịch và chu kỳ bị ảnh hưởng qua ticket để đối soát.',
     'Credit hoàn dùng để mua mới, nâng cấp hoặc gia hạn dịch vụ, không hết hạn; không được rút thành tiền mặt, chuyển nhượng hay chuyển sang tài khoản khác.',
   ] },
-  { title: '2. Điều kiện xem xét', bullets: [
+  { id: 'paid-refunds', title: '2. Điều kiện xem xét', bullets: [
     'Khách chủ động yêu cầu xóa server trả phí ngoài nhóm FREE chỉ được xem xét hoàn khi yêu cầu refund hợp lệ trong 3 giờ đầu sau mua, có sự cố thuộc trách nhiệm STA Cloud hoặc điều kiện hoàn riêng đã công bố. Tự xóa server không tự động tạo yêu cầu hoàn Credit. Ngoài các điều kiện này, hủy vì không còn nhu cầu không được hoàn.',
     'Trong 3 giờ đầu kể từ thời điểm mua gói server trên Portal STA Cloud, khách hàng có thể yêu cầu hoàn Credit nếu chọn sai gói, gói không phù hợp nhu cầu hoặc mua nhầm. Khoản hoàn được cộng vào số dư Credit của chính tài khoản đã mua; không hoàn tiền mặt. Mốc 3 giờ được tính theo thời điểm gửi ticket hoặc email yêu cầu, không phải thời điểm đội ngũ phản hồi. Áp dụng cho gói server trả phí do STA Cloud trực tiếp cung cấp ngoài nhóm FREE; nhóm FREE theo chính sách riêng ở trên, sản phẩm ICS theo chính sách của ICS.',
     'Dịch vụ trả phí không khởi tạo thành công sau 24 giờ kể từ khi xác nhận thanh toán hợp lệ, trừ gói đặt trước đã công bố thời gian cấp phát 3 ngày hoặc thỏa thuận riêng.',
@@ -28,7 +28,7 @@ export const refundSections: LegalSection[] = [
     'Credit hoàn = max(0, Credit thực trả − đơn giá ngày × số ngày đã sử dụng − phí thiết lập đặc biệt đã công bố và được chấp thuận trước). Đơn giá ngày = Credit thực trả / số ngày của chu kỳ gói đã mua.',
     'Thời gian sử dụng được tính từ kích hoạt đến thời điểm dừng dịch vụ được xác nhận, làm tròn lên ngày nguyên. Dịch vụ chưa kích hoạt do không thể cấp phát được hoàn toàn bộ Credit thực trả. Không khấu trừ ngày chờ cấp phát do lỗi STACloud.',
     'Công thức theo ngày chỉ dùng cho hồ sơ đủ điều kiện hoàn theo tỷ lệ; không tạo quyền hủy hoàn theo nhu cầu cá nhân sau mốc 3 giờ. Sự cố đủ điều kiện theo SLA và điều kiện hoàn riêng vẫn được xét riêng.',
-    'Không hoàn hai lần cho cùng phần phí hoặc cùng thiệt hại. Cách tính bồi hoàn theo phần phí đủ điều kiện trong tháng được quy định tại mục 6 của Cam kết SLA.',
+    'Không hoàn hai lần cho cùng phần phí hoặc cùng thiệt hại. Cách tính bồi hoàn theo phần phí đủ điều kiện trong tháng được quy định tại /sla/#sla-credit.',
   ] },
   { title: '4. Các trường hợp không thuộc diện hoàn', bullets: [
     'Vi phạm đã xác minh như dùng máy chủ hoặc proxy để tấn công DDoS, mining, botnet, scan trái phép, mã độc, phishing, nội dung vi phạm pháp luật hoặc quyền hợp pháp của bên thứ ba.',

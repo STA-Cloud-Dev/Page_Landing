@@ -1588,3 +1588,8 @@ body {
 .policy-examples thead { background:rgba(34,211,238,.09); color:#a5f3fc; }
 .policy-examples thead th:first-child { width:54%; }
 .policy-examples tbody th { font-weight:500; }
+
+.policy-summary thead th:first-child { width:clamp(6.8rem,24%,16rem); }
+.policy-summary .action-link { white-space:normal; overflow-wrap:anywhere; }
+.policy-summary caption { font-size:1.25rem; }
+.policy-summary th,.policy-summary td { background:rgba(3,19,36,.42); }
