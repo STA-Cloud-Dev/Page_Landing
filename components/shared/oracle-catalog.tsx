@@ -5,10 +5,42 @@ import {
   oracleServicePlans,
   oraclePricingDate,
   oraclePricingSource,
+  oracleEgressPolicy,
+  oracleStandardBandwidthMbps,
+  oracleStandardCpuBaselinePercent,
   formatOraclePrice,
 } from "./oracle-vps";
 import { siteUrl } from "@/lib/site-seo";
 import { localizedPath, type Locale } from "@/lib/i18n/config";
+type OraclePlan = (typeof oracleVpsPackages)[number] | (typeof oracleGpuPackages)[number];
+
+function CpuSpec({ plan }: { plan: OraclePlan }) {
+  return (
+    <>
+      <span className="block font-semibold">{plan.cpuModel}</span>
+      <span className="mt-1 block text-xs">
+        {[plan.cpu, plan.cpuClock].filter(Boolean).join(" · ")}
+      </span>
+    </>
+  );
+}
+
+function EgressSpec({ gb, locale }: { gb: number; locale: Locale }) {
+  const en = locale === "en";
+  const amount = gb.toLocaleString(en ? "en-US" : "vi-VN");
+  const rate = formatOraclePrice(oracleEgressPolicy.pricePerGbVnd, locale);
+  return (
+    <>
+      <span className="block font-semibold">
+        {en ? `${amount} GB outbound/month` : `${amount} GB lưu lượng ra/tháng`}
+      </span>
+      <span className="mt-1 block text-xs">
+        {en ? `Extra: ${rate}/GB (excl. VAT)` : `Mua thêm: ${rate}/GB (chưa VAT)`}
+      </span>
+    </>
+  );
+}
+
 export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
   const en = locale === "en";
   const canonical = `${siteUrl}${en ? "/en" : ""}/vps/`;
@@ -126,9 +158,31 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
         </nav>
         <p className="mt-4 text-xs leading-6">
           {en
-            ? `USD prices use US$1 = 25,000 VND and are rounded to two decimal places. Reference monthly prices exclude 10% VAT, Windows licensing and additional services. ICS snapshot: ${oraclePricingDate}. Confirm specifications, region, availability and total cost with ICS. Burstable 50% applies to standard VPS, not automatically to GPU products.`
-            : `Giá tham khảo theo tháng, chưa gồm VAT 10%, bản quyền Windows và dịch vụ bổ sung. Nguồn ICS cập nhật ${oraclePricingDate}; cấu hình, khu vực và tổng chi phí phải được ICS xác nhận. CPU Burstable 50% áp dụng VPS tiêu chuẩn, không áp mặc định cho GPU.`}
+            ? `USD prices use US$1 = 25,000 VND and are rounded to two decimal places. Reference monthly prices exclude 10% VAT, Windows licensing and additional services. ICS prices checked on ${oraclePricingDate}. Confirm region, availability and total price with ICS. Extra outbound transfer is prepaid in ${oracleEgressPolicy.blockGb} GB blocks.`
+            : `Giá tham khảo theo tháng, chưa gồm VAT 10%, bản quyền Windows và dịch vụ bổ sung. Đối chiếu giá ICS ngày ${oraclePricingDate}. Vui lòng xác nhận khu vực, tình trạng còn gói và tổng chi phí với ICS. Khi cần vượt hạn mức lưu lượng ra, khách mua thêm theo khối ${oracleEgressPolicy.blockGb} GB trả trước.`}
+          {" "}
+          <a className="action-link" href="https://oci.ics.vn/terms">
+            {en ? "ICS traffic terms (§37)" : "Điều khoản lưu lượng ICS (§37)"}
+          </a>
         </p>
+        <details className="mt-2 text-sm leading-6">
+          <summary className="cursor-pointer py-3 font-semibold text-cyan-200">
+            {en ? "CPU speeds and monthly traffic limits" : "Cách đọc xung CPU và hạn mức lưu lượng"}
+          </summary>
+          <ul className="list-disc space-y-2 pl-5">
+            <li>{en
+              ? "Clock pairs show the host CPU’s base and maximum boost frequencies, not guaranteed VM speeds. Plan resources and vCPU counts follow ICS listings."
+              : "Hai mức GHz lần lượt là xung cơ bản và xung tăng tốc tối đa của CPU máy chủ vật lý. Tốc độ thực tế có thể khác. Số vCPU và tài nguyên gói theo công bố của ICS."}
+              {" "}<a className="action-link" href="https://docs.oracle.com/en-us/iaas/Content/Compute/References/computeshapes.htm">Oracle Compute Shapes ↗</a>
+            </li>
+            <li>{en
+              ? "Only outbound traffic counts. The allowance resets at midnight on the first day of each month in Vietnam. Unused traffic does not carry over. Extra blocks are non-refundable and expire at month-end."
+              : "ICS chỉ tính lưu lượng ra. Hạn mức đặt lại lúc 0 giờ ngày 1 hằng tháng theo giờ Việt Nam. Phần dư không cộng dồn. Lưu lượng mua thêm hết hiệu lực cuối tháng và không được hoàn tiền."}</li>
+            <li>{en
+              ? "When the quota runs out, enabled auto-purchase uses your ICS balance within your spending limit. If no additional block can be purchased, the VM pauses until you buy more or the month resets."
+              : "Khi hết hạn mức, nếu bật tự động mua thêm, ICS trừ ví theo giới hạn chi tiêu đã đặt. Nếu không mua thêm được hoặc đã tắt tính năng này, máy ảo tạm dừng đến khi bạn mua thêm hoặc sang tháng mới."}</li>
+          </ul>
+        </details>
         {groups.map((g) => (
           <section
             className="oracle-section"
@@ -140,7 +194,16 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
             <h2 id={`${g.id}-title`} className="section-heading mt-2">
               {g.name}
             </h2>
-            <p className="my-4 text-sm leading-7">{g.description}</p>
+            <p className="my-4 text-sm leading-7">
+              {g.description}{" "}
+              {g.id === "gpu"
+                ? en
+                  ? "Dedicated AI infrastructure. CPU clock speeds are listed only where published for the shape."
+                  : "Hạ tầng AI chuyên dụng. Chỉ hiển thị xung nhịp CPU khi có thông số công bố cho từng shape."
+                : en
+                  ? `ICS lists a ${oracleStandardCpuBaselinePercent}% burstable CPU baseline and ${oracleStandardBandwidthMbps} Mbps bandwidth for these plans.`
+                  : `Theo ICS, các gói này dùng CPU Burstable với mức cơ sở ${oracleStandardCpuBaselinePercent}% và băng thông ${oracleStandardBandwidthMbps} Mbps.`}
+            </p>
             <div className="oracle-table table-scroll">
               <table className="comparison-table">
                 <caption className="sr-only">ICS · {g.name}</caption>
@@ -151,6 +214,7 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
                       "CPU",
                       "RAM",
                       en ? "Storage / GPU" : "Ổ đĩa / GPU",
+                      en ? "Outbound transfer" : "Lưu lượng ra",
                       en ? "Monthly price" : "Giá / tháng",
                       en ? "Purchase" : "Mua hàng",
                     ].map((x) => (
@@ -166,8 +230,15 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
                       <th scope="row" className="text-white">
                         <span className="sr-only">ICS Oracle </span>
                         {p.name}
+                        {p.shape !== p.name && (
+                          <span className="mt-1 block text-xs font-normal">
+                            {p.shape}
+                          </span>
+                        )}
                       </th>
-                      <td>{p.cpu}</td>
+                      <td>
+                        <CpuSpec plan={p} />
+                      </td>
                       <td>{p.ram}</td>
                       <td>
                         {p.storage}
@@ -176,6 +247,9 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
                             {String(p.gpu)}
                           </p>
                         )}
+                      </td>
+                      <td>
+                        <EgressSpec gb={p.monthlyEgressGb} locale={locale} />
                       </td>
                       <td className="font-semibold text-white">
                         {formatOraclePrice(p.monthlyVnd, locale)}
@@ -204,6 +278,9 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
                     <h3 className="mt-2 break-words text-xl font-bold text-white">
                       {p.name}
                     </h3>
+                    {p.shape !== p.name && (
+                      <p className="mt-1 break-words text-xs">{p.shape}</p>
+                    )}
                   </div>
                   <div className="service-card-body">
                     <p className="plan-price text-2xl">
@@ -214,6 +291,15 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
                         ? "/ month · excl. 10% VAT"
                         : "/ tháng · chưa VAT 10%"}
                     </p>
+                    <div className="mt-4 space-y-3 text-sm">
+                      <p>
+                        <span className="sr-only">CPU: </span>
+                        <CpuSpec plan={p} />
+                      </p>
+                      <p>
+                        <EgressSpec gb={p.monthlyEgressGb} locale={locale} />
+                      </p>
+                    </div>
                     {"gpu" in p && (
                       <p className="mt-4 text-sm font-semibold text-cyan-200">
                         {String(p.gpu)}
@@ -226,13 +312,8 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
                       </summary>
                       <dl className="oracle-specs my-3 grid grid-cols-2 gap-2">
                         {[
-                          ["CPU", p.cpu],
                           ["RAM", p.ram],
                           [en ? "Storage" : "Lưu trữ", p.storage],
-                          [
-                            en ? "Resource type" : "Loại tài nguyên",
-                            g.id === "gpu" ? "GPU Compute" : "Burstable 50%",
-                          ],
                         ].map(([label, value]) => (
                           <div className="spec-tile" key={label}>
                             <dt>{label}</dt>
@@ -240,15 +321,6 @@ export function OracleCatalog({ locale = "vi" }: { locale?: Locale }) {
                           </div>
                         ))}
                       </dl>
-                      <p className="my-3 text-xs leading-6">
-                        {g.id === "gpu"
-                          ? en
-                            ? "Dedicated AI infrastructure. Confirm usage with ICS."
-                            : "Hạ tầng AI chuyên dụng; xác nhận mức sử dụng với ICS."
-                          : en
-                            ? "Published bandwidth: 300 Mbps. Regions and availability depend on ICS."
-                            : "Băng thông công bố 300 Mbps; khu vực và slot theo ICS."}
-                      </p>
                     </details>
                     <a
                       className="button-primary mt-4"

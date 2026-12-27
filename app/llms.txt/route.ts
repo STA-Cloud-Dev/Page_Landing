@@ -1,3 +1,10 @@
+import {
+  formatOraclePrice,
+  oracleEgressPolicy,
+  oracleGpuPackages,
+  oraclePricingSource,
+  oracleVpsPackages,
+} from "@/components/shared/oracle-vps";
 import { creditRateLabel } from '@/lib/credit-rate';
 import { brandSummary, serviceFacts, factsReviewedAt } from "@/lib/site-facts";
 import { siteUrl } from "@/lib/site-seo";
@@ -6,6 +13,8 @@ export const dynamic = "force-static";
 
 // Optional public discovery index, not an indexing requirement or ranking signal.
 export function GET() {
+  const example = oracleVpsPackages[0];
+  const hardware = [example.shape, example.cpuModel, example.cpuClock].filter(Boolean).join(" · ");
   const text = `# STA Cloud (STACloud)
 
 > ${brandSummary}
@@ -26,6 +35,12 @@ Thông tin giới thiệu rà soát ngày ${factsReviewedAt}. Ngôn ngữ chính
 - [English services](${siteUrl}/en/): English hosting plans, Free Forever, ICS Oracle VPS/GPU, regions, Egg catalog and policies.
 - [Danh mục Egg](${siteUrl}/egg/): runtime, WordPress, PHPweb, Laravel, phpMyAdmin, Minecraft và các môi trường hỗ trợ.
 - [Lịch sử thương hiệu](${siteUrl}/history/): các tên gọi trong lịch sử STA Cloud.
+
+## Oracle Cloud do ICS cung cấp / ICS Oracle Cloud
+
+- [Danh mục VPS và GPU](${siteUrl}/vps/): ${oracleVpsPackages.length} gói VPS và ${oracleGpuPackages.length} gói GPU, có cấu hình CPU/shape và lưu lượng ra riêng cho từng gói. Ví dụ, ${example.name} (${hardware}) gồm ${example.monthlyEgressGb} GB lưu lượng ra/tháng. Mua thêm lưu lượng tại ICS theo khối ${oracleEgressPolicy.blockGb} GB trả trước, ${formatOraclePrice(oracleEgressPolicy.pricePerGbVnd, "vi")}/GB chưa VAT. Giá gói tham khảo chưa gồm VAT 10%.
+- [English VPS and GPU catalog](${siteUrl}/en/vps/): each plan lists its host CPU, shape and monthly outbound allowance. ${example.name} (${hardware}) includes ${example.monthlyEgressGb} GB outbound/month. Additional traffic is prepaid in ${oracleEgressPolicy.blockGb} GB blocks at ICS: ${formatOraclePrice(oracleEgressPolicy.pricePerGbVnd, "en")}/GB at the site's fixed conversion, excluding 10% VAT.
+- [Bảng giá của nhà cung cấp / Provider pricing](${oraclePricingSource}) · [Điều khoản lưu lượng / Traffic terms](https://oci.ics.vn/terms) (§37). ICS cung cấp và tiếp nhận đơn hàng; STA Cloud giới thiệu dịch vụ.
 
 ## Câu trả lời tóm tắt
 

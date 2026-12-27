@@ -153,6 +153,97 @@ console.log(
   "GEO checks passed: visible facts, AboutPage identity, public discovery links.",
 );
 
+// Check customer-visible HTML on both languages and responsive layouts. Next's
+// hydration/JSON-LD payloads can contain facts that neither layout renders.
+const catalogText = (fragment) => fragment.replace(/<!--[\s\S]*?-->/g, "")
+  .replace(/<[^>]+>/g, " ").replace(/&nbsp;|\u00a0/g, " ").replace(/\s+/g, " ").trim();
+
+const numberedPlans = (name, quotas) => Object.fromEntries(
+  quotas.map((quota, i) => [name + " " + (i + 1), quota])
+);
+// Snapshot of the provider's monthly outbound allowances, not disk sizes.
+const expectedQuotas = {
+  standard: numberedPlans("Starter", [100, 100, 100, 100, 200]),
+  premium: numberedPlans("Professional", [200, 300, 400, 400, 400, 400]),
+  enterprise: numberedPlans("Enterprise", [500, 600, 600, 800, 800, 1200, 1800, 2400]),
+  gpu: {
+    "VM.GPU2.1": 1200, "VM.GPU.A10.1": 1500, "BM.GPU2.2": 2800,
+    "VM.GPU.A10.2": 3000, "BM.GPU.A10.4": 6400, "BM.GPU.L40S.4": 11200,
+    "BM.GPU4.8": 6400, "BM.GPU3.8": 5200, "BM.GPU.A100-v2.8": 12800,
+    "BM.GPU.RTXPRO.8": 14400, "BM.GPU.MI300X.8": 11200, "BM.GPU.GB200.4": 14400,
+    "BM.GPU.MI355X.8": 12800, "BM.GPU.GB300.4": 14400, "BM.GPU.H200.8": 11200,
+    "BM.GPU.H100.8": 11200, "BM.GPU.B200.8": 12800, "BM.GPU.B300.8": 12800,
+  },
+};
+
+for (const [locale, html] of [["vi", vpsHtml], ["en", read("en/vps/index.html")]]) {
+  const en = locale === "en";
+  const body = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "");
+  for (const [group, expected] of Object.entries(expectedQuotas)) {
+    const section = body.match(new RegExp('<section\\b[^>]*\\bid="' + group + '"[^>]*>([\\s\\S]*?)</section>'))?.[1];
+    assert.ok(section, locale + ": missing Oracle section " + group);
+    const groupText = catalogText(section);
+    if (group === "gpu") {
+      assert.doesNotMatch(groupText, /300\s*Mbps|50\s*%/, "GPU must not inherit the standard CPU/network limits");
+    } else {
+      assert.match(groupText, /50\s*%/, "Missing ICS burstable CPU baseline for " + group);
+      assert.match(groupText, /300\s*Mbps/, "Missing ICS standard network speed for " + group);
+    }
+    const rows = [...(section.match(/<tbody\b[^>]*>([\s\S]*?)<\/tbody>/)?.[1] || "")
+      .matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map((m) => m[1]);
+    const cards = [...section.matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/g)].map((m) => m[1]);
+    for (const [layout, items] of [["table", rows], ["mobile", cards]]) {
+      const names = [];
+      for (const item of items) {
+        const heading = layout === "table" ? /<th\b[^>]*\bscope="row"[^>]*>([\s\S]*?)<\/th>/ : /<h3\b[^>]*>([\s\S]*?)<\/h3>/;
+        const title = catalogText(item.match(heading)?.[1] || "");
+        const headingText = title.replace(/^ICS Oracle\s+/, "").trim();
+        const name = Object.keys(expected).find((key) => headingText === key || headingText.startsWith(key + " "));
+        const context = [locale, group, layout, name || title].join(" / ");
+        assert.ok(name, "Unexpected catalog item: " + context);
+        names.push(name);
+        const text = catalogText(item);
+        const quota = expected[name].toLocaleString(en ? "en-US" : "vi-VN");
+        const allowance = en ? /([\d.,]+) GB outbound\/month/i : /([\d.,]+) GB lưu lượng ra\/tháng/i;
+        assert.equal(text.match(allowance)?.[1], quota, "Wrong monthly allowance: " + context);
+        assert.ok(text.includes(en ? "$0.04/GB" : "1.000 VNĐ/GB"), "Wrong price for extra traffic: " + context);
+        assert.ok(item.includes('href="https://oci.ics.vn/cloud/pricing"'), "Missing provider CTA: " + context);
+        assert.match(text, /\b(?:Xeon|EPYC|Grace)\b/i, "Missing host CPU family: " + context);
+        if (group !== "gpu") {
+          assert.match(text, /\bStandard\.E5\.Flex\b/i, "Missing standard shape: " + context);
+          assert.match(text, /\bEPYC\s+9J14\b/i, "Missing standard CPU: " + context);
+          assert.match(text, /\b2[.,]4\b/, "Missing standard base clock: " + context);
+          assert.match(text, /\b3[.,]7\b/, "Missing standard boost clock: " + context);
+        } else {
+          // These shapes share a CPU, but only H100.8 has published shape clocks.
+          if (name === "BM.GPU.H100.8" || name === "BM.GPU.H200.8") {
+            assert.match(text, /Xeon Platinum 8480\+/, "Wrong GPU host CPU: " + context);
+            if (name === "BM.GPU.H200.8") assert.doesNotMatch(text, /\bGHz\b/i, "Invented shape clock: " + context);
+            else assert.match(text, /3[,.]8\s*GHz/i, "Missing published shape clock: " + context);
+          }
+          if (name === "BM.GPU.GB200.4" || name === "BM.GPU.GB300.4") {
+            assert.match(text, /\bGrace\b/i, "Wrong host CPU for Grace family: " + context);
+          }
+        }
+      }
+      assert.deepEqual(names.sort(), Object.keys(expected).sort(), "Catalog plan set: " + [locale, group, layout].join("/"));
+    }
+  }
+  assert.match(body, /href="https:\/\/oci\.ics\.vn\/terms(?:[#/][^"]*)?"/, "Missing provider traffic terms: " + locale);
+  const prepaid = en ? /prepaid|prepay|pre-paid/i : /trả trước/i;
+  assert.ok([...body.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].some((match) => {
+    const paragraph = catalogText(match[1]);
+    return /\b10 GB\b/.test(paragraph) && prepaid.test(paragraph);
+  }), "Missing prepaid 10 GB block policy: " + locale);
+}
+for (const fact of [
+  origin + "/vps/", origin + "/en/vps/", "Starter 1", "EPYC 9J14",
+  "100 GB lưu lượng ra/tháng", "100 GB outbound/month", "1.000 VNĐ/GB", "$0.04/GB",
+  "10 GB", "https://oci.ics.vn/terms",
+]) assert.ok(llms.includes(fact), "Missing Oracle discovery fact in llms.txt: " + fact);
+console.log("Oracle catalog checks passed: 37 plan quotas and host CPUs in desktop/mobile VI/EN HTML, extra-traffic terms and text discovery.");
+
 const pricing = read("pricing/index.html");
 assert.ok(
   pricing.includes("Dev 3") && pricing.includes("1536 MB RAM"),
