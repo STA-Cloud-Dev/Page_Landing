@@ -349,13 +349,34 @@ assert.ok(
   oldFree.includes(`0;url=${origin}/free/`) && oldFree.includes("noindex"),
   "Retired FREE URL must forward and remain noindex",
 );
+// Check the Free DEV card itself: RAM changed, not its separate 1024 MB disk.
+for (const route of ["free/index.html", "en/free/index.html"]) {
+  const cards = read(route).match(/<article\b[^>]*>[\s\S]*?<\/article>/g) ?? [];
+  const dev = cards.find((card) => card.includes(">STA Cloud Free DEV</h3>"));
+  assert.ok(dev?.includes("<dd>512 MB RAM</dd>"), `Wrong Free DEV RAM on ${route}`);
+  assert.ok(dev.includes("<dd>1024 MB</dd>"), `Wrong Free DEV disk on ${route}`);
+}
+for (const route of ["pricing/index.html", "en/pricing/index.html"]) {
+  const html = read(route);
+  const cards = html.match(/<article\b[^>]*>[\s\S]*?<\/article>/g) ?? [];
+  const rows = html.match(/<tr\b[^>]*>[\s\S]*?<\/tr>/g) ?? [];
+  for (const [id, name, ram] of [
+    ["free-dev", "STA Cloud Free DEV", 512],
+    ["dev-1", "Dev 1", 768],
+  ]) {
+    const card = cards.find((entry) => entry.includes(`id="${id}"`));
+    const row = rows.find((entry) => entry.includes(`<th scope="row">${name}</th>`));
+    assert.ok(card?.includes(`<dd>${ram} MB RAM</dd>`), `Wrong ${name} RAM in card: ${route}`);
+    assert.ok(row?.includes(`<td>${ram} MB RAM</td>`), `Wrong ${name} RAM in table: ${route}`);
+  }
+}
 const enFree = read("en/free/index.html");
 for (const fact of [
   "Free Forever",
   "75% CPU",
   "50% CPU",
   "2048 MB RAM",
-  "1024 MB RAM",
+  "512 MB RAM",
   "Resources may change",
   "$0.00",
 ])

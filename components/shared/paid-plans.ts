@@ -6,7 +6,7 @@ export const paidPlans = [
   { name: 'Egg Linux 3', cpu: 120, ram: 2048, disk: 15360, credit: 15000, days: 12, backup: true, ports: 4, backups: 0, databases: 0, renewalDays: 36 },
   { name: 'Egg Linux 4', cpu: 150, ram: 4096, disk: 20480, credit: 26000, days: 12, backup: true, ports: 5, backups: 0, databases: 0, renewalDays: 36 },
   { name: 'Egg Linux 5', cpu: 200, ram: 4096, disk: 25600, credit: 36000, days: 12, backup: true, ports: 5, backups: 0, databases: 0, renewalDays: 36 },
-  { name: 'Dev 1', cpu: 50, ram: 512, disk: 1024, credit: 7000, days: 28, backup: true, ports: 1, backups: 1, databases: 1, renewalDays: 60 },
+  { name: 'Dev 1', cpu: 50, ram: 768, disk: 1024, credit: 7000, days: 28, backup: true, ports: 1, backups: 1, databases: 1, renewalDays: 60 },
   { name: 'Dev 2', cpu: 60, ram: 1024, disk: 2048, credit: 12000, days: 28, backup: true, ports: 2, backups: 1, databases: 1, renewalDays: 60 },
   { name: 'Dev 3', cpu: 75, ram: 1536, disk: 3072, credit: 20000, days: 28, backup: true, ports: 2, backups: 1, databases: 1, renewalDays: 60 },
   { name: 'Dev 4', cpu: 100, ram: 2048, disk: 5120, credit: 35000, days: 28, backup: true, ports: 3, backups: 1, databases: 1, renewalDays: 60 },

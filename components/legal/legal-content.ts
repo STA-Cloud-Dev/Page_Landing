@@ -123,7 +123,7 @@ export const termsSections: LegalSection[] = [
       {
         title: '7.6 Điều khoản riêng cho hosting FREE',
         bullets: [
-          'STA Cloud Free Gamming + AI: 75% CPU, 2048 MB RAM, 3072 MB ổ đĩa. STA Cloud Free DEV: 50% CPU, 1024 MB RAM, 1024 MB ổ đĩa. Cả hai đều Free Forever, không thu phí; cấu hình có thể điều chỉnh trong tương lai.',
+          'STA Cloud Free Gamming + AI: 75% CPU, 2048 MB RAM, 3072 MB ổ đĩa. STA Cloud Free DEV: 50% CPU, 512 MB RAM, 1024 MB ổ đĩa. Cả hai đều Free Forever, không thu phí; cấu hình có thể điều chỉnh trong tương lai.',
           'Free DEV và Free Gamming + AI có giá 0 Credit. Các gói cộng đồng khác trong nhóm FREE áp dụng mức Credit công bố trên Portal.',
           'Slot FREE mở ngày 1 và 15 hằng tháng theo giờ Việt Nam; xem giờ mở, số slot trên Portal hoặc kênh chính thức. Có thể tạo ticket Discord để được hỗ trợ.',
           'Quyền lợi và phí lấy bản sao FREE xem /security/#backup-restore.',

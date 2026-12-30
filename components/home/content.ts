@@ -32,7 +32,7 @@ export const heroSignals = [
 
 export const heroStatusStrip = [
   { label: 'Free DEV & Gamming + AI', detail: 'Hai cấu hình hosting miễn phí', value: 'Free Forever • Gia hạn 0đ', tone: 'emerald', status: 'check' },
-  { label: 'Dev 1', detail: '50% CPU • 512 MB RAM', value: '7.000 Credit / 28 ngày', tone: 'emerald', status: 'active' },
+  { label: 'Dev 1', detail: '50% CPU • 768 MB RAM', value: '7.000 Credit / 28 ngày', tone: 'emerald', status: 'active' },
   { label: 'Game Servers 1', detail: 'Gói máy chủ game trả phí', value: '50.000 Credit / 28 ngày', tone: 'cyan', status: 'active' },
   { label: 'OPENCLAW', detail: 'Free Beta AI & Web', value: '0đ / Không cần Domain', tone: 'blue', status: 'beta' },
   { label: 'VPS Oracle Starter 1', detail: '2 vCPU • 1 GB RAM • 20 GB SSD', value: `${formatOraclePrice(oracleVpsPackages[0].monthlyVnd)} / tháng • chưa VAT`, tone: 'cyan', status: 'check' },

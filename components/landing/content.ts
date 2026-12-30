@@ -211,7 +211,7 @@ export const policyGroups = [
   {
     title: 'Dev, Linux Egg & Game Servers',
     points: [
-      'Dev 1: 50% CPU, 512 MB RAM, 1024 MB ổ đĩa; 7.000 Credit / 28 ngày.',
+      'Dev 1: 50% CPU, 768 MB RAM, 1024 MB ổ đĩa; 7.000 Credit / 28 ngày.',
       'Dev 2: 60% CPU, 1024 MB RAM, 2048 MB ổ đĩa; 12.000 Credit / 28 ngày.',
       'Dev 3: 75% CPU, 1536 MB RAM, 3072 MB ổ đĩa; 20.000 Credit / 28 ngày.',
       'Dev 4: 100% CPU, 2048 MB RAM, 5120 MB ổ đĩa; 35.000 Credit / 28 ngày.',
